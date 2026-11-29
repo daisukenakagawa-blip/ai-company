@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-11-29",
-   "pv": 1,
-   "entries": 1,
+   "pv": 7,
+   "entries": 7,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,15 +542,15 @@
   }
  ],
  "total": {
-  "pv": 33,
-  "entries": 30,
+  "pv": 39,
+  "entries": 36,
   "buy": 0,
   "demo_use": 0,
   "owner": 0
  },
  "pages": {
-  "/": 19,
-  "/atena-hagaki/": 6,
+  "/": 23,
+  "/atena-hagaki/": 8,
   "/.git/": 1,
   "/admin/backup/": 1,
   "/v1/kv/": 1,
@@ -561,7 +561,7 @@
   "/scoutsuite-report/": 1
  },
  "sources": {
-  "（直接・不明）": 27,
+  "（直接・不明）": 33,
   "ref:x": 1,
   "www.baidu.com": 1,
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
@@ -569,17 +569,19 @@
  "countries": {
   "US": 11,
   "NL": 7,
-  "FI": 3,
+  "FI": 4,
+  "PL": 4,
   "MX": 2,
-  "PL": 2,
+  "JP": 2,
   "HK": 1,
   "FR": 1,
   "CN": 1,
   "IN": 1,
-  "DE": 1
+  "DE": 1,
+  "ES": 1
  },
  "events": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）",
- "saved_at": "2026-11-29T03:45:18+00:00",
+ "saved_at": "2026-11-29T11:00:18+00:00",
  "trigger": "schedule"
 }
