@@ -18,3 +18,6 @@
 | 2026-11-27 | Google Custom Search JSON API | 2027-01-01 までに移行が必要（公式ブログ「Updates to our Web Search Products & Programmable Search Engine Capabilities」2026-01-20：「Your transition to an alternative solution needs to be completed by January 1, 2027.」）。公式の代替は Vertex AI Search（50ドメインまで）・全 Web 検索は問い合わせ | 不採用（C） | `workspace/day-014/researcher/market_gaps.md`。需要は本物（OSS の移行 Issue あり）だが、Brave・Firecrawl・Apify などが移行ガイドで既に受け皿を出している。当社は検索の索引を持たず、Google の結果の取得は規約違反、他社 API の再販は費用発生。止まると売上が止まる API ではあるが、勝てる資産がない |
 | 2026-11-28 | Libraries.io API | 11/30 に API 終了（shields.io の公開 Issue #12320 の題名。libraries.io は sonarsource.com に転送） | 不採用（C） | `workspace/day-015/researcher/market_gaps.md`。全パッケージ市場の索引が要り、無料の代替（ecosyste.ms 等、未確認）が先行。払う主体なし |
 | 2026-11-28 | Last.fm API（再確認） | 12/1 から Pro 必須（Pro 月 $4.99）。ListenBrainz への移行要望が別々の2リポジトリ | 不採用（C）のまま | 受け皿は無料。払う上限が Pro の額 |
+| 2026-12-02 | 住宅宿泊事業（民泊）の定期報告 | 2か月ごとの報告義務（観光庁、届出住宅 44,555件・2026-11-16） | 不採用（C） | `workspace/day-016/researcher/market_gaps.md`。観光庁の無料ソフトが報告用 CSV を作る。払う層は管理業者・PMS が抱える |
+| 2026-12-02 | OSSInsight（PingCAP）・Apple Support Community・docxtpl の保守終了 | 終了・保守終了（GitHub Issue の題名） | 不採用（C） | 無料サービスで払う主体なし。docxtpl は同じ文面の一斉起票で需要の数にしない |
+| 2026-12-02 | Radar 11/29〜12/1（OpenAI 旧モデル・Redis 8.0・Spring Boot 4.0 の EOL） | ソフトウェアの EOL | C のまま | 移行の代行・診断で、無料の終了通知が先行。選別が EOL に偏っている |
