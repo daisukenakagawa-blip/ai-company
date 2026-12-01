@@ -1,15 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-03",
-   "pv": 0,
-   "entries": 0,
-   "buy": 0,
-   "demo_use": 0,
-   "owner": 0,
-   "capped": false
-  },
-  {
    "date": "2026-10-04",
    "pv": 0,
    "entries": 0,
@@ -533,8 +524,17 @@
   },
   {
    "date": "2026-12-01",
-   "pv": 17,
-   "entries": 14,
+   "pv": 18,
+   "entries": 15,
+   "buy": 0,
+   "demo_use": 0,
+   "owner": 0,
+   "capped": false
+  },
+  {
+   "date": "2026-12-02",
+   "pv": 8,
+   "entries": 8,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,15 +542,15 @@
   }
  ],
  "total": {
-  "pv": 64,
-  "entries": 57,
+  "pv": 73,
+  "entries": 66,
   "buy": 0,
   "demo_use": 0,
   "owner": 0
  },
  "pages": {
-  "/": 35,
-  "/atena-hagaki/": 19,
+  "/": 42,
+  "/atena-hagaki/": 20,
   "/atena-hagaki/demo.html": 2,
   "/.git/": 1,
   "/admin/backup/": 1,
@@ -559,23 +559,25 @@
   "/_profiler/": 1,
   "/wp-content/uploads/": 1,
   "/config/": 1,
-  "/scoutsuite-report/": 1
+  "/scoutsuite-report/": 1,
+  "/tokushoho.html": 1
  },
  "sources": {
-  "（直接・不明）": 49,
+  "（直接・不明）": 58,
   "ref:x": 3,
   "ref:msstore": 3,
   "www.baidu.com": 1,
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
  },
  "countries": {
-  "US": 20,
-  "JP": 8,
+  "US": 26,
+  "JP": 9,
   "NL": 7,
   "FI": 6,
   "PL": 5,
   "DE": 2,
   "MX": 2,
+  "SG": 2,
   "HK": 1,
   "FR": 1,
   "CN": 1,
@@ -586,6 +588,6 @@
  },
  "events": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）",
- "saved_at": "2026-12-01T11:51:51+00:00",
+ "saved_at": "2026-12-01T19:56:12+00:00",
  "trigger": "schedule"
 }
