@@ -34,3 +34,4 @@
 | 2026-11-28 | （対話）実証D 提出 | 成功 | オーナーが Microsoft Store の開発者登録と「はがきの宛名印刷（縦書き）」の提出を完了（約40分、案内はチャット）。審査待ち。残り2本・BOOTH は未着手 |
 | 2026-11-28 | （対話）実証C 公開 | 成功 | オーナーが BOOTH のショップ genhayl を開設し、新設法人の週まとめ（980円）を 10:00 に公開。入札の商品は API 混雑で未作成 |
 | 2026-12-02 | Day 16（定期） | 成功 | 指標（Stripe・KeyRelay・店の計測を直接取得、BOOTH・MS Store は未確認）、Gap Engine・Radar・入札朝刊・Demand Map、民泊の法定報告を C、入札の週まとめに都道府県の推定列。gh で他リポジトリの Issue 本文は権限外。有料 API は未使用。**push が 403（Claude の GitHub 接続の権限切れ）で失敗、commit は手元のみ** |
+| 2026-12-02 | （対話）GitHub 接続の修正 | 成功 | claude.ai の GitHub 接続が別アカウント（dadayop999-sketch）だったため 403。オーナーが daisukenakagawa-blip につなぎ直し、Day 16 の push が成功 |
