@@ -2,8 +2,8 @@
 
 ## 費用0円の見張り
 
-- 判定：**OK**（2026-12-01T10:57:40+00:00）
-- Apify：プラン FREE、今月の利用 $0.026258853299817406 / 上限 $5（0.0053）
+- 判定：**OK**（2026-12-01T17:30:14+00:00）
+- Apify：プラン FREE、今月の利用 $0.02633530130955669 / 上限 $5（0.0053）
 - GitHub：公開リポジトリ=True
 - 外部への支払い：0円
 
@@ -29,13 +29,13 @@
 
 | Actor | 30日利用者 | 30日実行 | 失敗率 |
 |---|---|---|---|
-| lukaskrivka/dedup-datasets-limited-permissions | 641 | 1973 | 0.645 |
-| humble-echidna/dataset-transform | 113 | 1113 | 0.009 |
-| rl1987/jq-helper | 102 | 177 | 0.006 |
-| nerolabs/dataset-filter-transform | 60 | 707 | 0.092 |
-| saliga/dataset-merge-dedupe | 61 | 389 | 0.01 |
-| tidydata/merge-dedupe-datasets | 78 | 907 | 0.003 |
-| marielise.dev/image-converter | 119 | 1121 | 0.104 |
-| gazidev/base64-file-converter | 31 | 167 | 0.006 |
-| memo23/pdf-text-extractor | 160 | 21406 | 0.001 |
-| automation-lab/pdf-text-extractor | 130 | 1223 | 0.007 |
+| lukaskrivka/dedup-datasets-limited-permissions | 640 | 2004 | 0.644 |
+| humble-echidna/dataset-transform | 116 | 1148 | 0.009 |
+| rl1987/jq-helper | 101 | 180 | 0.006 |
+| nerolabs/dataset-filter-transform | 59 | 709 | 0.092 |
+| saliga/dataset-merge-dedupe | 64 | 397 | 0.01 |
+| tidydata/merge-dedupe-datasets | 79 | 954 | 0.003 |
+| marielise.dev/image-converter | 118 | 1187 | 0.101 |
+| gazidev/base64-file-converter | 35 | 176 | 0.006 |
+| memo23/pdf-text-extractor | 159 | 21411 | 0.001 |
+| automation-lab/pdf-text-extractor | 129 | 1256 | 0.008 |
