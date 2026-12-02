@@ -17,3 +17,12 @@ tools = {p.parent.name: p.read_text(encoding="utf-8") for p in sorted(SRC.glob("
 body = "// 自動生成（ventures/_shop_paid/embed.py）。手で直さない\nexport const TOOLS = " + json.dumps(tools, ensure_ascii=False) + ";\n"
 OUT.write_text(body, encoding="utf-8")
 print(f"{len(tools)} 件を {OUT.relative_to(ROOT)} に書き出しました（{len(body.encode())} バイト）")
+
+# 関数を呼ぶ道を商品・API・トップだけに絞る（脆弱性探しのボットなどが無料枠を食わないように）。
+# 上限は 100 規則。商品が 98 件を超えたら見直す
+links = json.loads((ROOT / "lib/shop_links.json").read_text(encoding="utf-8"))
+slugs = sorted({v["slug"] for v in links.values()})
+include = ["/", "/api/*"] + [f"/{s}/*" for s in slugs]
+assert len(include) <= 100, "routes の規則が 100 を超える"
+(ROOT / "ventures/_shop/_routes.json").write_text(json.dumps({"version": 1, "include": include, "exclude": []}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+print(f"_routes.json：{len(include)} 規則")

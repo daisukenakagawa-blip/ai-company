@@ -8,3 +8,8 @@ t("中身が一致（embed.py の実行忘れなし）", paid.every(s => TOOLS[s
 const leaked = readdirSync("ventures/_shop", { withFileTypes: true }).filter(d => d.isDirectory() && (existsSync(`ventures/_shop/${d.name}/tool.html`) || existsSync(`ventures/_shop/${d.name}/tool/index.html`))).map(d => d.name);
 t(`静的な置き場所に製品版が無い${leaked.length ? "：" + leaked.join(",") : ""}`, leaked.length === 0);
 if (bad) process.exit(1);
+const routes = JSON.parse(readFileSync("ventures/_shop/_routes.json", "utf8"));
+const LINKS = JSON.parse(readFileSync("lib/shop_links.json", "utf8"));
+const slugs = [...new Set(Object.values(LINKS).map(v => v.slug))];
+t("全商品の道で関数が動く（製品版の鍵）", slugs.every(s => routes.include.includes(`/${s}/*`)) && routes.include.includes("/api/*") && routes.include.length <= 100);
+if (bad) process.exit(1);
