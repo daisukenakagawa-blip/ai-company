@@ -21,3 +21,5 @@
 | 2026-12-02 | 住宅宿泊事業（民泊）の定期報告 | 2か月ごとの報告義務（観光庁、届出住宅 44,555件・2026-11-16） | 不採用（C） | `workspace/day-016/researcher/market_gaps.md`。観光庁の無料ソフトが報告用 CSV を作る。払う層は管理業者・PMS が抱える |
 | 2026-12-02 | OSSInsight（PingCAP）・Apple Support Community・docxtpl の保守終了 | 終了・保守終了（GitHub Issue の題名） | 不採用（C） | 無料サービスで払う主体なし。docxtpl は同じ文面の一斉起票で需要の数にしない |
 | 2026-12-02 | Radar 11/29〜12/1（OpenAI 旧モデル・Redis 8.0・Spring Boot 4.0 の EOL） | ソフトウェアの EOL | C のまま | 移行の代行・診断で、無料の終了通知が先行。選別が EOL に偏っている |
+| 2026-12-03 | 運送業の実運送体制管理簿（2025-04 施行、元請の作成義務） | 新しい法定帳簿 | 不採用（C、38点） | `workspace/day-017/researcher/market_gaps.md`。無料の Excel 雛形（ライナロジクス）と TMS 大手の標準機能が先行、到達経路なし |
+| 2026-12-03 | Gap Engine 上位（OSSInsight 12/4 終了・OSS 代替の一斉起票） | 終了・移行先さがし | C のまま | OSSInsight は 12/2 判定済み。一斉起票は宣伝で需要の証拠にしない |

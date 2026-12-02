@@ -36,3 +36,4 @@
 | 2026-12-02 | Day 16（定期） | 成功 | 指標（Stripe・KeyRelay・店の計測を直接取得、BOOTH・MS Store は未確認）、Gap Engine・Radar・入札朝刊・Demand Map、民泊の法定報告を C、入札の週まとめに都道府県の推定列。gh で他リポジトリの Issue 本文は権限外。有料 API は未使用。**push が 403（Claude の GitHub 接続の権限切れ）で失敗、commit は手元のみ** |
 | 2026-12-02 | （対話）GitHub 接続の修正 | 成功 | claude.ai の GitHub 接続が別アカウント（dadayop999-sketch）だったため 403。オーナーが daisukenakagawa-blip につなぎ直し、Day 16 の push が成功 |
 | 2026-12-02 | （対話）実証C・D の結果確認 | 成功 | オーナー確認：Microsoft Store のはがきの宛名印刷は審査合格・公開中。BOOTH 新設法人の一覧は購入0件（閲覧数は未確認） |
+| 2026-12-03 | Day 17（定期） | 成功（障害あり） | Cloudflare 無料枠切れ（12/2 17:00 UTC〜）で店の関数が fail open、未購入で製品版が開けたのを発見・修正（製品版を関数内に、routes を57規則に）。KeyRelay 1027・店の計測は計測不能。はがきの決済開始1件（未払い）。運送業を C。有料 API は未使用 |
