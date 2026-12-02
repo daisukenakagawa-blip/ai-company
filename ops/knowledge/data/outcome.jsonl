@@ -3,3 +3,5 @@
 {"id": "out-2026-11-27-ext-users-d1", "period": "2026-11-27", "division": "d1", "metric": "Apify 外部利用者（30日）", "value": 0, "measured": true}
 {"id": "out-2026-11-27-shop-pv", "period": "2026-11-27", "division": "d2", "metric": "店の閲覧（実在ページ、11/27 12:46 まで）", "value": 3, "measured": true}
 {"id": "out-2026-11-ai-cost", "period": "2026-11", "division": "hq", "metric": "AI API 費用（円、11月）", "value": 0, "measured": true}
+{"id": "out-2026-12-02-booth-houjin", "period": "2026-11-28〜2026-12-02", "division": "d3", "metric": "BOOTH 新設法人の一覧 購入数", "value": 0, "measured": true, "source": "オーナーの管理画面確認"}
+{"id": "out-2026-12-02-msstore-cert", "period": "2026-11-28〜2026-12-02", "division": "d2", "metric": "Microsoft Store 審査（はがきの宛名印刷）", "value": "合格・公開中", "measured": true, "source": "オーナーがストアのページで確認"}
