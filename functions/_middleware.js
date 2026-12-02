@@ -2,6 +2,7 @@
 // Fail Closed：キーが無い・印が無い・署名が合わない・確かめ直しに失敗した場合は開かない
 import { readToken, verifyPurchase, makeToken, getCookie, cookieHeader, isProduct, page } from "../lib/shop_license.js";
 import { recordView, BEACON, wantsBeacon } from "../lib/shop_metrics.js";
+import { TOOLS } from "../lib/shop_tools.js";
 const TOOL = /^\/([a-z0-9-]+)\/tool(?:\.html)?$/;
 const PRODUCT = /^\/([a-z0-9-]+)\/$/;
 const NOTE = `<div style="background:#fff7ed;border:1px solid #fdba74;color:#7c2d12;padding:12px 16px;margin:12px;border-radius:8px;font-size:14px;line-height:1.7">製品版は、購入後に表示されるリンクから開けます。購入済みで開けない場合は、ページ下の「特定商取引法に基づく表記」にあるお問い合わせ先までご連絡ください。</div>`;
@@ -37,9 +38,11 @@ export async function onRequest({ request, env, next, waitUntil }) {
     if (!v.ok) return page(v.code, v.title, `<p>${v.msg}</p><p><a href="/${slug}/">商品ページへ</a></p>`);
     setCookie = cookieHeader(slug, await makeToken(env.STRIPE_KEY, slug, t.sid));
   }
-  const res = await next();
-  const h = new Headers(res.headers);
+  // 製品版は静的な置き場所に無い（関数が止まっても配信されないように）。埋め込んだ HTML を返す
+  const html = TOOLS[slug];
+  if (typeof html !== "string") return locked(slug, request);
+  const h = new Headers({ "Content-Type": "text/html; charset=utf-8" });
   h.set("Cache-Control", "private, no-store"); h.set("X-Robots-Tag", "noindex");
   if (setCookie) h.append("Set-Cookie", setCookie);
-  return new Response(res.body, { status: res.status, headers: h });
+  return new Response(html, { status: 200, headers: h });
 }

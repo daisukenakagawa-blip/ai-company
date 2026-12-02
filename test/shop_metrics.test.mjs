@@ -4,7 +4,7 @@ import fs from "node:fs"; import os from "node:os"; import path from "node:path"
 const root = path.resolve(path.dirname(url.fileURLToPath(import.meta.url)), "..");
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "metrics-"));
 fs.mkdirSync(path.join(tmp, "lib")); fs.mkdirSync(path.join(tmp, "functions/api"), { recursive: true });
-for (const f of ["lib/shop_links.json", "lib/shop_metrics.js", "functions/_middleware.js", "functions/api/ev.js", "functions/api/stats.js"]) fs.copyFileSync(path.join(root, f), path.join(tmp, f));
+for (const f of ["lib/shop_links.json", "lib/shop_metrics.js", "lib/shop_tools.js", "functions/_middleware.js", "functions/api/ev.js", "functions/api/stats.js"]) fs.copyFileSync(path.join(root, f), path.join(tmp, f));
 fs.writeFileSync(path.join(tmp, "lib/shop_license.js"), fs.readFileSync(path.join(root, "lib/shop_license.js"), "utf8").replace(/from "(.*shop_links\.json)";/, 'from "$1" with { type: "json" };'));
 const M = await import(path.join(tmp, "lib/shop_metrics.js"));
 const MW = await import(path.join(tmp, "functions/_middleware.js"));

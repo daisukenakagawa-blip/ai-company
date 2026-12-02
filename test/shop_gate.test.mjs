@@ -7,6 +7,7 @@ fs.copyFileSync(path.join(root, "lib/shop_links.json"), path.join(tmp, "lib/shop
 const fix = s => s.replace(/from "(.*shop_links\.json)";/, 'from "$1" with { type: "json" };');
 fs.writeFileSync(path.join(tmp, "lib/shop_license.js"), fix(fs.readFileSync(path.join(root, "lib/shop_license.js"), "utf8")));
 fs.copyFileSync(path.join(root, "lib/shop_metrics.js"), path.join(tmp, "lib/shop_metrics.js"));
+fs.copyFileSync(path.join(root, "lib/shop_tools.js"), path.join(tmp, "lib/shop_tools.js"));
 fs.copyFileSync(path.join(root, "functions/_middleware.js"), path.join(tmp, "functions/_middleware.js"));
 fs.copyFileSync(path.join(root, "functions/api/unlock.js"), path.join(tmp, "functions/api/unlock.js"));
 const L = await import(path.join(tmp, "lib/shop_license.js"));
@@ -41,7 +42,9 @@ sessions[SID] = good();
 let r = await un(`p=nafuda&session_id=${SID}`);
 t("正しい購入：製品版へ進み印が出る", r.status === 302 && r.headers.get("Location") === "/nafuda/tool.html" && cookieOf(r).startsWith("gs_nafuda="));
 const ck = cookieOf(r);
-t("印あり：製品版が開く", (await (await mw("/nafuda/tool", ENV, ck)).text()) === "TOOL");
+const TOOLS = (await import(path.join(tmp, "lib/shop_tools.js"))).TOOLS;
+const opened = await mw("/nafuda/tool", ENV, ck);
+t("印あり：製品版が開く（埋め込みの製品版。静的ファイルは使わない）", (await opened.text()) === TOOLS.nafuda && TOOLS.nafuda.length > 100 && opened.headers.get("Cache-Control") === "private, no-store");
 // 改ざん
 const raw = decodeURIComponent(ck.split("=")[1]); const parts = raw.split(".");
 const forged = `gs_nafuda=${encodeURIComponent([parts[0], String(+parts[1] + 999999), parts[2], parts[3]].join("."))}`;
@@ -70,7 +73,7 @@ const stale = await L.makeToken("rk_test_dummy", "nafuda", SID, Date.now() - (L.
 const sc = `gs_nafuda=${encodeURIComponent(stale)}`;
 sessions[SID] = good({ created: now() - 30 * 86400 });
 r = await mw("/nafuda/tool", ENV, sc);
-t("確かめ直し・正常（72時間を過ぎていても）：開き、印を更新", (await r.text()) === "TOOL" && (r.headers.get("Set-Cookie") || "").startsWith("gs_nafuda="));
+t("確かめ直し・正常（72時間を過ぎていても）：開き、印を更新", (await r.text()) === TOOLS.nafuda && (r.headers.get("Set-Cookie") || "").startsWith("gs_nafuda="));
 sessions[SID] = good({ payment_intent: { status: "succeeded", latest_charge: { refunded: true, amount_refunded: info.amount } } });
 t("確かめ直し・返金後：開かない", (await mw("/nafuda/tool", ENV, sc)).status === 403);
 sessions[SID] = "error"; t("確かめ直し・Stripe 障害：開かない", (await mw("/nafuda/tool", ENV, sc)).status === 502);
