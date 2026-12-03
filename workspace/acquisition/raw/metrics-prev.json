@@ -1,15 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-04",
-   "pv": 0,
-   "entries": 0,
-   "buy": 0,
-   "demo_use": 0,
-   "owner": 0,
-   "capped": false
-  },
-  {
    "date": "2026-10-05",
    "pv": 0,
    "entries": 0,
@@ -533,8 +524,17 @@
   },
   {
    "date": "2026-12-02",
-   "pv": 8,
-   "entries": 8,
+   "pv": 44,
+   "entries": 15,
+   "buy": 0,
+   "demo_use": 0,
+   "owner": 0,
+   "capped": false
+  },
+  {
+   "date": "2026-12-03",
+   "pv": 1,
+   "entries": 1,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,16 +542,17 @@
   }
  ],
  "total": {
-  "pv": 73,
-  "entries": 66,
+  "pv": 110,
+  "entries": 74,
   "buy": 0,
   "demo_use": 0,
   "owner": 0
  },
  "pages": {
-  "/": 42,
-  "/atena-hagaki/": 20,
-  "/atena-hagaki/demo.html": 2,
+  "/": 44,
+  "/atena-hagaki/": 27,
+  "/atena-hagaki/demo.html": 4,
+  "/tokushoho.html": 2,
   "/.git/": 1,
   "/admin/backup/": 1,
   "/v1/kv/": 1,
@@ -560,23 +561,48 @@
   "/wp-content/uploads/": 1,
   "/config/": 1,
   "/scoutsuite-report/": 1,
-  "/tokushoho.html": 1
+  "/kibou-kyuu/": 1,
+  "/zaiseki-suii/": 1,
+  "/shift-tenken/": 1,
+  "/lesson-jikanwari/": 1,
+  "/koushu-nittei/": 1,
+  "/lesson-kaisu/": 1,
+  "/gessha-seikyu/": 1,
+  "/happyokai-program/": 1,
+  "/furikae-nokori/": 1,
+  "/kiroku-best/": 1,
+  "/shusseki-ritsu/": 1,
+  "/juchu-jikan/": 1,
+  "/buhin-keisan/": 1,
+  "/zaseki-hyou/": 1,
+  "/fukusu-sentaku/": 1,
+  "/fuutou-atena/": 1,
+  "/touban/": 1,
+  "/tanaoroshi/": 1,
+  "/atena-label/": 1,
+  "/jusho-bunkatsu/": 1,
+  "/csv-ketsugo/": 1,
+  "/mojicode-henkan/": 1,
+  "/tate-yoko/": 1,
+  "/retsu-soroe/": 1,
+  "/renrakusaki/": 1
  },
  "sources": {
-  "（直接・不明）": 58,
+  "（直接・不明）": 62,
+  "ref:msstore": 7,
   "ref:x": 3,
-  "ref:msstore": 3,
   "www.baidu.com": 1,
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
  },
  "countries": {
   "US": 26,
-  "JP": 9,
+  "JP": 15,
   "NL": 7,
   "FI": 6,
   "PL": 5,
   "DE": 2,
   "MX": 2,
+  "GB": 2,
   "SG": 2,
   "HK": 1,
   "FR": 1,
@@ -584,10 +610,10 @@
   "IN": 1,
   "ES": 1,
   "TH": 1,
-  "GB": 1
+  "UA": 1
  },
  "events": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）",
- "saved_at": "2026-12-01T19:56:12+00:00",
+ "saved_at": "2026-12-03T01:07:03+00:00",
  "trigger": "schedule"
 }
