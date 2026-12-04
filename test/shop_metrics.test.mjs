@@ -40,6 +40,9 @@ t("IP や UA は保存しない", !/Mozilla|Chrome|\d+\.\d+\.\d+\.\d+/.test(env.
 const evr = (b, h = {}) => req("/api/ev", h, { method: "POST", body: JSON.stringify(b) });
 t("購入ボタンのクリック", await M.recordEvent(evr({ t: "buy", p: "/kibou-kyuu/" }), env));
 t("お試しの利用", await M.recordEvent(evr({ t: "demo_use", p: "/kibou-kyuu/demo.html" }), env));
+{ const e3 = { UNLOCKS: kv() }; const ok = await M.recordEvent(evr({ t: "demo_use", p: "/kibou-kyuu/demo" }), e3);
+  const s3 = await M.readStats(e3, 1); t("転送後の /x/demo のお試しも数え、demo.html にそろえる", ok && s3.total.demo_use === 1 && s3.events["demo_use /kibou-kyuu/demo.html"] === 1); }
+{ const m = M.BEACON.match(/<script>([\s\S]*)<\/script>/)[1]; let ok = true; try { new Function(m); } catch (e) { ok = false; } t("差し込むスクリプトは文法として正しい", ok); }
 t("知らない出来事は数えない", !(await M.recordEvent(evr({ t: "hack", p: "/kibou-kyuu/" }), env)));
 t("おかしなパスは数えない", !(await M.recordEvent(evr({ t: "buy", p: "https://evil/" }), env)));
 t("壊れた本文でも落ちない", !(await M.recordEvent(req("/api/ev", {}, { method: "POST", body: "{{{" }), env)));
@@ -72,6 +75,7 @@ const r3 = await MW.onRequest({ request: req("/nafuda/tool.html"), env: env3, ne
 t("製品版の鍵は今までどおり（キー無し→商品ページへ）", r3.status === 302);
 const r4 = await MW.onRequest({ request: req("/"), env: broken, next });
 t("計測が壊れてもページは出る", r4.status === 200);
+t("転送後の /x/demo にも差し込む（2026-12-05）", M.wantsBeacon(new URL("https://x/kibou-kyuu/demo")) && M.BEACON.includes("demo(") );
 t("差し込むスクリプトは購入ボタンとお試しだけ", M.BEACON.includes("stripe") && M.BEACON.includes("demo_use") && M.BEACON.length < 800);
 t("差し込み先：商品ページとお試し版", M.wantsBeacon(new URL("https://x/kibou-kyuu/")) && M.wantsBeacon(new URL("https://x/kibou-kyuu/demo.html")) && !M.wantsBeacon(new URL("https://x/")) && !M.wantsBeacon(new URL("https://x/kibou-kyuu/tool.html")) && !M.wantsBeacon(new URL("https://x/guide/")));
 console.log(`${pass} PASS / ${fail} FAIL`);
