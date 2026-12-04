@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-04",
-   "pv": 5,
-   "entries": 3,
+   "pv": 11,
+   "entries": 9,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,15 +542,15 @@
   }
  ],
  "total": {
-  "pv": 118,
-  "entries": 79,
+  "pv": 124,
+  "entries": 85,
   "buy": 0,
   "demo_use": 0,
   "owner": 0
  },
  "pages": {
-  "/": 45,
-  "/atena-hagaki/": 31,
+  "/": 50,
+  "/atena-hagaki/": 32,
   "/atena-hagaki/demo.html": 7,
   "/tokushoho.html": 2,
   "/.git/": 1,
@@ -588,18 +588,18 @@
   "/renrakusaki/": 1
  },
  "sources": {
-  "（直接・不明）": 66,
-  "ref:msstore": 8,
+  "（直接・不明）": 71,
+  "ref:msstore": 9,
   "ref:x": 3,
   "www.baidu.com": 1,
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
  },
  "countries": {
-  "US": 26,
-  "JP": 19,
+  "US": 29,
+  "JP": 20,
   "NL": 7,
   "FI": 7,
-  "PL": 5,
+  "PL": 7,
   "DE": 2,
   "MX": 2,
   "GB": 2,
@@ -614,6 +614,6 @@
  },
  "events": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）",
- "saved_at": "2026-12-04T03:36:09+00:00",
+ "saved_at": "2026-12-04T10:48:24+00:00",
  "trigger": "schedule"
 }
