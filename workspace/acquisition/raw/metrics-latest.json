@@ -1,15 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-06",
-   "pv": 0,
-   "entries": 0,
-   "buy": 0,
-   "demo_use": 0,
-   "owner": 0,
-   "capped": false
-  },
-  {
    "date": "2026-10-07",
    "pv": 0,
    "entries": 0,
@@ -533,7 +524,16 @@
   },
   {
    "date": "2026-12-04",
-   "pv": 11,
+   "pv": 17,
+   "entries": 15,
+   "buy": 0,
+   "demo_use": 0,
+   "owner": 0,
+   "capped": false
+  },
+  {
+   "date": "2026-12-05",
+   "pv": 13,
    "entries": 9,
    "buy": 0,
    "demo_use": 0,
@@ -542,16 +542,16 @@
   }
  ],
  "total": {
-  "pv": 124,
-  "entries": 85,
+  "pv": 143,
+  "entries": 100,
   "buy": 0,
   "demo_use": 0,
   "owner": 0
  },
  "pages": {
-  "/": 50,
-  "/atena-hagaki/": 32,
-  "/atena-hagaki/demo.html": 7,
+  "/": 60,
+  "/atena-hagaki/": 38,
+  "/atena-hagaki/demo.html": 10,
   "/tokushoho.html": 2,
   "/.git/": 1,
   "/admin/backup/": 1,
@@ -588,22 +588,23 @@
   "/renrakusaki/": 1
  },
  "sources": {
-  "（直接・不明）": 71,
-  "ref:msstore": 9,
+  "（直接・不明）": 83,
+  "ref:msstore": 12,
   "ref:x": 3,
   "www.baidu.com": 1,
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
  },
  "countries": {
-  "US": 29,
-  "JP": 20,
-  "NL": 7,
-  "FI": 7,
+  "US": 34,
+  "JP": 24,
+  "NL": 10,
+  "FI": 8,
   "PL": 7,
   "DE": 2,
   "MX": 2,
   "GB": 2,
   "SG": 2,
+  "QA": 2,
   "HK": 1,
   "FR": 1,
   "CN": 1,
@@ -614,6 +615,6 @@
  },
  "events": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）",
- "saved_at": "2026-12-04T11:32:56+00:00",
+ "saved_at": "2026-12-05T03:02:01+00:00",
  "trigger": "schedule"
 }
