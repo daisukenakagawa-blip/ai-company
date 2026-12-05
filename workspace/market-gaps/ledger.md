@@ -27,3 +27,5 @@
 | 2026-12-04 | Adobe Acrobat Pro 2020 買い切り版の認証停止（Radar 最上位） | ソフトウェアのサポート終了 | 保留（C 寄り） | 受け皿（サブスク・無料の PDF 編集）が多く、当社の道具に払う理由がない。認証回避は扱わない |
 | 2026-12-05 | Gap Engine 上位（OSSInsight・OSS 代替の一斉起票・Google CSE の置き換え提案） | 終了・移行先さがし | C のまま | いずれも判定済み。再評価の理由なし |
 | 2026-12-05 | 年賀状の宛名印刷 × Google Workspace Marketplace のアドオン | 新しい売り場・季節需要 | 不採用（今季、46点・L4） | `workspace/day-019/researcher/market_gaps.md`。年賀はがき発行 前年比25.7%減、同種のアドオンが11/20に先行、公開にはオーナーの Google の作業と審査が要り締切に間に合わない |
+| 2026-12-06 | Gap Engine 上位（Core・Runtime・Gateway など API 廃止の一般語）・Radar 12/5（Ubuntu 22.04・Ansible-core 2.20 の EOL、OSSInsight） | ソフトウェアの EOL・移行先さがし | C のまま | `workspace/day-020/researcher/market_gaps.md`。特定のサービスに結びつかない、または無料の公式移行ガイド・有料延長（ESM）が受け皿 |
+| 2026-12-06 | Etsy のデジタルダウンロード（海外の消費者向け売り場） | 売り場の AI 方針の更新（2026-10-22、報道） | 不採用（41点・L2） | `workspace/day-020/researcher/market_gaps.md`。人が関わらないボット生成の出品は削除対象、出品料が売れなくても掛かる、作るのが容易で優位性なし |
