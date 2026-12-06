@@ -1,20 +1,20 @@
 [
  {
   "cluster": "hash/encode/utils",
-  "actors": 3031,
-  "active_u30ge5": 636,
-  "u30_total": 241571,
+  "actors": 3034,
+  "active_u30ge5": 643,
+  "u30_total": 240587,
   "top1": "apify/instagram-scraper",
-  "top1_u30": 73960,
+  "top1_u30": 73532,
   "top1_share": 0.31,
   "top3_share": 0.6,
-  "u30_per_active": 380,
+  "u30_per_active": 374,
   "median_primary_price_usd_top15": 0.0027,
   "free_in_top10": 0,
   "top10": [
    [
     "apify/instagram-scraper",
-    73960,
+    73532,
     606,
     4.7,
     "PAY_PER_EVENT",
@@ -22,7 +22,7 @@
    ],
    [
     "clockworks/tiktok-scraper",
-    38889,
+    38753,
     371,
     4.8,
     "PAY_PER_EVENT",
@@ -30,7 +30,7 @@
    ],
    [
     "apify/instagram-reel-scraper",
-    32139,
+    32125,
     102,
     4.4,
     "PAY_PER_EVENT",
@@ -38,7 +38,7 @@
    ],
    [
     "apify/instagram-hashtag-scraper",
-    25840,
+    25776,
     91,
     3.5,
     "PAY_PER_EVENT",
@@ -46,7 +46,7 @@
    ],
    [
     "apify/instagram-search-scraper",
-    9860,
+    9784,
     32,
     4.8,
     "PAY_PER_EVENT",
@@ -54,7 +54,7 @@
    ],
    [
     "clockworks/tiktok-comments-scraper",
-    7335,
+    7289,
     96,
     4.7,
     "PAY_PER_EVENT",
@@ -62,7 +62,7 @@
    ],
    [
     "clockworks/free-tiktok-scraper",
-    3377,
+    3337,
     74,
     4.8,
     "PAY_PER_EVENT",
@@ -70,7 +70,7 @@
    ],
    [
     "apidojo/tiktok-scraper",
-    2852,
+    2837,
     30,
     4.4,
     "PAY_PER_EVENT",
@@ -78,7 +78,7 @@
    ],
    [
     "clockworks/tiktok-hashtag-scraper",
-    2344,
+    2339,
     30,
     4.9,
     "PAY_PER_EVENT",
@@ -86,7 +86,7 @@
    ],
    [
     "clockworks/tiktok-video-scraper",
-    2190,
+    2181,
     35,
     4.6,
     "PAY_PER_EVENT",
@@ -96,20 +96,20 @@
  },
  {
   "cluster": "rss/feed",
-  "actors": 1535,
+  "actors": 1539,
   "active_u30ge5": 51,
-  "u30_total": 10025,
+  "u30_total": 9921,
   "top1": "harshmaur/reddit-scraper",
-  "top1_u30": 6042,
+  "top1_u30": 5966,
   "top1_share": 0.6,
   "top3_share": 0.72,
-  "u30_per_active": 197,
+  "u30_per_active": 195,
   "median_primary_price_usd_top15": 0.002,
   "free_in_top10": 2,
   "top10": [
    [
     "harshmaur/reddit-scraper",
-    6042,
+    5966,
     43,
     4.7,
     "PAY_PER_EVENT",
@@ -117,7 +117,7 @@
    ],
    [
     "apify/instagram-api-scraper",
-    806,
+    799,
     34,
     3.0,
     "PAY_PER_EVENT",
@@ -125,7 +125,7 @@
    ],
    [
     "memo23/video-audio-transcriber",
-    393,
+    385,
     2,
     5.0,
     "PAY_PER_EVENT",
@@ -133,7 +133,7 @@
    ],
    [
     "tidytools/audio-transcriber",
-    376,
+    378,
     0,
     0,
     "PAY_PER_EVENT",
@@ -141,31 +141,31 @@
    ],
    [
     "radeance/similarweb-scraper",
-    220,
+    221,
     10,
     3.4,
     "PAY_PER_EVENT",
     0.008
    ],
    [
-    "lukaskrivka/article-extractor-smart",
-    127,
-    11,
-    4.8,
-    "FREE",
-    null
-   ],
-   [
     "tidydata/audio-video-transcription",
-    117,
+    120,
     0,
     0,
     "PAY_PER_EVENT",
     0.005
    ],
    [
+    "lukaskrivka/article-extractor-smart",
+    119,
+    11,
+    4.8,
+    "FREE",
+    null
+   ],
+   [
     "santamaria-automations/rss-feed-reader",
-    71,
+    72,
     0,
     0,
     "PAY_PER_EVENT",
@@ -173,7 +173,7 @@
    ],
    [
     "curious_coder/bing-search-scraper",
-    66,
+    65,
     0,
     0,
     "FREE",
@@ -181,7 +181,7 @@
    ],
    [
     "spokentext/spotify-podcast-transcript",
-    59,
+    56,
     0,
     0,
     "PAY_PER_EVENT",
@@ -192,10 +192,10 @@
  {
   "cluster": "text-utils(lang detect/sentiment/keywords offline)",
   "actors": 1657,
-  "active_u30ge5": 153,
-  "u30_total": 9766,
+  "active_u30ge5": 151,
+  "u30_total": 9636,
   "top1": "fatihtahta/reddit-scraper-search-fast",
-  "top1_u30": 3169,
+  "top1_u30": 3108,
   "top1_share": 0.32,
   "top3_share": 0.45,
   "u30_per_active": 64,
@@ -204,7 +204,7 @@
   "top10": [
    [
     "fatihtahta/reddit-scraper-search-fast",
-    3169,
+    3108,
     25,
     4.1,
     "PAY_PER_EVENT",
@@ -212,7 +212,7 @@
    ],
    [
     "thewolves/appstore-reviews-scraper",
-    643,
+    631,
     10,
     5.0,
     "PAY_PER_EVENT",
@@ -220,7 +220,7 @@
    ],
    [
     "thewolves/google-play-reviews-scraper",
-    594,
+    581,
     8,
     4.0,
     "PAY_PER_EVENT",
@@ -228,7 +228,7 @@
    ],
    [
     "practicaltools/apify-reddit-api",
-    430,
+    421,
     5,
     5,
     "PAY_PER_EVENT",
@@ -236,7 +236,7 @@
    ],
    [
     "scraper_one/x-post-replies-scraper",
-    270,
+    260,
     9,
     3.3,
     "PAY_PER_EVENT",
@@ -244,7 +244,7 @@
    ],
    [
     "harshmaur/reddit-comments-scraper",
-    226,
+    224,
     5,
     5.0,
     "PAY_PER_EVENT",
@@ -252,7 +252,7 @@
    ],
    [
     "zen-studio/g2-reviews-scraper",
-    189,
+    185,
     4,
     2.7,
     "PAY_PER_EVENT",
@@ -276,7 +276,7 @@
    ],
    [
     "code-node-tools/google-play-reviews-scraper",
-    122,
+    120,
     0,
     0,
     "PAY_PER_EVENT",
@@ -288,26 +288,34 @@
   "cluster": "email-verify(MX/SMTP)",
   "actors": 519,
   "active_u30ge5": 72,
-  "u30_total": 8061,
+  "u30_total": 8128,
   "top1": "bounceverify/bounceverify-email-verifier",
-  "top1_u30": 3326,
+  "top1_u30": 3314,
   "top1_share": 0.41,
   "top3_share": 0.51,
-  "u30_per_active": 112,
+  "u30_per_active": 113,
   "median_primary_price_usd_top15": 0.0025,
   "free_in_top10": 0,
   "top10": [
    [
     "bounceverify/bounceverify-email-verifier",
-    3326,
+    3314,
     5,
     4.8,
     "PAY_PER_EVENT",
     0.00089
    ],
    [
+    "blessiticus/email-verifier-pro",
+    399,
+    25,
+    5,
+    "PAY_PER_EVENT",
+    0.00085
+   ],
+   [
     "michael.g/email-verifier-validator",
-    415,
+    395,
     37,
     4.7,
     "PAY_PER_EVENT",
@@ -315,23 +323,15 @@
    ],
    [
     "data-slayer/instagram-user-info-scraper-cookieless",
-    366,
+    368,
     0,
     0,
     "PAY_PER_EVENT",
     0.0045
    ],
    [
-    "blessiticus/email-verifier-pro",
-    308,
-    25,
-    5,
-    "PAY_PER_EVENT",
-    0.00085
-   ],
-   [
     "curious_coder/similarweb-scraper",
-    288,
+    287,
     6,
     4.5,
     "PAY_PER_EVENT",
@@ -339,7 +339,7 @@
    ],
    [
     "automation-lab/website-contact-finder",
-    272,
+    273,
     0,
     0,
     "PAY_PER_EVENT",
@@ -347,31 +347,31 @@
    ],
    [
     "pnda/email-verifier",
-    261,
+    264,
     5,
     4.5,
     "PAY_PER_EVENT",
     0.00095
    ],
    [
-    "devil_port369-owner/instagram-email-phone-scraper-pay-per-result",
-    230,
-    17,
-    4.0,
-    "PAY_PER_EVENT",
-    0.05
-   ],
-   [
     "radeance/similarweb-scraper",
-    220,
+    221,
     10,
     3.4,
     "PAY_PER_EVENT",
     0.008
    ],
    [
+    "devil_port369-owner/instagram-email-phone-scraper-pay-per-result",
+    219,
+    17,
+    4.0,
+    "PAY_PER_EVENT",
+    0.05
+   ],
+   [
     "cold_email_master/bulk-email-verifier-validator",
-    210,
+    212,
     0,
     0,
     "PAY_PER_EVENT",
@@ -381,20 +381,20 @@
  },
  {
   "cluster": "data-validation(iban/vat/json schema)",
-  "actors": 1370,
+  "actors": 1380,
   "active_u30ge5": 50,
-  "u30_total": 7403,
+  "u30_total": 7485,
   "top1": "bounceverify/bounceverify-email-verifier",
-  "top1_u30": 3326,
-  "top1_share": 0.45,
-  "top3_share": 0.58,
-  "u30_per_active": 148,
+  "top1_u30": 3314,
+  "top1_share": 0.44,
+  "top3_share": 0.57,
+  "u30_per_active": 150,
   "median_primary_price_usd_top15": 0.0025,
   "free_in_top10": 0,
   "top10": [
    [
     "bounceverify/bounceverify-email-verifier",
-    3326,
+    3314,
     5,
     4.8,
     "PAY_PER_EVENT",
@@ -409,24 +409,24 @@
     0.007
    ],
    [
-    "michael.g/email-verifier-validator",
-    415,
-    37,
-    4.7,
-    "PAY_PER_EVENT",
-    0.1
-   ],
-   [
     "blessiticus/email-verifier-pro",
-    308,
+    399,
     25,
     5,
     "PAY_PER_EVENT",
     0.00085
    ],
    [
+    "michael.g/email-verifier-validator",
+    395,
+    37,
+    4.7,
+    "PAY_PER_EVENT",
+    0.1
+   ],
+   [
     "checkthatphone/phone-validator",
-    239,
+    266,
     3,
     5,
     "PAY_PER_EVENT",
@@ -434,7 +434,7 @@
    ],
    [
     "cold_email_master/bulk-email-verifier-validator",
-    210,
+    212,
     0,
     0,
     "PAY_PER_EVENT",
@@ -466,7 +466,7 @@
    ],
    [
     "mu0i/email-verifier",
-    99,
+    98,
     0,
     0,
     "PAY_PER_EVENT",
@@ -476,11 +476,11 @@
  },
  {
   "cluster": "dataset-merge/dedup/transform",
-  "actors": 1850,
-  "active_u30ge5": 131,
-  "u30_total": 6014,
+  "actors": 1855,
+  "active_u30ge5": 132,
+  "u30_total": 6020,
   "top1": "lukaskrivka/dedup-datasets-limited-permissions",
-  "top1_u30": 688,
+  "top1_u30": 685,
   "top1_share": 0.11,
   "top3_share": 0.2,
   "u30_per_active": 46,
@@ -489,7 +489,7 @@
   "top10": [
    [
     "lukaskrivka/dedup-datasets-limited-permissions",
-    688,
+    685,
     0,
     0,
     "FREE",
@@ -505,47 +505,47 @@
    ],
    [
     "memo23/wellfound-jobs-scraper",
-    232,
+    242,
     3,
     5,
     "PAY_PER_EVENT",
     0.00099
    ],
    [
-    "memo23/remote-jobs-aggregator",
-    232,
-    2,
-    5.0,
-    "PAY_PER_EVENT",
-    0.00199
-   ],
-   [
     "memo23/instagram-hashtag-scraper",
-    225,
+    226,
     1,
     4,
     "PAY_PER_EVENT",
     0.001
    ],
    [
-    "memo23/linkedin-jobs-scraper",
-    137,
-    1,
-    5,
+    "memo23/remote-jobs-aggregator",
+    222,
+    2,
+    5.0,
     "PAY_PER_EVENT",
-    0.00069
+    0.00199
    ],
    [
     "humble-echidna/dataset-transform",
-    134,
+    135,
     0,
     0,
     "PAY_PER_EVENT",
     0.001
    ],
    [
+    "memo23/linkedin-jobs-scraper",
+    131,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.00069
+   ],
+   [
     "meka.im/linkedin-jobs-scraper",
-    122,
+    120,
     0,
     0,
     "PAY_PER_EVENT",
@@ -561,7 +561,7 @@
    ],
    [
     "get_anything/gcc-jobs-aggregator",
-    114,
+    110,
     2,
     5.0,
     "PAY_PER_EVENT",
@@ -571,20 +571,20 @@
  },
  {
   "cluster": "screenshot",
-  "actors": 946,
+  "actors": 950,
   "active_u30ge5": 48,
-  "u30_total": 4739,
+  "u30_total": 4768,
   "top1": "apify/screenshot-url",
-  "top1_u30": 2103,
-  "top1_share": 0.44,
-  "top3_share": 0.57,
+  "top1_u30": 2133,
+  "top1_share": 0.45,
+  "top3_share": 0.58,
   "u30_per_active": 99,
   "median_primary_price_usd_top15": 0.00349,
   "free_in_top10": 1,
   "top10": [
    [
     "apify/screenshot-url",
-    2103,
+    2133,
     20,
     3.9,
     "FREE",
@@ -592,7 +592,7 @@
    ],
    [
     "cheapapi/website-screenshot-api",
-    362,
+    363,
     1,
     5,
     "PAY_PER_EVENT",
@@ -608,7 +608,7 @@
    ],
    [
     "solidcode/google-play-apps-scraper",
-    178,
+    179,
     0,
     0,
     "PAY_PER_EVENT",
@@ -624,7 +624,7 @@
    ],
    [
     "zenomastro/image-ocr-text-extractor",
-    140,
+    139,
     0,
     0,
     "PAY_PER_EVENT",
@@ -666,20 +666,20 @@
  },
  {
   "cluster": "ocr(local)",
-  "actors": 834,
+  "actors": 837,
   "active_u30ge5": 42,
-  "u30_total": 3686,
+  "u30_total": 3658,
   "top1": "apify/facebook-photos-scraper",
-  "top1_u30": 707,
+  "top1_u30": 702,
   "top1_share": 0.19,
-  "top3_share": 0.44,
-  "u30_per_active": 88,
+  "top3_share": 0.43,
+  "u30_per_active": 87,
   "median_primary_price_usd_top15": 0.00499,
   "free_in_top10": 0,
   "top10": [
    [
     "apify/facebook-photos-scraper",
-    707,
+    702,
     10,
     4.7,
     "PAY_PER_EVENT",
@@ -687,7 +687,7 @@
    ],
    [
     "afanasenko/instagram-reel-script-extractor",
-    622,
+    603,
     0,
     0,
     "PAY_PER_EVENT",
@@ -695,7 +695,7 @@
    ],
    [
     "borderline/google-lens",
-    279,
+    271,
     4,
     3.9,
     "PAY_PER_EVENT",
@@ -719,7 +719,7 @@
    ],
    [
     "zenomastro/image-ocr-text-extractor",
-    140,
+    139,
     0,
     0,
     "PAY_PER_EVENT",
@@ -735,9 +735,17 @@
    ],
    [
     "apify/facebook-hashtag-scraper",
-    104,
+    105,
     6,
     4.2,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "rainminer/instagram-post-text-extractor",
+    69,
+    1,
+    5,
     "PAY_PER_EVENT",
     0.005
    ],
@@ -748,22 +756,14 @@
     0,
     "PAY_PER_EVENT",
     0.00398
-   ],
-   [
-    "rainminer/instagram-post-text-extractor",
-    68,
-    1,
-    5,
-    "PAY_PER_EVENT",
-    0.005
    ]
   ]
  },
  {
   "cluster": "tech-stack detect",
-  "actors": 1589,
+  "actors": 1593,
   "active_u30ge5": 65,
-  "u30_total": 3193,
+  "u30_total": 3187,
   "top1": "trakk/similarweb-scraper",
   "top1_u30": 416,
   "top1_share": 0.13,
@@ -798,7 +798,7 @@
    ],
    [
     "builtwith/builtwith-official-technology-scraper",
-    146,
+    145,
     5,
     5,
     "PAY_PER_EVENT",
@@ -814,7 +814,7 @@
    ],
    [
     "parsebird/hiring-cafe-scraper",
-    72,
+    70,
     1,
     5,
     "PAY_PER_EVENT",
@@ -846,7 +846,7 @@
    ],
    [
     "atomus/linkedin-company-scraper",
-    46,
+    45,
     3,
     5.0,
     "PAY_PER_EVENT",
@@ -856,32 +856,32 @@
  },
  {
   "cluster": "url-utils(redirect/broken links/status)",
-  "actors": 1077,
+  "actors": 1082,
   "active_u30ge5": 41,
-  "u30_total": 2732,
-  "top1": "pnda/semrush-keyword",
-  "top1_u30": 465,
+  "u30_total": 2730,
+  "top1": "trakk/ahrefs-seo-scraper",
+  "top1_u30": 454,
   "top1_share": 0.17,
-  "top3_share": 0.37,
+  "top3_share": 0.36,
   "u30_per_active": 67,
   "median_primary_price_usd_top15": 0.006,
   "free_in_top10": 0,
   "top10": [
    [
-    "pnda/semrush-keyword",
-    465,
-    9,
-    4.9,
-    "PAY_PER_EVENT",
-    0.006
-   ],
-   [
     "trakk/ahrefs-seo-scraper",
-    447,
+    454,
     0,
     0,
     "PAY_PER_EVENT",
     0.0036
+   ],
+   [
+    "pnda/semrush-keyword",
+    451,
+    9,
+    4.9,
+    "PAY_PER_EVENT",
+    0.006
    ],
    [
     "santhej/backlink-checker",
@@ -940,31 +940,31 @@
     1e-05
    ],
    [
-    "ryanclinton/wayback-machine-search",
-    41,
+    "cheapapi/backlink-checker",
+    42,
     0,
     0,
     "PAY_PER_EVENT",
-    0.0035
+    0.035
    ]
   ]
  },
  {
   "cluster": "qr/barcode",
-  "actors": 718,
+  "actors": 721,
   "active_u30ge5": 53,
-  "u30_total": 2402,
+  "u30_total": 2412,
   "top1": "silentflow/jd-products-scraper",
-  "top1_u30": 251,
+  "top1_u30": 243,
   "top1_share": 0.1,
   "top3_share": 0.28,
-  "u30_per_active": 45,
+  "u30_per_active": 46,
   "median_primary_price_usd_top15": 0.0025,
   "free_in_top10": 0,
   "top10": [
    [
     "silentflow/jd-products-scraper",
-    251,
+    243,
     0,
     0,
     "PAY_PER_EVENT",
@@ -988,7 +988,7 @@
    ],
    [
     "autofacts/shopify",
-    187,
+    191,
     7,
     4.2,
     "PAY_PER_EVENT",
@@ -1004,7 +1004,7 @@
    ],
    [
     "memo23/amazon-search",
-    81,
+    88,
     1,
     5,
     "PAY_PER_EVENT",
@@ -1020,11 +1020,19 @@
    ],
    [
     "apimy/idealo-scraper",
-    52,
+    53,
     2,
     5,
     "PAY_PER_EVENT",
     0.0039
+   ],
+   [
+    "cocomoon/oliveyoung-scraper",
+    49,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.004
    ],
    [
     "gochujang/image-ocr-extractor",
@@ -1033,22 +1041,14 @@
     0,
     "PAY_PER_EVENT",
     0.003
-   ],
-   [
-    "cocomoon/oliveyoung-scraper",
-    47,
-    0,
-    0,
-    "PAY_PER_EVENT",
-    0.004
    ]
   ]
  },
  {
   "cluster": "sitemap/robots",
-  "actors": 2188,
+  "actors": 2190,
   "active_u30ge5": 30,
-  "u30_total": 2312,
+  "u30_total": 2317,
   "top1": "automation-lab/bulk-url-status-checker",
   "top1_u30": 85,
   "top1_share": 0.04,
@@ -1083,7 +1083,7 @@
    ],
    [
     "topapi/website-content-crawler",
-    42,
+    44,
     0,
     0,
     "PAY_PER_EVENT",
@@ -1114,6 +1114,14 @@
     0.0015
    ],
    [
+    "boxbox10/sitemap-extractor",
+    32,
+    0,
+    0,
+    "FREE",
+    null
+   ],
+   [
     "memo23/pitchbook-scraper",
     31,
     1,
@@ -1122,16 +1130,8 @@
     0.012
    ],
    [
-    "boxbox10/sitemap-extractor",
-    29,
-    0,
-    0,
-    "FREE",
-    null
-   ],
-   [
     "fayoussef/seo-geo-aeo-audit",
-    21,
+    22,
     0,
     0,
     "PAY_PER_EVENT",
@@ -1141,11 +1141,11 @@
  },
  {
   "cluster": "image-convert/compress/resize",
-  "actors": 863,
+  "actors": 870,
   "active_u30ge5": 39,
-  "u30_total": 1916,
+  "u30_total": 1921,
   "top1": "cheapapi/website-screenshot-api",
-  "top1_u30": 362,
+  "top1_u30": 363,
   "top1_share": 0.19,
   "top3_share": 0.37,
   "u30_per_active": 49,
@@ -1154,7 +1154,7 @@
   "top10": [
    [
     "cheapapi/website-screenshot-api",
-    362,
+    363,
     1,
     5,
     "PAY_PER_EVENT",
@@ -1178,7 +1178,7 @@
    ],
    [
     "marielise.dev/image-converter",
-    134,
+    137,
     0,
     0,
     "PAY_PER_EVENT",
@@ -1186,7 +1186,7 @@
    ],
    [
     "gazidev/base64-file-converter",
-    53,
+    56,
     0,
     0,
     "PAY_PER_EVENT",
@@ -1236,16 +1236,16 @@
  },
  {
   "cluster": "accessibility/lighthouse audit",
-  "actors": 1074,
+  "actors": 1078,
   "active_u30ge5": 32,
-  "u30_total": 1750,
+  "u30_total": 1754,
   "top1": "josh99smith/pagespeed-insights-audit",
   "top1_u30": 179,
   "top1_share": 0.1,
   "top3_share": 0.2,
   "u30_per_active": 55,
   "median_primary_price_usd_top15": 0.008,
-  "free_in_top10": 1,
+  "free_in_top10": 2,
   "top10": [
    [
     "josh99smith/pagespeed-insights-audit",
@@ -1281,7 +1281,7 @@
    ],
    [
     "neverempty/pagespeed-lighthouse-audit",
-    44,
+    45,
     0,
     0,
     "PAY_PER_EVENT",
@@ -1320,31 +1320,31 @@
     0.005
    ],
    [
-    "seemuapps/image-captioner",
-    31,
+    "boxbox10/sitemap-extractor",
+    32,
     0,
     0,
-    "PAY_PER_EVENT",
-    0.012
+    "FREE",
+    null
    ]
   ]
  },
  {
   "cluster": "domain-availability/whois/rdap/dns",
-  "actors": 1184,
+  "actors": 1186,
   "active_u30ge5": 30,
-  "u30_total": 1667,
+  "u30_total": 1660,
   "top1": "vortex_data/similarweb-scraper",
-  "top1_u30": 142,
-  "top1_share": 0.09,
+  "top1_u30": 139,
+  "top1_share": 0.08,
   "top3_share": 0.19,
-  "u30_per_active": 56,
+  "u30_per_active": 55,
   "median_primary_price_usd_top15": 0.002,
   "free_in_top10": 1,
   "top10": [
    [
     "vortex_data/similarweb-scraper",
-    142,
+    139,
     2,
     5,
     "PAY_PER_EVENT",
@@ -1426,7 +1426,7 @@
  },
  {
   "cluster": "favicon/meta/og tags",
-  "actors": 613,
+  "actors": 614,
   "active_u30ge5": 19,
   "u30_total": 1172,
   "top1": "moonweil/url-screenshot-api",
@@ -1447,7 +1447,7 @@
    ],
    [
     "premiumscraper/facebook-pages-profile-scraper",
-    119,
+    117,
     1,
     5,
     "PAY_PER_EVENT",
@@ -1521,20 +1521,20 @@
  },
  {
   "cluster": "phone-validate(offline)",
-  "actors": 312,
+  "actors": 314,
   "active_u30ge5": 20,
-  "u30_total": 835,
+  "u30_total": 856,
   "top1": "checkthatphone/phone-validator",
-  "top1_u30": 239,
-  "top1_share": 0.29,
-  "top3_share": 0.46,
-  "u30_per_active": 42,
+  "top1_u30": 266,
+  "top1_share": 0.31,
+  "top3_share": 0.48,
+  "u30_per_active": 43,
   "median_primary_price_usd_top15": 0.004,
   "free_in_top10": 0,
   "top10": [
    [
     "checkthatphone/phone-validator",
-    239,
+    266,
     3,
     5,
     "PAY_PER_EVENT",
@@ -1542,7 +1542,7 @@
    ],
    [
     "memo23/phone-enrichment",
-    82,
+    78,
     0,
     0,
     "PAY_PER_EVENT",
@@ -1558,7 +1558,7 @@
    ],
    [
     "clearpath/telegram-phone-number-validator",
-    28,
+    27,
     2,
     5,
     "PAY_PER_EVENT",
@@ -1615,116 +1615,21 @@
   ]
  },
  {
-  "cluster": "html-to-markdown/text",
-  "actors": 788,
-  "active_u30ge5": 14,
-  "u30_total": 808,
-  "top1": "fastcrawler/x-twitter-article-to-markdown",
-  "top1_u30": 53,
-  "top1_share": 0.07,
-  "top3_share": 0.15,
-  "u30_per_active": 58,
-  "median_primary_price_usd_top15": 0.0035,
-  "free_in_top10": 1,
-  "top10": [
-   [
-    "fastcrawler/x-twitter-article-to-markdown",
-    53,
-    0,
-    0,
-    "PAY_PER_EVENT",
-    0.01
-   ],
-   [
-    "shelvick/smart-page-fetcher",
-    41,
-    0,
-    0,
-    "PAY_PER_EVENT",
-    0.0005
-   ],
-   [
-    "gochujang/pdf-text-extractor",
-    29,
-    0,
-    0,
-    "PAY_PER_EVENT",
-    0.005
-   ],
-   [
-    "epctex/web-fetch",
-    17,
-    0,
-    0,
-    "PAY_PER_EVENT",
-    0.0004
-   ],
-   [
-    "epctex/web-fetch-api",
-    10,
-    0,
-    0,
-    "PAY_PER_EVENT",
-    0.0004
-   ],
-   [
-    "parsebird/x-twitter-article-markdown",
-    8,
-    0,
-    0,
-    "PAY_PER_EVENT",
-    0.00599
-   ],
-   [
-    "seemuapps/x-article-to-markdown-scraper",
-    8,
-    0,
-    0,
-    "PAY_PER_EVENT",
-    0.02
-   ],
-   [
-    "xtech/news-source-crawler",
-    7,
-    3,
-    4.8,
-    "PAY_PER_EVENT",
-    0.001562536477
-   ],
-   [
-    "macheta/justhtml-link-to-markdown",
-    7,
-    1,
-    5,
-    "FREE",
-    null
-   ],
-   [
-    "extremescrapes/webpage-to-markdown",
-    6,
-    4,
-    5.0,
-    "PAY_PER_EVENT",
-    0.05
-   ]
-  ]
- },
- {
   "cluster": "pdf-tools(merge/split/convert)",
-  "actors": 658,
+  "actors": 660,
   "active_u30ge5": 10,
-  "u30_total": 805,
+  "u30_total": 809,
   "top1": "automation-lab/pdf-text-extractor",
-  "top1_u30": 147,
+  "top1_u30": 148,
   "top1_share": 0.18,
-  "top3_share": 0.28,
-  "u30_per_active": 80,
+  "top3_share": 0.29,
+  "u30_per_active": 81,
   "median_primary_price_usd_top15": 0.005,
   "free_in_top10": 1,
   "top10": [
    [
     "automation-lab/pdf-text-extractor",
-    147,
+    148,
     0,
     0,
     "PAY_PER_EVENT",
@@ -1732,7 +1637,7 @@
    ],
    [
     "gazidev/base64-file-converter",
-    53,
+    56,
     0,
     0,
     "PAY_PER_EVENT",
@@ -1805,13 +1710,108 @@
   ]
  },
  {
+  "cluster": "html-to-markdown/text",
+  "actors": 789,
+  "active_u30ge5": 14,
+  "u30_total": 809,
+  "top1": "fastcrawler/x-twitter-article-to-markdown",
+  "top1_u30": 53,
+  "top1_share": 0.07,
+  "top3_share": 0.15,
+  "u30_per_active": 58,
+  "median_primary_price_usd_top15": 0.0035,
+  "free_in_top10": 1,
+  "top10": [
+   [
+    "fastcrawler/x-twitter-article-to-markdown",
+    53,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.01
+   ],
+   [
+    "shelvick/smart-page-fetcher",
+    41,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0005
+   ],
+   [
+    "gochujang/pdf-text-extractor",
+    29,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "epctex/web-fetch",
+    17,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0004
+   ],
+   [
+    "epctex/web-fetch-api",
+    12,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0004
+   ],
+   [
+    "seemuapps/x-article-to-markdown-scraper",
+    8,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.02
+   ],
+   [
+    "xtech/news-source-crawler",
+    7,
+    3,
+    4.8,
+    "PAY_PER_EVENT",
+    0.001562536477
+   ],
+   [
+    "macheta/justhtml-link-to-markdown",
+    7,
+    1,
+    5,
+    "FREE",
+    null
+   ],
+   [
+    "parsebird/x-twitter-article-markdown",
+    7,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.00599
+   ],
+   [
+    "extremescrapes/webpage-to-markdown",
+    6,
+    4,
+    5.0,
+    "PAY_PER_EVENT",
+    0.05
+   ]
+  ]
+ },
+ {
   "cluster": "file/format convert(xlsx/xml/yaml)",
-  "actors": 394,
+  "actors": 400,
   "active_u30ge5": 12,
-  "u30_total": 598,
+  "u30_total": 597,
   "top1": "humble-echidna/dataset-transform",
-  "top1_u30": 134,
-  "top1_share": 0.22,
+  "top1_u30": 135,
+  "top1_share": 0.23,
   "top3_share": 0.36,
   "u30_per_active": 50,
   "median_primary_price_usd_top15": 0.002,
@@ -1819,31 +1819,31 @@
   "top10": [
    [
     "humble-echidna/dataset-transform",
-    134,
+    135,
     0,
     0,
     "PAY_PER_EVENT",
     0.001
    ],
    [
-    "igolaizola/x-twitter-scraper-ppe",
-    40,
-    6,
-    5,
-    "PAY_PER_EVENT",
-    0.0003
-   ],
-   [
     "gazidev/dataset-filter-transform",
-    40,
+    41,
     0,
     0,
     "PAY_PER_EVENT",
     0.0002
    ],
    [
+    "igolaizola/x-twitter-scraper-ppe",
+    38,
+    6,
+    5,
+    "PAY_PER_EVENT",
+    0.0003
+   ],
+   [
     "eliai/excel-to-json",
-    19,
+    18,
     0,
     0,
     "PAY_PER_EVENT",
@@ -1851,7 +1851,7 @@
    ],
    [
     "radeance/kununu-reviews-scraper",
-    16,
+    17,
     3,
     5.0,
     "PAY_PER_EVENT",
@@ -1875,7 +1875,7 @@
    ],
    [
     "tinplatelabs/dataset-toolkit",
-    11,
+    10,
     0,
     0,
     "PAY_PER_EVENT",
@@ -1901,9 +1901,9 @@
  },
  {
   "cluster": "ssl/security-headers check",
-  "actors": 507,
+  "actors": 510,
   "active_u30ge5": 4,
-  "u30_total": 430,
+  "u30_total": 431,
   "top1": "lergassy/domain-intelligence-scraper",
   "top1_u30": 11,
   "top1_share": 0.03,
@@ -1998,9 +1998,9 @@
   "cluster": "address-parse/normalize",
   "actors": 235,
   "active_u30ge5": 7,
-  "u30_total": 268,
+  "u30_total": 267,
   "top1": "kaix/google-geocoding-scraper",
-  "top1_u30": 36,
+  "top1_u30": 35,
   "top1_share": 0.13,
   "top3_share": 0.21,
   "u30_per_active": 38,
@@ -2009,7 +2009,7 @@
   "top10": [
    [
     "kaix/google-geocoding-scraper",
-    36,
+    35,
     1,
     5,
     "PAY_PER_EVENT",
