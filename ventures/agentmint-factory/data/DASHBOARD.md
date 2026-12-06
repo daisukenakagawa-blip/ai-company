@@ -1,9 +1,9 @@
-# AgentMint Factory ダッシュボード（2026-12-05）
+# AgentMint Factory ダッシュボード（2026-12-06）
 
 ## 費用0円の見張り
 
-- 判定：**OK**（2026-12-05T09:12:59+00:00）
-- Apify：プラン FREE、今月の利用 $0.026892014756600746 / 上限 $5（0.0054）
+- 判定：**OK**（2026-12-06T03:17:22+00:00）
+- Apify：プラン FREE、今月の利用 $0.026968523240162787 / 上限 $5（0.0054）
 - GitHub：公開リポジトリ=True
 - 外部への支払い：0円
 
@@ -13,9 +13,9 @@
 
 | 商品 | 状態 | 外部の利用者（30日） | 外部の実行（30日） | 自分の実行（30日） | 失敗率 | 有料利用者 | 売上 USD | 手数料 USD | 計算費 USD | 純利益 USD | 自分の試験費 USD（無料枠） |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| preponderant_swift/dataset-merge-dedup | 公開 2026-11-27 8:14 JST（Pay per event $0.20/1,000件、本人確認は審査中） | 0 | 0 | 11 |  | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 0 |
-| preponderant_swift/image-convert-compress | private・開発停止中（2026-11-27 オーナー方針） | 0 | 0 | 2 |  | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 0 |
-| preponderant_swift/pdf-text-extract | private・開発停止中（2026-11-27 オーナー方針） | 0 | 0 | 1 |  | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 0 |
+| preponderant_swift/dataset-merge-dedup | 公開 2026-11-27 8:14 JST（Pay per event $0.20/1,000件、本人確認は審査中） | 0 | 0 | 10 |  | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 0 |
+| preponderant_swift/image-convert-compress | private・開発停止中（2026-11-27 オーナー方針） | 0 | 0 | 0 |  | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 0 |
+| preponderant_swift/pdf-text-extract | private・開発停止中（2026-11-27 オーナー方針） | 0 | 0 | 0 |  | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 0 |
 
 ## 料金設定の確認（二重課金の防止）
 
@@ -29,13 +29,13 @@
 
 | Actor | 30日利用者 | 30日実行 | 失敗率 |
 |---|---|---|---|
-| lukaskrivka/dedup-datasets-limited-permissions | 687 | 1966 | 0.645 |
-| humble-echidna/dataset-transform | 130 | 1188 | 0.01 |
-| rl1987/jq-helper | 127 | 229 | 0.004 |
-| nerolabs/dataset-filter-transform | 49 | 533 | 0.088 |
-| saliga/dataset-merge-dedupe | 66 | 437 | 0.009 |
-| tidydata/merge-dedupe-datasets | 81 | 984 | 0.003 |
-| marielise.dev/image-converter | 134 | 1430 | 0.097 |
-| gazidev/base64-file-converter | 49 | 219 | 0.005 |
-| memo23/pdf-text-extractor | 151 | 22964 | 0.001 |
-| automation-lab/pdf-text-extractor | 145 | 1473 | 0.006 |
+| lukaskrivka/dedup-datasets-limited-permissions | 688 | 2016 | 0.642 |
+| humble-echidna/dataset-transform | 134 | 1192 | 0.011 |
+| rl1987/jq-helper | 127 | 241 | 0.004 |
+| nerolabs/dataset-filter-transform | 49 | 542 | 0.087 |
+| saliga/dataset-merge-dedupe | 64 | 447 | 0.009 |
+| tidydata/merge-dedupe-datasets | 84 | 996 | 0.003 |
+| marielise.dev/image-converter | 134 | 1479 | 0.095 |
+| gazidev/base64-file-converter | 53 | 247 | 0.004 |
+| memo23/pdf-text-extractor | 147 | 22968 | 0.001 |
+| automation-lab/pdf-text-extractor | 147 | 1491 | 0.006 |
