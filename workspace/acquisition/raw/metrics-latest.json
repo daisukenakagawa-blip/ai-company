@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-06",
-   "pv": 25,
-   "entries": 4,
+   "pv": 27,
+   "entries": 6,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,14 +542,14 @@
   }
  ],
  "total": {
-  "pv": 177,
-  "entries": 112,
+  "pv": 179,
+  "entries": 114,
   "buy": 0,
   "demo_use": 0,
   "owner": 0
  },
  "pages": {
-  "/": 66,
+  "/": 68,
   "/atena-hagaki/": 44,
   "/atena-hagaki/demo.html": 11,
   "/tokushoho.html": 2,
@@ -594,14 +594,14 @@
   "/eigyo-calendar/": 1
  },
  "sources": {
-  "（直接・不明）": 92,
+  "（直接・不明）": 94,
   "ref:msstore": 15,
   "ref:x": 3,
   "www.baidu.com": 1,
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
  },
  "countries": {
-  "US": 34,
+  "US": 36,
   "JP": 30,
   "NL": 10,
   "PL": 10,
@@ -621,6 +621,6 @@
  },
  "events": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）",
- "saved_at": "2026-12-06T03:56:40+00:00",
+ "saved_at": "2026-12-06T10:55:22+00:00",
  "trigger": "schedule"
 }
