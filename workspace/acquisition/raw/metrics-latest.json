@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-07",
-   "pv": 3,
-   "entries": 2,
+   "pv": 9,
+   "entries": 7,
    "buy": 0,
    "demo_use": 0,
    "owner": 2,
@@ -542,16 +542,16 @@
   }
  ],
  "total": {
-  "pv": 205,
-  "entries": 137,
+  "pv": 211,
+  "entries": 142,
   "buy": 0,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/": 69,
-  "/atena-hagaki/": 52,
-  "/atena-hagaki/demo.html": 14,
+  "/": 72,
+  "/atena-hagaki/": 54,
+  "/atena-hagaki/demo.html": 15,
   "/tate-yoko/": 3,
   "/retsu-soroe/": 3,
   "/tokushoho.html": 2,
@@ -599,19 +599,20 @@
   "/json-csv/": 1
  },
  "sources": {
-  "（直接・不明）": 105,
+  "（直接・不明）": 109,
   "ref:msstore": 19,
   "www.google.com": 8,
   "ref:x": 3,
   "www.baidu.com": 1,
-  "darsycertificationconsumer-wu2.azurewebsites.net": 1
+  "darsycertificationconsumer-wu2.azurewebsites.net": 1,
+  "www.google.co.jp": 1
  },
  "countries": {
-  "US": 51,
-  "JP": 38,
+  "US": 52,
+  "JP": 41,
   "NL": 10,
+  "FI": 10,
   "PL": 10,
-  "FI": 9,
   "DE": 3,
   "GB": 3,
   "MX": 2,
@@ -627,6 +628,6 @@
  },
  "events": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）",
- "saved_at": "2026-12-07T04:16:23+00:00",
+ "saved_at": "2026-12-07T12:09:20+00:00",
  "trigger": "schedule"
 }
