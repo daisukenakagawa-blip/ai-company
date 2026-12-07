@@ -31,3 +31,5 @@
 | 2026-12-06 | Etsy のデジタルダウンロード（海外の消費者向け売り場） | 売り場の AI 方針の更新（2026-10-22、報道） | 不採用（41点・L2） | `workspace/day-020/researcher/market_gaps.md`。人が関わらないボット生成の出品は削除対象、出品料が売れなくても掛かる、作るのが容易で優位性なし |
 | 2026-12-07 | Gap Engine 上位（OSSInsight・OSS 代替の一斉起票・Codeanywhere 終了1件）・Radar 12/6（Copilot の従量課金化、API 標準適合チェック） | 終了・料金体系の変更 | C のまま | `workspace/day-021/researcher/market_gaps.md`。Copilot は 2026-06-01 に移行済み（GitHub 公式）で基本料金は据え置き、受け皿あり |
 | 2026-12-07 | Figma Community の有料プラグイン（デザイン業界の既存の売り場） | 売り場の参加条件（プラグイン販売は承認不要、2026-09 サポート回答） | 不採用（今は作らない、55点・L4） | `workspace/day-021/researcher/market_gaps.md`。特定の不満への支払いの証拠なし（縦書きの要望は票が少なく無料プラグインあり） |
+| 2026-12-08 | Gap Engine 上位（OSSInsight・OSS 代替の一斉起票・Google CSE の置き換え） | 終了・移行先さがし | C のまま | いずれも判定済み。再評価の理由なし |
+| 2026-12-08 | freee アプリストアの有料連携アプリ（会計・バックオフィス） | 売り場の参加条件（審査1〜2か月・Stripe で月額販売） | 不採用（今は作らない、44点・L3） | `workspace/day-022/researcher/market_gaps.md`。特定の不満への支払いの証拠なし、会計データの安全責任が重い |

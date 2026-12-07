@@ -3,3 +3,4 @@
 {"id": "exit-coconala", "date": "2026-11-27", "division": "d2", "name": "ココナラ出品（PDF→Excel）", "reason": "オーナー指示で不採用（受託・作業代行型）", "lesson": "受託型は自動の収益資産にならない"}
 {"id": "exit-lts-fork", "date": "2026-11-27", "division": "d2", "name": "AI 保守の LTS フォーク", "reason": "同型の無料 fork（@keep-lts）が既にあり、利用は本家の0.1%前後", "lesson": "npm に置くだけでは客が来ない"}
 {"id": "exit-saas-benchmark", "date": "2026-11-27", "division": "d2", "name": "拠出型 SaaS 価格ベンチマーク", "reason": "マネーフォワード Admina が3,000件超のデータで提供済み", "lesson": "「国内に空白」の前提は大手の機能ページで先に確かめる"}
+{"id": "exit-keyrelay-freeze", "date": "2026-12-08", "division": "d2", "name": "KeyRelay（凍結）", "reason": "到達経路が無い（告知0件）・直接競合多数・14日間の外部利用0", "lesson": "移行先の受け皿は、終了発表の直後に検索・移行ガイドで先に場所を取った会社が勝つ。後から出すなら到達経路を先に決める"}

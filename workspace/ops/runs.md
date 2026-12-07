@@ -41,3 +41,4 @@
 | 2026-12-05 | Day 19（定期） | 成功 | 指標（KeyRelay・店の計測を直接取得、Stripe はコネクタ切れで売上未確認、Gmail に通知なし）。お試し計測の欠陥（/x/demo に印なし）を修正・試験合格。枠切れなし・キャッシュ漏れ解消を確認。Gap Engine・入札朝刊、年賀状×Workspace Marketplace を不採用（46点）。Radar は予定実行の遅れで未実行。有料 API は未使用 |
 | 2026-12-06 | Day 20（定期） | 成功 | 指標（店・KeyRelay・Apify を直接取得、Stripe はコネクタ切れ4日目で売上未確認、Gmail に通知なし）。お試し計測の修正が本番で有効、修正後お試し0。ref:msstore 15。Gap Engine・Radar・入札朝刊、Etsy を不採用（41点）。12/9 評価の下ごしらえ。有料 API は未使用 |
 | 2026-12-07 | Day 21（定期） | 成功 | 指標（店・KeyRelay・AI 予算を直接取得、Stripe はコネクタ切れ5日目で売上未確認、Gmail に通知なし）。お試し計測を本番で確認（0は実数）。店 12/6 閲覧50・google 8。Gap Engine・Radar（Copilot は C）・入札朝刊、Figma 有料プラグインを不採用（55点）。KeyRelay 12/8 判定の準備（凍結を推奨）。有料 API は未使用 |
+| 2026-12-08 | Day 22（定期） | 成功 | 指標（店・KeyRelay を直接取得、Stripe はコネクタ切れ6日目で売上未確認、Gmail に通知なし）。KeyRelay を凍結と判定（kb に decision・exit）。ref:msstore 23、お試し0（改善の条件は閲覧9で未達）。Gap Engine・入札朝刊、freee アプリストアを不採用（44点）。12/9 評価の下書き。有料 API は未使用 |
