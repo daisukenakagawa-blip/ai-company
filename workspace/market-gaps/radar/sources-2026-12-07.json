@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-07",
+ "days": 3,
+ "sources": {
+  "hackernews": {
+   "fetched": 98,
+   "new": 36,
+   "errors": [],
+   "measurable": true
+  },
+  "endoflife": {
+   "fetched": 329,
+   "new": 3,
+   "errors": [],
+   "measurable": true
+  },
+  "federalregister": {
+   "fetched": 3,
+   "new": 0,
+   "errors": [],
+   "measurable": true
+  },
+  "github": {
+   "fetched": 78,
+   "new": 78,
+   "errors": [],
+   "measurable": true
+  }
+ },
+ "new_total": 117
+}
