@@ -1,15 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-09",
-   "pv": 0,
-   "entries": 0,
-   "buy": 0,
-   "demo_use": 0,
-   "owner": 0,
-   "capped": false
-  },
-  {
    "date": "2026-10-10",
    "pv": 0,
    "entries": 0,
@@ -533,25 +524,34 @@
   },
   {
    "date": "2026-12-07",
-   "pv": 9,
-   "entries": 7,
+   "pv": 17,
+   "entries": 13,
    "buy": 0,
    "demo_use": 0,
    "owner": 2,
    "capped": false
+  },
+  {
+   "date": "2026-12-08",
+   "pv": 11,
+   "entries": 8,
+   "buy": 0,
+   "demo_use": 0,
+   "owner": 0,
+   "capped": false
   }
  ],
  "total": {
-  "pv": 211,
-  "entries": 142,
+  "pv": 230,
+  "entries": 156,
   "buy": 0,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/": 72,
-  "/atena-hagaki/": 54,
-  "/atena-hagaki/demo.html": 15,
+  "/": 77,
+  "/atena-hagaki/": 65,
+  "/atena-hagaki/demo.html": 18,
   "/tate-yoko/": 3,
   "/retsu-soroe/": 3,
   "/tokushoho.html": 2,
@@ -599,8 +599,8 @@
   "/json-csv/": 1
  },
  "sources": {
-  "（直接・不明）": 109,
-  "ref:msstore": 19,
+  "（直接・不明）": 118,
+  "ref:msstore": 24,
   "www.google.com": 8,
   "ref:x": 3,
   "www.baidu.com": 1,
@@ -609,10 +609,10 @@
  },
  "countries": {
   "US": 52,
-  "JP": 41,
+  "JP": 50,
+  "FI": 12,
+  "PL": 12,
   "NL": 10,
-  "FI": 10,
-  "PL": 10,
   "DE": 3,
   "GB": 3,
   "MX": 2,
@@ -624,10 +624,11 @@
   "IN": 1,
   "ES": 1,
   "TH": 1,
-  "UA": 1
+  "UA": 1,
+  "SI": 1
  },
  "events": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）",
- "saved_at": "2026-12-07T12:09:20+00:00",
+ "saved_at": "2026-12-08T07:16:34+00:00",
  "trigger": "schedule"
 }
