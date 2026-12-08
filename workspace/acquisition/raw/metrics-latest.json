@@ -1,15 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-10",
-   "pv": 0,
-   "entries": 0,
-   "buy": 0,
-   "demo_use": 0,
-   "owner": 0,
-   "capped": false
-  },
-  {
    "date": "2026-10-11",
    "pv": 0,
    "entries": 0,
@@ -539,17 +530,26 @@
    "demo_use": 0,
    "owner": 0,
    "capped": false
+  },
+  {
+   "date": "2026-12-09",
+   "pv": 2,
+   "entries": 2,
+   "buy": 0,
+   "demo_use": 0,
+   "owner": 0,
+   "capped": false
   }
  ],
  "total": {
-  "pv": 245,
-  "entries": 166,
+  "pv": 247,
+  "entries": 168,
   "buy": 0,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/": 78,
+  "/": 80,
   "/atena-hagaki/": 75,
   "/atena-hagaki/demo.html": 22,
   "/tate-yoko/": 3,
@@ -599,7 +599,7 @@
   "/json-csv/": 1
  },
  "sources": {
-  "（直接・不明）": 122,
+  "（直接・不明）": 124,
   "ref:msstore": 30,
   "www.google.com": 8,
   "ref:x": 3,
@@ -610,8 +610,8 @@
  "countries": {
   "JP": 59,
   "US": 52,
+  "FI": 14,
   "PL": 13,
-  "FI": 12,
   "NL": 10,
   "DE": 3,
   "GB": 3,
@@ -629,6 +629,6 @@
  },
  "events": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）",
- "saved_at": "2026-12-08T13:42:18+00:00",
- "trigger": "schedule"
+ "saved_at": "2026-12-08T21:59:14+00:00",
+ "trigger": "push"
 }
