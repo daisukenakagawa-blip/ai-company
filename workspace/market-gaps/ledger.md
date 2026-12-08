@@ -33,3 +33,6 @@
 | 2026-12-07 | Figma Community の有料プラグイン（デザイン業界の既存の売り場） | 売り場の参加条件（プラグイン販売は承認不要、2026-09 サポート回答） | 不採用（今は作らない、55点・L4） | `workspace/day-021/researcher/market_gaps.md`。特定の不満への支払いの証拠なし（縦書きの要望は票が少なく無料プラグインあり） |
 | 2026-12-08 | Gap Engine 上位（OSSInsight・OSS 代替の一斉起票・Google CSE の置き換え） | 終了・移行先さがし | C のまま | いずれも判定済み。再評価の理由なし |
 | 2026-12-08 | freee アプリストアの有料連携アプリ（会計・バックオフィス） | 売り場の参加条件（審査1〜2か月・Stripe で月額販売） | 不採用（今は作らない、44点・L3） | `workspace/day-022/researcher/market_gaps.md`。特定の不満への支払いの証拠なし、会計データの安全責任が重い |
+| 2026-12-09 | Gap Engine 上位（OSSInsight・OSS 代替の一斉起票）・Radar 12/8（docxtpl 開発終了・Claude 値上げの言及・paste 開発終了） | 終了・移行先さがし・値上げ | C のまま | docxtpl は後継 fork の作者自身の一斉提案で独立の需要ではない。値上げは公式発表を確認できず事実扱いしない。`workspace/day-023/researcher/market_gaps.md` |
+| 2026-12-09 | Teachers Pay Teachers（教育：教材の売り場） | 売り場の AI 方針（2026-10 に AI 生成教材を禁止する方針、報道） | 不採用（30点・L2） | 合格条件：需要あり／対象明確／支払う理由あり／到達（売り場）あり／自動納品可／収益性検証不可／優位性なし。決め手は AI 生成の禁止。`workspace/day-023/researcher/market_gaps.md` |
+| 2026-12-09 | 入札朝刊（官公需 API）14日間の検証の終わり | 公開データの配信 | 終了（外部に出さない） | 重複除去後 イベント32・翻訳4・Web15件、誤分類多・締切全件不明。`workspace/day-023/researcher/market_gaps.md` |
