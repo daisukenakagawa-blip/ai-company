@@ -13,4 +13,4 @@ AI による利用か人による利用かは、Apify の公開統計では区�
 | 14 | 2026-12-11 | （未到来） | | | | | | | | |
 | 30 | 2026-12-27 | （未到来） | | | | | | | | |
 
-最新（11日目・2026-12-08）：外部利用者 0、外部実行 0、検索 merge datasets=圏外; deduplicate dataset=圏外; dataset dedup=圏外; remove duplicates=圏外; merge dedup=圏外
+最新（12日目・2026-12-09）：外部利用者 0、外部実行 0、検索 merge datasets=圏外; deduplicate dataset=圏外; dataset dedup=圏外; remove duplicates=圏外; merge dedup=圏外
