@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-09",
-   "pv": 3,
-   "entries": 3,
+   "pv": 7,
+   "entries": 5,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,16 +542,16 @@
   }
  ],
  "total": {
-  "pv": 248,
-  "entries": 169,
+  "pv": 252,
+  "entries": 171,
   "buy": 0,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
   "/": 80,
-  "/atena-hagaki/": 76,
-  "/atena-hagaki/demo.html": 22,
+  "/atena-hagaki/": 78,
+  "/atena-hagaki/demo.html": 24,
   "/tate-yoko/": 3,
   "/retsu-soroe/": 3,
   "/tokushoho.html": 2,
@@ -599,7 +599,7 @@
   "/json-csv/": 1
  },
  "sources": {
-  "（直接・不明）": 124,
+  "（直接・不明）": 126,
   "ref:msstore": 31,
   "www.google.com": 8,
   "ref:x": 3,
@@ -608,7 +608,7 @@
   "www.google.co.jp": 1
  },
  "countries": {
-  "JP": 60,
+  "JP": 62,
   "US": 52,
   "FI": 14,
   "PL": 13,
@@ -629,6 +629,6 @@
  },
  "events": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）",
- "saved_at": "2026-12-09T06:05:37+00:00",
+ "saved_at": "2026-12-09T07:41:49+00:00",
  "trigger": "schedule"
 }
