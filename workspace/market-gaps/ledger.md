@@ -36,3 +36,5 @@
 | 2026-12-09 | Gap Engine 上位（OSSInsight・OSS 代替の一斉起票）・Radar 12/8（docxtpl 開発終了・Claude 値上げの言及・paste 開発終了） | 終了・移行先さがし・値上げ | C のまま | docxtpl は後継 fork の作者自身の一斉提案で独立の需要ではない。値上げは公式発表を確認できず事実扱いしない。`workspace/day-023/researcher/market_gaps.md` |
 | 2026-12-09 | Teachers Pay Teachers（教育：教材の売り場） | 売り場の AI 方針（2026-10 に AI 生成教材を禁止する方針、報道） | 不採用（30点・L2） | 合格条件：需要あり／対象明確／支払う理由あり／到達（売り場）あり／自動納品可／収益性検証不可／優位性なし。決め手は AI 生成の禁止。`workspace/day-023/researcher/market_gaps.md` |
 | 2026-12-09 | 入札朝刊（官公需 API）14日間の検証の終わり | 公開データの配信 | 終了（外部に出さない） | 重複除去後 イベント32・翻訳4・Web15件、誤分類多・締切全件不明。`workspace/day-023/researcher/market_gaps.md` |
+| 2026-12-10 | Gap Engine 上位（OSSInsight・OSS 代替の一斉起票）・Radar 12/9（OpenAI 旧モデルの停止・README ウィジェット・API ドキュメント） | 終了・API の廃止 | C のまま | OpenAI は一次資料で確認（Deprecations：gpt-4o／4o-mini／4.1／4.1-mini の各スナップショットが 2027-01-14 停止、告知 2026-10-14、後継 gpt-6-luna）。受け皿は無料（公式通知・移行記事・grep）で払う主体なし。`workspace/day-024/researcher/market_gaps.md` |
+| 2026-12-10 | Unity Asset Store（ゲーム開発：素材・道具の売り場） | 売り場の AI 方針（AI 生成は開示で可、量産は却下対象） | 不採用（今は作らない、47点・L4） | 合格条件：需要△／対象○／理由△／到達○／自動納品○／収益性の検証×（販売数非公開）／優位性×。Unity エディタでの検証が当社の環境でできない。`workspace/day-024/researcher/market_gaps.md` |
