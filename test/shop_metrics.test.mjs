@@ -60,6 +60,7 @@ t("KV の失敗でも落ちない", (await M.recordView(req("/"), broken)) === f
 // 集計
 const s = await M.readStats(env, 3);
 t("集計：閲覧3・入口2・購入ボタン2・お試し1・オーナー1", s.total.pv === 3 && s.total.entries === 2 && s.total.buy === 2 && s.total.demo_use === 1 && s.total.owner === 1);
+t("集計：入口のページと流入元×国（2026-12-11）", s.entry_pages["/kibou-kyuu/"] === 1 && s.entry_pages["/"] === 1 && s.source_country["www.google.com ??"] === 1 && s.source_country["ref:x_post ??"] === 1);
 t("集計：3日分", s.days.length === 3 && s.days[2].date === today);
 const sr = await ST.onRequestGet({ request: req("/api/stats?days=7"), env });
 t("/api/stats は JSON・noindex", sr.headers.get("X-Robots-Tag") === "noindex" && (await sr.json()).days.length === 7);

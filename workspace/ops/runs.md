@@ -44,3 +44,4 @@
 | 2026-12-08 | Day 22（定期） | 成功 | 指標（店・KeyRelay を直接取得、Stripe はコネクタ切れ6日目で売上未確認、Gmail に通知なし）。KeyRelay を凍結と判定（kb に decision・exit）。ref:msstore 23、お試し0（改善の条件は閲覧9で未達）。Gap Engine・入札朝刊、freee アプリストアを不採用（44点）。12/9 評価の下書き。有料 API は未使用 |
 | 2026-12-09 | Day 23（定期） | 成功 | 14日間評価を確定（能力は未検証、店＝認知・MS Store＝使われない段で停止）。指標（店・KeyRelay を直接取得、Stripe はコネクタ切れ7日目で売上未確認、Gmail に通知なし）。お試しの主ボタンを変更。Gap Engine・Radar・Demand Map、入札朝刊の検証を終了、TPT を不採用（30点）。有料 API は未使用 |
 | 2026-12-10 | Day 24（定期） | 成功 | 指標（店・KeyRelay・AI 予算を直接取得、Stripe はコネクタ切れ8日目で売上未確認、Gmail に通知なし）。お試し主ボタン変更後も操作0（判断 12/16）。Gap Engine・Radar 12/9（OpenAI 旧モデル停止を公式で確認、C）、Unity Asset Store を不採用（47点）、経路9を実測評価（AI 由来の流入0）。有料 API は未使用 |
+| 2026-12-11 | Day 25（定期） | 成功 | 指標（店・KeyRelay・AI 予算を直接取得、Stripe はコネクタ切れ9日目で売上未確認、Gmail に通知なし）。ref:msstore に自動アクセス混入の疑い→計測に流入元×国を追加（試験33 PASS）。Gap Engine（新規なし）、WordPress.org を不採用（51点）。有料 API は未使用 |
