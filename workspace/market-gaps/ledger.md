@@ -40,3 +40,5 @@
 | 2026-12-10 | Unity Asset Store（ゲーム開発：素材・道具の売り場） | 売り場の AI 方針（AI 生成は開示で可、量産は却下対象） | 不採用（今は作らない、47点・L4） | 合格条件：需要△／対象○／理由△／到達○／自動納品○／収益性の検証×（販売数非公開）／優位性×。Unity エディタでの検証が当社の環境でできない。`workspace/day-024/researcher/market_gaps.md` |
 | 2026-12-11 | Gap Engine 上位（OSSInsight 78・OSS 代替の一斉起票・API キーの無料終了1件）・Radar 12/10（OpenAI 旧モデル・OSSInsight・Claude/Copilot 値上げの言及） | 終了・移行先さがし・値上げ | C のまま | いずれも判定済みで新しい手がかりなし。12/11 の Radar 分析ファイルは朝の時点で未生成。`workspace/day-025/researcher/market_gaps.md` |
 | 2026-12-11 | WordPress.org プラグインディレクトリ（Web 制作・中小企業サイト：無料＋外部の有料アドオン） | 売り場の参加条件（AI 生成の禁止なし・GPL・試用版の禁止） | 不採用（今は作らない、51点・L3） | 合格条件：需要△（WPForms など有料版の市場はあるが日本固有の不満は未確認）／対象○／理由△／到達○（管理画面の検索）／自動納品△（ライセンス管理が別に要る）／収益性の検証×／優位性×。`workspace/day-025/researcher/market_gaps.md` |
+| 2026-12-12 | Gap Engine 上位（OSSInsight 79・OSS 代替の一斉起票）・Radar 12/11（OpenAI・Claude・OpenRouter の値上げ・廃止、Rust の保守終了 crate） | 判定済みの題材の繰り返し | 新しい機会なし | `workspace/day-026/researcher/market_gaps.md` |
+| 2026-12-12 | ストック素材の売り場（Adobe Stock・PIXTA、AI 生成素材の委託販売） | 公式：PIXTA が AI 生成素材の販売を 2026-05-22 で終了、Adobe Stock は表示すれば可・類似作の量産禁止 | 不採用（34点・L3・短期）。供給過剰・量産が前提・優位性なし | 同上 |
