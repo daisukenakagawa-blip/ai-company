@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-11",
-   "pv": 28,
-   "entries": 1,
+   "pv": 66,
+   "entries": 32,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,16 +542,16 @@
   }
  ],
  "total": {
-  "pv": 291,
-  "entries": 181,
+  "pv": 329,
+  "entries": 212,
   "buy": 0,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 86,
-  "/": 84,
-  "/atena-hagaki/demo.html": 25,
+  "/atena-hagaki/": 111,
+  "/": 92,
+  "/atena-hagaki/demo.html": 30,
   "/kibou-kyuu/": 3,
   "/zaiseki-suii/": 3,
   "/lesson-jikanwari/": 3,
@@ -606,8 +606,8 @@
   "/shimei-bunkatsu/": 1
  },
  "sources": {
-  "（直接・不明）": 132,
-  "ref:msstore": 34,
+  "（直接・不明）": 146,
+  "ref:msstore": 51,
   "www.google.com": 8,
   "ref:x": 3,
   "www.google.co.jp": 2,
@@ -615,8 +615,8 @@
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
  },
  "countries": {
-  "JP": 70,
-  "US": 53,
+  "JP": 95,
+  "US": 59,
   "FI": 14,
   "PL": 13,
   "NL": 10,
@@ -634,8 +634,40 @@
   "UA": 1,
   "SI": 1
  },
+ "entry_pages": {
+  "/atena-hagaki/": 104,
+  "/": 84,
+  "/atena-hagaki/demo.html": 2,
+  "/admin/backup/": 1,
+  "/v1/kv/": 1,
+  "/v2/keys/": 1,
+  "/_profiler/": 1,
+  "/wp-content/uploads/": 1,
+  "/config/": 1,
+  "/scoutsuite-report/": 1,
+  "/tokushoho.html": 1,
+  "/bangou-fukugen/": 1,
+  "/csv-bunkatsu/": 1,
+  "/eigyoubi/": 1,
+  "/csv-ketsugo/": 1,
+  "/mojicode-henkan/": 1,
+  "/csv-sabun/": 1,
+  "/csv-tenken/": 1,
+  "/tate-yoko/": 1,
+  "/meibo-choufuku/": 1,
+  "/renrakusaki/": 1,
+  "/eigyo-calendar/": 1,
+  "/renban-check/": 1,
+  "/retsu-soroe/": 1,
+  "/json-csv/": 1
+ },
+ "source_country": {
+  "ref:msstore JP": 17,
+  "（直接・不明） JP": 8,
+  "（直接・不明） US": 6
+ },
  "events": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）",
- "saved_at": "2026-12-10T17:19:42+00:00",
+ "saved_at": "2026-12-11T11:07:22+00:00",
  "trigger": "schedule"
 }
