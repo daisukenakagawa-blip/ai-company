@@ -180,6 +180,26 @@
     ",060-0001,北海道札幌市中央区北一条西2-1,見本ビル5F,,株式会社サンプル\n" +
     "試田 健一,9000015,沖縄県那覇市久茂地1-2-3,,,\n";
 
+
+  // ---------- 1件ずつ入力（住所録のファイルが無い人向け。保存も送信もしない） ----------
+  var manual = [];
+  var MHEAD = ["氏名", "郵便番号", "住所", "建物名", "連名"];
+  function manualAdd() {
+    var v = ["mName", "mZip", "mAddr1", "mAddr2", "mRenmei"].map(function (k) { return $(k).value.trim(); });
+    if (!v[0] || !v[2]) { alert("氏名と住所を入れてください"); return; }
+    manual.push(v);
+    $("hasHead").checked = true;
+    loadRows([MHEAD].concat(manual), "入力した宛先。");
+    ["mName", "mZip", "mAddr1", "mAddr2", "mRenmei"].forEach(function (k) { $(k).value = ""; });
+    $("mInfo").textContent = manual.length + " 件を入力しました";
+    state.cur = manual.length - 1; drawList(); preview(); $("mName").focus();
+  }
+  function manualSave() {
+    if (!manual.length) { alert("まだ宛先を入力していません"); return; }
+    var csv = "\uFEFF" + [MHEAD].concat(manual).map(function (r) { return r.map(function (c) { return /[",\n]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c; }).join(","); }).join("\r\n") + "\r\n";
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" })); a.download = "住所録.csv"; document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
   function init() {
     loadSettings();
     $("hasHead").onchange = function () { if (state.raw) loadRows(state.raw, state.note); };
@@ -189,6 +209,7 @@
     dz.ondragleave = function () { dz.classList.remove("over"); };
     dz.ondrop = function (e) { e.preventDefault(); dz.classList.remove("over"); if (e.dataTransfer.files[0]) readFile(e.dataTransfer.files[0]); };
     $("pasteBtn").onclick = function () { var t = $("paste").value; if (t.trim()) loadRows(A.parseCSV(t), "貼り付け。"); };
+    if ($("mAdd")) { $("mAdd").onclick = manualAdd; $("mSave").onclick = manualSave; }
     $("sampleBtn").onclick = function () { $("hasHead").checked = true; loadRows(A.parseCSV(SAMPLE), "見本のデータ（架空）。"); };
     ["sZip", "sAddr1", "sAddr2", "sName", "sRenmei", "useSender", "numStyle", "font", "offX", "offY", "keisho"].forEach(function (k) {
       $(k).addEventListener("input", function () { saveSettings(); if (state.rows.length) rebuild(); });

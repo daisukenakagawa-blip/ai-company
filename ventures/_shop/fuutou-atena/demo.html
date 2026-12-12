@@ -20,7 +20,7 @@ textarea{width:100%;font-size:13px}input[type=text],input[type=number],select{fo
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:14px;margin:8px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 14px}
 .mf{display:flex;flex-direction:column;font-size:13px}.mf span{color:var(--sub)}
-.two{display:grid;grid-template-columns:1fr 380px;gap:16px}
+.two{display:grid;grid-template-columns:1fr 380px;gap:16px}.two>*{min-width:0}
 @media (max-width:820px){.two{grid-template-columns:1fr}}
 .tbl{overflow:auto;max-height:460px;border:1px solid var(--line);border-radius:8px}
 table{border-collapse:collapse;font-size:13px;min-width:100%}
