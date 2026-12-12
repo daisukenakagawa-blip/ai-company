@@ -1,4 +1,4 @@
-# 年賀状の返信チェック（nenga-henshin）— 販売準備中
+# 年賀状の返信チェック（nenga-henshin）— 販売中（2026-12-12）
 
 - 開発：2026-12-12（Ver.5.0 の最初の新商品）。価格 300円・買い切り（簡易ツール 100〜300円の帯）
 - なぜ：12/11 に「はがきの宛名印刷」が第三者に売れた（同じ人の2件）。同じ年賀状の作業の次の困りごと（届いた年賀状への返事の出し忘れ）を、住所録をそのまま使って解く。需要は1月1日〜7日に集中（推測）。店の55本に同じ機能は無い（csv-sabun は汎用の差分で、敬称・連名・旧字をそろえない）
@@ -26,3 +26,7 @@
 1. Stripe（GPT自動・本番）で 商品「年賀状の返信チェック」・価格 300円（一回払い）・Payment Link を作る。完了後の動作＝リダイレクト `https://genhayl-shop.pages.dev/api/unlock?p=nenga-henshin&session_id={CHECKOUT_SESSION_ID}`、メタデータ slug=nenga-henshin
 2. `python3 ops/hq/publish_product.py publish nenga-henshin <plink_id> <https://buy.stripe.com/...> 300 "届いた年賀状の差出人と住所録を照合して、返事を出していない人を一覧に。連名・敬称・旧字（髙・﨑など）も自動でそろえます。"`
 3. 試験3本 → push → 本番で鍵を確認 → はがき宛名の商品ページから関連リンク
+
+## 公開（2026-12-12 夜）
+- Stripe：商品 prod_VnS8OQIJEGvPEU・価格 300円・Payment Link plink_1UlrDwKA1rNhuXon3kJgXEpB（https://buy.stripe.com/4gMdRa8WQ7XR6vObwy1gs0T）、完了後の戻り先 /api/unlock?p=nenga-henshin、metadata.slug あり
+- 店のトップの年末年始の枠・はがき宛名の商品ページから関連リンク

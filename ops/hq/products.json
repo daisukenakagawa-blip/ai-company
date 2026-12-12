@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
  "updated": "2026-12-12",
- "count_selling": 55,
+ "count_selling": 56,
  "products": [
   {
    "slug": "atena-hagaki",
@@ -16,8 +16,8 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 115,
-   "demo_views_14d": 32,
+   "views_14d": 118,
+   "demo_views_14d": 33,
    "demo_use_14d": 0,
    "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
@@ -1285,11 +1285,13 @@
    "slug": "nenga-henshin",
    "name": "年賀状の返信チェック",
    "price_jpy": 300,
-   "payment_link": null,
-   "status": "販売準備中",
+   "payment_link": "plink_1UlrDwKA1rNhuXon3kJgXEpB",
+   "status": "販売中",
    "developed": "2026-12-12",
-   "published": "未取得",
-   "channels": [],
+   "published": "2026-12-12",
+   "channels": [
+    "自社ストア"
+   ],
    "demo": true,
    "views_14d": 0,
    "demo_views_14d": 0,
