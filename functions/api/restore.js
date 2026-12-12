@@ -42,7 +42,7 @@ export async function onRequestPost({ request, env }) {
   }
   let hits;
   try { hits = await findSessions(env, slug, email); }
-  catch (e) { return page(502, "購入の確認に失敗しました", "<p>決済サービスへの問い合わせがうまくいきませんでした。少し待ってから、もう一度お試しください。</p>"); }
+  catch (e) { const c = /^\d{3}$/.test(String(e && e.message)) ? `（コード ${e.message}）` : ""; return page(502, "購入の確認に失敗しました", `<p>決済サービスへの問い合わせがうまくいきませんでした${c}。少し待ってから、もう一度お試しください。</p>`); }
   let full = false;
   for (const s of hits) {
     const v = await verifyPurchase(env, slug, s.id); // 返金・取り消し・金額・商品を確かめ直す（72時間の制限は掛けない）
