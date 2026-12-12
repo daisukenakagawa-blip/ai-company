@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-13",
-   "pv": 0,
-   "entries": 0,
+   "pv": 1,
+   "entries": 1,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,8 +542,8 @@
   }
  ],
  "total": {
-  "pv": 346,
-  "entries": 226,
+  "pv": 347,
+  "entries": 227,
   "buy": 0,
   "demo_use": 0,
   "owner": 2
@@ -603,20 +603,21 @@
   "/hacchu-sho/": 1,
   "/nafuda/": 1,
   "/csv-seikei/": 1,
-  "/shimei-bunkatsu/": 1
+  "/shimei-bunkatsu/": 1,
+  "/warikan-keisha/": 1
  },
  "sources": {
   "（直接・不明）": 157,
   "ref:msstore": 54,
   "www.google.com": 8,
-  "ref:x": 3,
+  "ref:x": 4,
   "www.google.co.jp": 2,
   "www.baidu.com": 1,
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
  },
  "countries": {
   "JP": 102,
-  "US": 64,
+  "US": 65,
   "FI": 14,
   "PL": 13,
   "NL": 10,
@@ -660,18 +661,20 @@
   "/eigyo-calendar/": 1,
   "/renban-check/": 1,
   "/retsu-soroe/": 1,
-  "/json-csv/": 1
+  "/json-csv/": 1,
+  "/warikan-keisha/": 1
  },
  "source_country": {
   "ref:msstore JP": 20,
   "（直接・不明） JP": 12,
   "（直接・不明） US": 11,
   "（直接・不明） SE": 1,
-  "（直接・不明） TH": 1
+  "（直接・不明） TH": 1,
+  "ref:x US": 1
  },
  "events": {},
  "buy_sources": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-12T22:07:38+00:00",
+ "saved_at": "2026-12-12T22:12:02+00:00",
  "trigger": "push"
 }
