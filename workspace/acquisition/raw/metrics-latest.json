@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-12",
-   "pv": 10,
-   "entries": 8,
+   "pv": 14,
+   "entries": 11,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,16 +542,16 @@
   }
  ],
  "total": {
-  "pv": 342,
-  "entries": 223,
+  "pv": 346,
+  "entries": 226,
   "buy": 0,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 115,
+  "/atena-hagaki/": 118,
   "/": 99,
-  "/atena-hagaki/demo.html": 32,
+  "/atena-hagaki/demo.html": 33,
   "/kibou-kyuu/": 3,
   "/zaiseki-suii/": 3,
   "/lesson-jikanwari/": 3,
@@ -606,8 +606,8 @@
   "/shimei-bunkatsu/": 1
  },
  "sources": {
-  "（直接・不明）": 155,
-  "ref:msstore": 53,
+  "（直接・不明）": 157,
+  "ref:msstore": 54,
   "www.google.com": 8,
   "ref:x": 3,
   "www.google.co.jp": 2,
@@ -615,7 +615,7 @@
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
  },
  "countries": {
-  "JP": 99,
+  "JP": 102,
   "US": 64,
   "FI": 14,
   "PL": 13,
@@ -636,7 +636,7 @@
   "SE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 108,
+  "/atena-hagaki/": 111,
   "/": 91,
   "/atena-hagaki/demo.html": 2,
   "/admin/backup/": 1,
@@ -663,15 +663,15 @@
   "/json-csv/": 1
  },
  "source_country": {
-  "ref:msstore JP": 19,
+  "ref:msstore JP": 20,
+  "（直接・不明） JP": 12,
   "（直接・不明） US": 11,
-  "（直接・不明） JP": 10,
   "（直接・不明） SE": 1,
   "（直接・不明） TH": 1
  },
  "events": {},
  "buy_sources": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-12T12:39:25+00:00",
+ "saved_at": "2026-12-12T14:21:00+00:00",
  "trigger": "push"
 }
