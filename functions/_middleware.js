@@ -1,6 +1,6 @@
 // 製品版（/<商品>/tool.html と /<商品>/tool）は、購入を確かめた印（Cookie）がある人だけに見せる
 // Fail Closed：キーが無い・印が無い・署名が合わない・確かめ直しに失敗した場合は開かない
-import { readToken, verifyPurchase, makeToken, getCookie, cookieHeader, isProduct, page } from "../lib/shop_license.js";
+import { readToken, verifyPurchase, makeToken, getCookie, cookieHeader, isProduct, page, withStripeKey } from "../lib/shop_license.js";
 import { recordView, BEACON, wantsBeacon, buyHref, source } from "../lib/shop_metrics.js";
 import { TOOLS } from "../lib/shop_tools.js";
 const TOOL = /^\/([a-z0-9-]+)\/tool(?:\.html)?$/;
@@ -29,6 +29,7 @@ const ownerSwitch = (u) => {
 const locked = (slug, request) => Response.redirect(new URL(`/${slug}/?locked=1`, request.url).toString(), 302);
 
 export async function onRequest({ request, env, next, waitUntil }) {
+  env = withStripeKey(env);
   const u = new URL(request.url);
   const sw = ownerSwitch(new URL(request.url)); if (sw) return sw;
   try { const rec = recordView(request, env || {}); if (waitUntil) waitUntil(rec); else await rec; } catch (e) { }

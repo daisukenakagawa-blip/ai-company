@@ -3,7 +3,7 @@
 // Stripe でその商品の支払い済みの決済を探し、メールアドレスが一致して返金・取り消しが無ければ、製品版を開く印（Cookie）を渡す。
 // Fail Closed：キーが無い・Stripe に確かめられない場合は開かない。メールアドレスは保存しない・記録しない。
 // 使い回しの制限：1件の購入で開ける端末は unlock と合わせて MAX_DEVICES 台まで。全体の試行は1日 DAY_LIMIT 回まで
-import { makeToken, verifyPurchase, cookieHeader, isProduct, linksFor, page } from "../../lib/shop_license.js";
+import { makeToken, verifyPurchase, cookieHeader, isProduct, linksFor, page, withStripeKey } from "../../lib/shop_license.js";
 import { jstDate } from "../../lib/shop_metrics.js";
 export const MAX_DEVICES = 3;
 export const DAY_LIMIT = 200;
@@ -30,6 +30,7 @@ async function findSessions(env, slug, email) {
 }
 
 export async function onRequestPost({ request, env }) {
+  env = withStripeKey(env);
   let form; try { form = await request.formData(); } catch (e) { form = new FormData(); }
   const slug = String(form.get("p") || ""), email = String(form.get("email") || "").trim().toLowerCase();
   if (!/^[a-z0-9-]{2,40}$/.test(slug) || !isProduct(slug) || !/^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,}$/.test(email))

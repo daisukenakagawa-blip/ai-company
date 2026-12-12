@@ -118,6 +118,12 @@ t("正規購入者：72時間以内は同じリンクで別端末も開ける", 
   store.set("r:" + (await import(path.join(tmp, "lib/shop_metrics.js"))).jstDate(), String(RS.DAY_LIMIT));
   t("開き直し：1日の上限", (await rs("nafuda", "buyer@example.com")).status === 429);
 }
+// 別名のキー（2026-12-12）：STRIPE_KEY が Stripe のキーでなければ、STRIPE_KEY5 などの正しい形のキーを使う
+{ const E = { STRIPE_KEY: "cdgw-pzdxxxxxxxxerej", STRIPE_KEY5: "rk_test_dummykey123", STRIPE_FETCH: stripeFetch }; sessions[SID] = good();
+  const W = L.withStripeKey(E);
+  t("別名のキー：正しい形の方を選ぶ", W.STRIPE_KEY === "rk_test_dummykey123" && L.withStripeKey({ STRIPE_KEY: "rk_live_aaaaaaaaaaaa" }).STRIPE_KEY === "rk_live_aaaaaaaaaaaa" && L.withStripeKey({}).STRIPE_KEY === undefined);
+  t("別名のキー：unlock で開く", (await un(`p=nafuda&session_id=${SID}`, E)).status === 302);
+  t("どれも正しい形でなければ差し替えない（Stripe が断るので開かない）", L.withStripeKey({ STRIPE_KEY: "cdgw-x", STRIPE_KEY3: "nope" }).STRIPE_KEY === "cdgw-x"); }
 // 製品版以外は鍵の対象外
 t("商品ページ・お試しは鍵なしで見られる", (await (await mw("/nafuda/demo.html")).text()) === "TOOL" && (await (await mw("/nafuda/")).text()) === "TOOL");
 console.log(`\n${pass} PASS / ${failN} FAIL`); fs.rmSync(tmp, { recursive: true }); process.exit(failN ? 1 : 0);

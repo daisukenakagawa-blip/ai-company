@@ -1,10 +1,11 @@
 // 決済完了後の入口：/api/unlock?p=<商品>&session_id={CHECKOUT_SESSION_ID}
 // Stripe に支払い状態・商品・金額・返金を問い合わせ、確かめられたら製品版を開く印（Cookie）を渡す。確かめられなければ開かない（Fail Closed）
-import { makeToken, verifyPurchase, cookieHeader, isProduct, page } from "../../lib/shop_license.js";
+import { makeToken, verifyPurchase, cookieHeader, isProduct, page, withStripeKey } from "../../lib/shop_license.js";
 const MAX_DEVICES = 3;
 const BAD = () => page(400, "リンクが正しくありません", "<p>購入後に表示されたリンクから、もう一度開いてください。</p>");
 
 export async function onRequestGet({ request, env }) {
+  env = withStripeKey(env);
   const url = new URL(request.url);
   const slug = url.searchParams.get("p") || "";
   const sid = url.searchParams.get("session_id") || "";
