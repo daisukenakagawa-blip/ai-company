@@ -1,0 +1,1845 @@
+{
+ "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
+ "updated": "2026-12-12",
+ "count_selling": 55,
+ "products": [
+  {
+   "slug": "atena-hagaki",
+   "name": "はがきの宛名印刷（縦書き）",
+   "price_jpy": 980,
+   "payment_link": "plink_1Ue6hvKA1rNhuXonE515mAIe",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア",
+    "Microsoft Store"
+   ],
+   "demo": true,
+   "views_14d": 115,
+   "demo_views_14d": 32,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 2,
+    "buyers": 1,
+    "revenue_jpy": 1960,
+    "fees_jpy": 78,
+    "refunds_jpy": 0,
+    "as_of": "2026-12-12（Stripe 実測。同じ購入者の2件＝買い直しの可能性が高く、独立した購入者は1人）"
+   },
+   "grade": "需要兆候",
+   "seasons": [
+    "11月",
+    "12月",
+    "1月"
+   ],
+   "sets": [
+    "宛名・印刷"
+   ],
+   "inventory": "他の販売経路へ展開可（Microsoft Store 公開中（12/2〜））",
+   "notes": "12/11 初の第三者売上。本番の鍵の不具合（STRIPE_KEY）で購入後に開けなかった可能性。12/12 に修正"
+  },
+  {
+   "slug": "atena-label",
+   "name": "宛名ラベルの面付け印刷",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeBYcKA1rNhuXonlkt22V3n",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "12月",
+    "3月"
+   ],
+   "sets": [
+    "宛名・印刷"
+   ],
+   "inventory": "季節需要あり・そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "bangou-fukugen",
+   "name": "Excel で壊れた番号の検出と復元",
+   "price_jpy": 500,
+   "payment_link": "plink_1Udp4TKA1rNhuXoninDnUmj4",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
+   "notes": ""
+  },
+  {
+   "slug": "buhin-keisan",
+   "name": "部品表の必要数と作れる数",
+   "price_jpy": 500,
+   "payment_link": "plink_1UejJXKA1rNhuXonHfXk5yaX",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "在庫・物流"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "code-kensa",
+   "name": "商品コードの検査（JAN・ISBN・ITF・UPC）",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeQYoKA1rNhuXonPecpRngZ",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "在庫・物流"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "csv-bunkatsu",
+   "name": "大きな CSV の分割",
+   "price_jpy": 500,
+   "payment_link": "plink_1UdlOMKA1rNhuXonjfJxmHCT",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
+   "notes": ""
+  },
+  {
+   "slug": "csv-ketsugo",
+   "name": "複数 CSV の結合",
+   "price_jpy": 500,
+   "payment_link": "plink_1Udl0JKA1rNhuXonW9GBVq2W",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
+   "notes": ""
+  },
+  {
+   "slug": "csv-sabun",
+   "name": "2つの CSV の差分比較",
+   "price_jpy": 980,
+   "payment_link": "plink_1Udl0IKA1rNhuXonh7rxja5P",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
+   "notes": ""
+  },
+  {
+   "slug": "csv-seikei",
+   "name": "CSV 表記ゆれ整形",
+   "price_jpy": 980,
+   "payment_link": "plink_1Udl0GKA1rNhuXonAb4oPowZ",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "そのまま販売可（お試しは商品ページ内）",
+   "notes": ""
+  },
+  {
+   "slug": "csv-tenken",
+   "name": "壊れた CSV の点検と修復",
+   "price_jpy": 500,
+   "payment_link": "plink_1UdsnmKA1rNhuXonpuQIwtEy",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
+   "notes": ""
+  },
+  {
+   "slug": "dankai-hyouka",
+   "name": "段階評価のアンケート集計",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeWCKKA1rNhuXonWvpATVMH",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "アンケート・集計"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "eigyo-calendar",
+   "name": "年間営業カレンダーの作成・印刷",
+   "price_jpy": 500,
+   "payment_link": "plink_1Ue9guKA1rNhuXonvc1o1LcP",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "12月",
+    "1月"
+   ],
+   "sets": [],
+   "inventory": "季節需要あり・そのまま販売可（お試しは商品ページ内）",
+   "notes": ""
+  },
+  {
+   "slug": "eigyoubi",
+   "name": "営業日の計算",
+   "price_jpy": 500,
+   "payment_link": "plink_1Ue0JZKA1rNhuXonHM7SD1ZO",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [],
+   "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
+   "notes": ""
+  },
+  {
+   "slug": "fukusu-sentaku",
+   "name": "複数選択の回答の分割と集計",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeUIAKA1rNhuXondHnlZjRj",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "アンケート・集計"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "furikae-nokori",
+   "name": "振替レッスンの残り回数",
+   "price_jpy": 500,
+   "payment_link": "plink_1Uf23fKA1rNhuXonMDVC0cFT",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "教室・スクール運営"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "fuutou-atena",
+   "name": "封筒の宛名印刷（縦書き）",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeHBQKA1rNhuXonC48y3hN5",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "12月",
+    "3月",
+    "4月"
+   ],
+   "sets": [
+    "宛名・印刷"
+   ],
+   "inventory": "他の販売経路へ展開可（Microsoft Store 提出待ち（承認済み・オーナー作業））",
+   "notes": ""
+  },
+  {
+   "slug": "gessha-seikyu",
+   "name": "月謝の請求額の一覧",
+   "price_jpy": 500,
+   "payment_link": "plink_1Uf5mcKA1rNhuXonPVcZDk9C",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "教室・スクール運営"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "hacchu-sho",
+   "name": "発注点チェックと発注書",
+   "price_jpy": 500,
+   "payment_link": "plink_1UedioKA1rNhuXon4fZBbxTN",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "在庫・物流"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "han-wake",
+   "name": "班分け・グループ分け",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeY41KA1rNhuXonLDTFXroe",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "4月",
+    "9月"
+   ],
+   "sets": [
+    "イベント・行事"
+   ],
+   "inventory": "季節需要あり・そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "happyokai-program",
+   "name": "発表会のプログラムと時刻表",
+   "price_jpy": 500,
+   "payment_link": "plink_1Uf3uZKA1rNhuXonBtJtXVYr",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "2月",
+    "11月"
+   ],
+   "sets": [
+    "教室・スクール運営",
+    "イベント・行事"
+   ],
+   "inventory": "季節需要あり・そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "irisu-kansan",
+   "name": "ケース・バラの数の換算",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeouWKA1rNhuXon0HLWcsZC",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "在庫・物流"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "jikan-goukei",
+   "name": "作業時間の集計",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeMopKA1rNhuXonnH8pPeKl",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "シフト・人員"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "jikantai-ninzu",
+   "name": "時間帯ごとの人数と不足チェック",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeshFKA1rNhuXonVDbd8jtR",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "シフト・人員"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "json-csv",
+   "name": "JSON ⇔ CSV 変換",
+   "price_jpy": 500,
+   "payment_link": "plink_1UduhPKA1rNhuXon7DmVzZXK",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
+   "notes": ""
+  },
+  {
+   "slug": "juchu-jikan",
+   "name": "受注の曜日・時間帯の集計",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeqnQKA1rNhuXon9tSacKFN",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "アンケート・集計"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "jusho-bunkatsu",
+   "name": "住所の列分割",
+   "price_jpy": 500,
+   "payment_link": "plink_1Udl0HKA1rNhuXonT068U985",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "そのまま販売可（お試しは商品ページ内）",
+   "notes": ""
+  },
+  {
+   "slug": "kaihi-nounyu",
+   "name": "会費・月謝の納入状況の一覧",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeyJeKA1rNhuXon5CNBGwck",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "教室・スクール運営"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "kakaku-kaitei",
+   "name": "価格改定の一括計算",
+   "price_jpy": 500,
+   "payment_link": "plink_1Uen3RKA1rNhuXonIoJHELZZ",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "3月",
+    "9月"
+   ],
+   "sets": [
+    "在庫・物流"
+   ],
+   "inventory": "季節需要あり・そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "kibou-kyuu",
+   "name": "希望休の集計とシフト表の枠",
+   "price_jpy": 500,
+   "payment_link": "plink_1UfH5OKA1rNhuXonWibh02a1",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "シフト・人員"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "kigen-ichiran",
+   "name": "期限の一覧",
+   "price_jpy": 500,
+   "payment_link": "plink_1UefYCKA1rNhuXondTSwhTWr",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "在庫・物流"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "kiroku-best",
+   "name": "記録の自己ベストと伸び",
+   "price_jpy": 500,
+   "payment_link": "plink_1Uf0A5KA1rNhuXonfnRtvLzT",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "教室・スクール運営"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "koushu-nittei",
+   "name": "講習会の受講日程表",
+   "price_jpy": 500,
+   "payment_link": "plink_1Uf9XDKA1rNhuXonZFf7l2Ri",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "11月",
+    "2月",
+    "6月"
+   ],
+   "sets": [
+    "教室・スクール運営"
+   ],
+   "inventory": "季節需要あり・そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "lesson-jikanwari",
+   "name": "レッスンの時間割表と空き枠",
+   "price_jpy": 500,
+   "payment_link": "plink_1UfBPQKA1rNhuXoncdiNOVWB",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "教室・スクール運営"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "lesson-kaisu",
+   "name": "月ごとのレッスン日と回数",
+   "price_jpy": 500,
+   "payment_link": "plink_1Uf7foKA1rNhuXoneuloiqwg",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "教室・スクール運営"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "mail-tenken",
+   "name": "メールアドレス一覧の点検",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeSPiKA1rNhuXon1bKRsa6x",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "meibo-choufuku",
+   "name": "名簿の重複チェック",
+   "price_jpy": 980,
+   "payment_link": "plink_1Udo5WKA1rNhuXonkV4oa2DM",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "そのまま販売可（お試しは商品ページ内）",
+   "notes": ""
+  },
+  {
+   "slug": "mendan-wariate",
+   "name": "面談の日程の割り当て",
+   "price_jpy": 500,
+   "payment_link": "plink_1UebpsKA1rNhuXonORQB8rCk",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "教室・スクール運営"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "mojicode-henkan",
+   "name": "文字コード・改行コードの変換",
+   "price_jpy": 500,
+   "payment_link": "plink_1UdnFeKA1rNhuXonF9ldwZas",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
+   "notes": ""
+  },
+  {
+   "slug": "nafuda",
+   "name": "名札・席札の一括印刷",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeFLRKA1rNhuXonz4U1Pdiy",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "3月",
+    "4月",
+    "12月"
+   ],
+   "sets": [
+    "宛名・印刷",
+    "イベント・行事"
+   ],
+   "inventory": "季節需要あり・そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "nenga-henshin",
+   "name": "年賀状の返信チェック",
+   "price_jpy": 300,
+   "payment_link": null,
+   "status": "販売準備中",
+   "developed": "2026-12-12",
+   "published": "未取得",
+   "channels": [],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "12月下旬",
+    "1月"
+   ],
+   "sets": [
+    "宛名・印刷"
+   ],
+   "inventory": "季節需要あり・そのまま販売可",
+   "notes": "Ver.5.0 の最初の新商品。はがき宛名の関連・1月初めの季節需要。Stripe の決済リンク待ち（コネクタが読み取り専用）。点数 50（45〜59：低コストの試作で需要検証）"
+  },
+  {
+   "slug": "nyuka-kenpin",
+   "name": "入荷の検品の照合",
+   "price_jpy": 500,
+   "payment_link": "plink_1UehPDKA1rNhuXon5tapYt2t",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "在庫・物流"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "pikkingu",
+   "name": "ピッキングリストと仕分け表",
+   "price_jpy": 500,
+   "payment_link": "plink_1Uel9JKA1rNhuXonLcbuJGLK",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "在庫・物流"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "renban-check",
+   "name": "番号の抜け・重複チェック",
+   "price_jpy": 500,
+   "payment_link": "plink_1UdyQwKA1rNhuXonnQbOOGwV",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
+   "notes": ""
+  },
+  {
+   "slug": "renrakusaki",
+   "name": "連絡先ファイル（.vcf）⇔ CSV 変換",
+   "price_jpy": 500,
+   "payment_link": "plink_1Ue7oVKA1rNhuXonxfpMuQWw",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "そのまま販売可（お試しは商品ページ内）",
+   "notes": ""
+  },
+  {
+   "slug": "retsu-soroe",
+   "name": "列そろえ（取込形式テンプレート）",
+   "price_jpy": 980,
+   "payment_link": "plink_1UdwY3KA1rNhuXonpAZqAClR",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
+   "notes": ""
+  },
+  {
+   "slug": "shift-tenken",
+   "name": "シフト表の集計と点検",
+   "price_jpy": 500,
+   "payment_link": "plink_1UfDIgKA1rNhuXonLxDvKXkd",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "シフト・人員"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "shimei-bunkatsu",
+   "name": "氏名の姓名分割・ふりがな統一",
+   "price_jpy": 500,
+   "payment_link": "plink_1Udl0HKA1rNhuXon1hcsSPFq",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
+   "notes": ""
+  },
+  {
+   "slug": "shusseki-ritsu",
+   "name": "出欠表の出席率の集計",
+   "price_jpy": 500,
+   "payment_link": "plink_1UewPgKA1rNhuXonHxmS0DVm",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "教室・スクール運営",
+    "アンケート・集計"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "soufujou",
+   "name": "送付状の一括作成",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeJ2yKA1rNhuXon25oHeWHK",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "宛名・印刷"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "taisen-hyou",
+   "name": "総当たりの対戦表づくり",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeuYDKA1rNhuXonj8oE3F0n",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 1,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "通年"
+   ],
+   "sets": [
+    "イベント・行事"
+   ],
+   "inventory": "季節需要あり・そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "tanaoroshi",
+   "name": "棚卸の記入用シート印刷",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeDRiKA1rNhuXonR8H12Mhu",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "3月",
+    "9月",
+    "12月"
+   ],
+   "sets": [
+    "在庫・物流"
+   ],
+   "inventory": "季節需要あり・そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "tate-yoko",
+   "name": "縦持ち⇔横持ち変換（クロス表）",
+   "price_jpy": 980,
+   "payment_link": "plink_1UdqvfKA1rNhuXonZc8MS2Hp",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": false,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "Excel・CSV 整理"
+   ],
+   "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
+   "notes": ""
+  },
+  {
+   "slug": "touban",
+   "name": "当番表の自動作成",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeKvpKA1rNhuXonfhrGXuVm",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "4月"
+   ],
+   "sets": [
+    "シフト・人員",
+    "イベント・行事"
+   ],
+   "inventory": "季節需要あり・そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "yoyaku-kasanari",
+   "name": "予約の重なりチェック",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeOi1KA1rNhuXonpscd1LE9",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "シフト・人員"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "zaiseki-suii",
+   "name": "在籍人数の月ごとの推移",
+   "price_jpy": 500,
+   "payment_link": "plink_1UfF7pKA1rNhuXonvidG5Spq",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 3,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [],
+   "sets": [
+    "教室・スクール運営"
+   ],
+   "inventory": "そのまま販売可",
+   "notes": ""
+  },
+  {
+   "slug": "zaseki-hyou",
+   "name": "座席表の作成",
+   "price_jpy": 500,
+   "payment_link": "plink_1UeZvsKA1rNhuXonJYOrWT4J",
+   "status": "販売中",
+   "developed": "未取得",
+   "published": "未取得",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 2,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1月",
+    "3月",
+    "4月",
+    "12月"
+   ],
+   "sets": [
+    "イベント・行事"
+   ],
+   "inventory": "他の販売経路へ展開可（Microsoft Store 提出待ち（承認済み・オーナー作業））",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>年賀状の返信チェック｜届いた年賀状と住所録を照合して、返事を出していない人を一覧に｜GENHAYL</title>
+<meta name="description" content="届いた年賀状の差出人と、年賀状を出した住所録（Excel・CSV）を照らし合わせて、返事が必要な人・同じ名字で要確認の人・出したが届いていない人を一覧にします。連名・敬称・旧字（髙・﨑・邊など）も自動でそろえて照合。インストール不要、データは送信しません。300円・買い切り、お試し版あり。">
+<!--NOINDEX--><meta name="robots" content="noindex">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+</head>
+<body>
+<main>
+<h1>年賀状の返信チェック</h1>
+<p>届いた年賀状の差出人と、年賀状を出した住所録を照らし合わせて、<b>返事を出していない人</b>の一覧を作るツールです。連名（「山田太郎・花子」）や敬称、旧字（髙・﨑・邊・澤 など）は自動でそろえて照合します。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">300円（税込・買い切り）</div>
+<p><!--BUY--><span class="note" style="display:inline-block;margin:4px 8px 4px 0">販売の準備中です（お試し版は使えます）</span><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、照合は住所録と届いた年賀状の先頭20件ずつまでです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=nenga-henshin">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="照合結果の画面の例（見本のデータ）。返信が必要・要確認・やり取り済み・出したが届いていない人の一覧" width="720"></p>
+<p class="note">見本のデータで照合した例です。名前・住所は説明のための見本です。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>お正月に届いた年賀状を1枚ずつ住所録と見比べて、返事を出していない人を探している</li>
+<li>「山田太郎・花子」のような連名や、「髙橋」と「高橋」のような字の違いで、見比べるときに迷う</li>
+<li>返事を出す人の名前を、そのまま宛名印刷に使える形で残したい</li>
+<li>来年の住所録を整えるために、今年やり取りがなかった人を知りたい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li><b>住所録の読み込み</b>：Excel（.xlsx）・CSV（UTF-8／Shift_JIS を自動判定）・表の貼り付け。「氏名」または「姓」「名」、「連名」の見出しから列を自動で選びます（選び直し可）。<a href="../atena-hagaki/">はがきの宛名印刷</a>の住所録をそのまま使えます</li>
+<li><b>今年出した人だけ</b>：「今年送付」などの印の列があれば、○などの印がある人だけを「出した人」として照合します（×・喪中・空欄は除く）</li>
+<li><b>届いた年賀状の入力</b>：1行に1枚ずつ、はがきに書かれた名前を入力するか、名前の一覧のファイルを読み込みます</li>
+<li><b>照合</b>：空白・敬称（様・さん・ご一同様など）・連名・旧字をそろえ、「返信が必要」「要確認（住所録に同じ名字の人がいる）」「やり取り済み」「出したが届いていない」に分けます。旧字の違いで一致した人には「字の違いあり」と表示します</li>
+<li><b>保存と印刷</b>：返信が必要・要確認の人を CSV で保存（Excel で開けます）。チェック欄つきの一覧を印刷できます</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>はがきの写真から名前を読み取ることはできません。差出人の名前は入力してください</li>
+<li>名前の読み（ふりがな）での照合はしません。漢字が大きく違う場合や、住所録に旧姓で登録している場合は、一致しないことがあります</li>
+<li>「要確認」は機械では決められない人です。同じ名字の人と見比べてご判断ください</li>
+<li>返信が必要な人の住所は、住所録に無いため入りません。保存した CSV に住所を書き足してお使いください</li>
+<li>Excel の読み込みは1枚目のシートだけです</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>Excel で同じことはできますか？</th><td>住所録と届いた人の名前の表を作り、COUNTIF や XLOOKUP で照合できます。ただし空白・敬称・連名・旧字（髙と高など）の違いがあると一致しないため、事前に名前をそろえる作業が要ります。このツールはそのそろえる作業を自動で行います。</td></tr>
+<tr><th>住所録のデータはどこかに送られますか？</th><td>送られません。読み込み・照合・保存は、すべてお使いのブラウザの中で行います。住所録は保存しません。</td></tr>
+<tr><th>いつまでに返事を出せばよいですか？</th><td>一般に、松の内（1月7日まで）は年賀状として、それ以降は寒中見舞いとして出します。地域によって松の内の期間は異なります。</td></tr>
+<tr><th>何件まで使えますか？</th><td>製品版は件数の制限はありません。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>住所録はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（パソコン・スマートフォン）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">返事の宛名は <a href="../atena-hagaki/">はがきの宛名印刷</a> で、住所録の重複は <a href="../meibo-choufuku/">名簿の重複チェック</a> で整えられます。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>
