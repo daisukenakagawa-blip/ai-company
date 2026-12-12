@@ -26,3 +26,4 @@
 - 12/12 21:45 JST：オーナーが本番（Production）に STRIPE_KEY を設定。この記録の push で本番を作り直して反映する
 - 12/12 夜：オーナーが STRIPE_KEY を正しいキーに貼り直し（最初は別のキーだった）。この記録の push で本番を作り直す
 - 12/12 夜：Stripe で新しい制限付きキー genhayl-shop-2（Checkout Sessions・PaymentIntents・Charges の読み取り）を作り、オーナーが STRIPE_KEY に設定。前のキーは省略表示の文字列を貼っていたため 401 だった
+- 12/12 夜：オーナーがコピーボタンでキーを取り直して再設定
