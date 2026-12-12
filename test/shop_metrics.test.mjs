@@ -4,15 +4,17 @@ import fs from "node:fs"; import os from "node:os"; import path from "node:path"
 const root = path.resolve(path.dirname(url.fileURLToPath(import.meta.url)), "..");
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "metrics-"));
 fs.mkdirSync(path.join(tmp, "lib")); fs.mkdirSync(path.join(tmp, "functions/api"), { recursive: true });
-for (const f of ["lib/shop_links.json", "lib/shop_metrics.js", "lib/shop_tools.js", "functions/_middleware.js", "functions/api/ev.js", "functions/api/stats.js"]) fs.copyFileSync(path.join(root, f), path.join(tmp, f));
+for (const f of ["lib/shop_links.json", "lib/shop_metrics.js", "lib/shop_tools.js", "functions/_middleware.js", "functions/api/ev.js", "functions/api/stats.js", "functions/api/buy.js"]) fs.copyFileSync(path.join(root, f), path.join(tmp, f));
 fs.writeFileSync(path.join(tmp, "lib/shop_license.js"), fs.readFileSync(path.join(root, "lib/shop_license.js"), "utf8").replace(/from "(.*shop_links\.json)";/, 'from "$1" with { type: "json" };'));
 const M = await import(path.join(tmp, "lib/shop_metrics.js"));
 const MW = await import(path.join(tmp, "functions/_middleware.js"));
 const EV = await import(path.join(tmp, "functions/api/ev.js"));
 const ST = await import(path.join(tmp, "functions/api/stats.js"));
+const BUY = await import(path.join(tmp, "functions/api/buy.js"));
 let pass = 0, fail = 0;
 const t = (n, c) => { c ? pass++ : fail++; console.log((c ? "PASS " : "FAIL ") + n); };
-const kv = () => { const m = new Map(); return { m, get: async k => m.has(k) ? m.get(k) : null, put: async (k, v) => { m.set(k, v); } }; };
+const kv = () => { const m = new Map(); return { m, get: async k => m.has(k) ? m.get(k) : null, put: async (k, v) => { m.set(k, v); },
+  list: async ({ prefix }) => ({ keys: [...m.keys()].filter(k => k.startsWith(prefix)).map(name => ({ name })), list_complete: true }) }; };
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
 const req = (p, h = {}, init = {}) => { const r = new Request("https://genhayl-shop.pages.dev" + p, { headers: { "User-Agent": UA, ...h }, ...init }); return r; };
 const today = M.jstDate();
@@ -77,7 +79,30 @@ t("製品版の鍵は今までどおり（キー無し→商品ページへ）",
 const r4 = await MW.onRequest({ request: req("/"), env: broken, next });
 t("計測が壊れてもページは出る", r4.status === 200);
 t("転送後の /x/demo にも差し込む（2026-12-05）", M.wantsBeacon(new URL("https://x/kibou-kyuu/demo")) && M.BEACON.includes("demo(") );
-t("差し込むスクリプトは購入ボタンとお試しだけ", M.BEACON.includes("stripe") && M.BEACON.includes("demo_use") && M.BEACON.length < 800);
+t("差し込むスクリプトは購入ボタンとお試しだけ", M.BEACON.includes("stripe") && M.BEACON.includes("demo_use") && M.BEACON.length < 1100);
 t("差し込み先：商品ページとお試し版", M.wantsBeacon(new URL("https://x/kibou-kyuu/")) && M.wantsBeacon(new URL("https://x/kibou-kyuu/demo.html")) && !M.wantsBeacon(new URL("https://x/")) && !M.wantsBeacon(new URL("https://x/kibou-kyuu/tool.html")) && !M.wantsBeacon(new URL("https://x/guide/")));
+
+// 購入ボタン：サーバー側で数える（2026-12-12）
+{
+  const e5 = { UNLOCKS: kv() };
+  await M.recordView(req("/atena-hagaki/?ref=msstore"), e5);
+  const to = "https://buy.stripe.com/dRm00kc924LF5rK6ce1gs0f";
+  const h = M.buyHref(to, "atena-hagaki", "ref:msstore");
+  t("購入ボタンを /api/buy に書き換え（経路付き）", h === `/api/buy?p=atena-hagaki&ref=msstore&to=${encodeURIComponent(to)}`);
+  t("店の中から来たら site、直接なら direct", M.buyHref(to, "atena-hagaki", null).includes("ref=site") && M.buyHref(to, "atena-hagaki", "（直接・不明）").includes("ref=direct"));
+  t("Stripe 以外のリンクは書き換えない", M.buyHref("https://evil.example/x", "atena-hagaki", null) === null);
+  const r = await BUY.onRequestGet({ request: req(h), env: e5 });
+  t("/api/buy は Stripe へ、経路を client_reference_id に", r.status === 302 && r.headers.get("Location") === to + "?client_reference_id=gs-msstore");
+  const r2 = await BUY.onRequestGet({ request: req(M.buyHref(to, "atena-hagaki", null) + "&app=1"), env: e5 });
+  t("アプリの中からは app- を付ける", r2.headers.get("Location").endsWith("client_reference_id=gs-app-site"));
+  t("Stripe 以外への転送はしない", (await BUY.onRequestGet({ request: req("/api/buy?p=atena-hagaki&to=https%3A%2F%2Fevil.example%2Fx"), env: e5 })).status === 400);
+  t("知らない商品は 400", (await BUY.onRequestGet({ request: req("/api/buy?p=nosuch&to=" + encodeURIComponent(to)), env: e5 })).status === 400);
+  const rb = await BUY.onRequestGet({ request: req(h, { "User-Agent": "Googlebot/2.1 (+http://www.google.com/bot.html)" }), env: e5 });
+  // 直後の閲覧（決済の後の製品版など）が日ごとのキーを書き直しても、購入ボタンは消えない
+  await M.recordView(req("/atena-hagaki/tool"), e5);
+  const st = await M.readStats(e5, 1);
+  t("購入ボタン2件（ボットは除く）・経路別", rb.status === 302 && st.total.buy === 2 && st.buy_sources["msstore /atena-hagaki/"] === 1 && st.buy_sources["app-site /atena-hagaki/"] === 1);
+  t("list が無い KV でも集計は落ちない", (await M.readStats({ UNLOCKS: { get: async () => null } }, 1)).total.buy === 0);
+}
 console.log(`${pass} PASS / ${fail} FAIL`);
 process.exit(fail ? 1 : 0);

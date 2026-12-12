@@ -1,0 +1,75 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>購入済みの製品版を開き直す</title><meta name="robots" content="noindex">
+<style>body{font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:640px;margin:0 auto;padding:24px 16px;color:#1f2937;background:#fff;line-height:1.8}
+h1{font-size:22px}label{display:block;margin:14px 0 4px;font-weight:600}select,input{width:100%;box-sizing:border-box;font-size:16px;padding:10px;border:1px solid #d1d5db;border-radius:8px}
+button{margin-top:18px;font-size:16px;padding:12px 20px;background:#0f766e;color:#fff;border:0;border-radius:8px;cursor:pointer}.note{font-size:14px;color:#4b5563}a{color:#0f766e}</style></head>
+<body><h1>購入済みの製品版を開き直す</h1>
+<p>別のパソコン・スマホ・ブラウザで製品版を開くときや、購入後のリンクを閉じてしまったときに使います。決済のときに入力したメールアドレスで、購入を確かめます。</p>
+<form method="post" action="/api/restore">
+<label for="p">購入した商品</label>
+<select id="p" name="p" required>
+<option value="atena-hagaki">はがきの宛名印刷（縦書き）</option>
+<option value="atena-label">宛名ラベルの面付け印刷</option>
+<option value="bangou-fukugen">Excel で壊れた番号の検出と復元</option>
+<option value="buhin-keisan">部品表の必要数と作れる数</option>
+<option value="code-kensa">商品コードの検査（JAN・ISBN・ITF・UPC）</option>
+<option value="csv-bunkatsu">大きな CSV の分割</option>
+<option value="csv-ketsugo">複数 CSV の結合</option>
+<option value="csv-sabun">2つの CSV の差分比較</option>
+<option value="csv-seikei">CSV 表記ゆれ整形</option>
+<option value="csv-tenken">壊れた CSV の点検と修復</option>
+<option value="dankai-hyouka">段階評価のアンケート集計</option>
+<option value="eigyo-calendar">年間営業カレンダーの作成・印刷</option>
+<option value="eigyoubi">営業日の計算</option>
+<option value="fukusu-sentaku">複数選択の回答の分割と集計</option>
+<option value="furikae-nokori">振替レッスンの残り回数</option>
+<option value="fuutou-atena">封筒の宛名印刷（縦書き）</option>
+<option value="gessha-seikyu">月謝の請求額の一覧</option>
+<option value="hacchu-sho">発注点チェックと発注書</option>
+<option value="han-wake">班分け・グループ分け</option>
+<option value="happyokai-program">発表会のプログラムと時刻表</option>
+<option value="irisu-kansan">ケース・バラの数の換算</option>
+<option value="jikan-goukei">作業時間の集計</option>
+<option value="jikantai-ninzu">時間帯ごとの人数と不足チェック</option>
+<option value="json-csv">JSON ⇔ CSV 変換</option>
+<option value="juchu-jikan">受注の曜日・時間帯の集計</option>
+<option value="jusho-bunkatsu">住所の列分割</option>
+<option value="kaihi-nounyu">会費・月謝の納入状況の一覧</option>
+<option value="kakaku-kaitei">価格改定の一括計算</option>
+<option value="kibou-kyuu">希望休の集計とシフト表の枠</option>
+<option value="kigen-ichiran">期限の一覧</option>
+<option value="kiroku-best">記録の自己ベストと伸び</option>
+<option value="koushu-nittei">講習会の受講日程表</option>
+<option value="lesson-jikanwari">レッスンの時間割表と空き枠</option>
+<option value="lesson-kaisu">月ごとのレッスン日と回数</option>
+<option value="mail-tenken">メールアドレス一覧の点検</option>
+<option value="meibo-choufuku">名簿の重複チェック</option>
+<option value="mendan-wariate">面談の日程の割り当て</option>
+<option value="mojicode-henkan">文字コード・改行コードの変換</option>
+<option value="nafuda">名札・席札の一括印刷</option>
+<option value="nyuka-kenpin">入荷の検品の照合</option>
+<option value="pikkingu">ピッキングリストと仕分け表</option>
+<option value="renban-check">番号の抜け・重複チェック</option>
+<option value="renrakusaki">連絡先ファイル（.vcf）⇔ CSV 変換</option>
+<option value="retsu-soroe">列そろえ（取込形式テンプレート）</option>
+<option value="shift-tenken">シフト表の集計と点検</option>
+<option value="shimei-bunkatsu">氏名の姓名分割・ふりがな統一</option>
+<option value="shusseki-ritsu">出欠表の出席率の集計</option>
+<option value="soufujou">送付状の一括作成</option>
+<option value="taisen-hyou">総当たりの対戦表づくり</option>
+<option value="tanaoroshi">棚卸の記入用シート印刷</option>
+<option value="tate-yoko">縦持ち⇔横持ち変換（クロス表）</option>
+<option value="touban">当番表の自動作成</option>
+<option value="yoyaku-kasanari">予約の重なりチェック</option>
+<option value="zaiseki-suii">在籍人数の月ごとの推移</option>
+<option value="zaseki-hyou">座席表の作成</option>
+</select>
+<label for="email">決済のときに入力したメールアドレス</label>
+<input id="email" name="email" type="email" autocomplete="email" required>
+<button type="submit">製品版を開く</button>
+</form>
+<p class="note">メールアドレスは購入の確認だけに使い、保存しません。1件の購入で開ける端末は3台までです。返金・取り消しされた購入では開けません。</p>
+<p class="note">開けない場合は、<a href="/tokushoho.html">特定商取引法に基づく表記</a>のお問い合わせ先までご連絡ください。</p>
+<p class="note"><a href="/">GENHAYL の小さな道具</a></p>
+<script>(function(){var p=new URLSearchParams(location.search).get("p");if(p&&/^[a-z0-9-]{2,40}$/.test(p)){var s=document.getElementById("p");for(var i=0;i<s.options.length;i++)if(s.options[i].value===p)s.selectedIndex=i;}})();</script>
+</body></html>

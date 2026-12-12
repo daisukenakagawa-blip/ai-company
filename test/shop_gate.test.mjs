@@ -10,9 +10,11 @@ fs.copyFileSync(path.join(root, "lib/shop_metrics.js"), path.join(tmp, "lib/shop
 fs.copyFileSync(path.join(root, "lib/shop_tools.js"), path.join(tmp, "lib/shop_tools.js"));
 fs.copyFileSync(path.join(root, "functions/_middleware.js"), path.join(tmp, "functions/_middleware.js"));
 fs.copyFileSync(path.join(root, "functions/api/unlock.js"), path.join(tmp, "functions/api/unlock.js"));
+fs.copyFileSync(path.join(root, "functions/api/restore.js"), path.join(tmp, "functions/api/restore.js"));
 const L = await import(path.join(tmp, "lib/shop_license.js"));
 const MW = await import(path.join(tmp, "functions/_middleware.js"));
 const UN = await import(path.join(tmp, "functions/api/unlock.js"));
+const RS = await import(path.join(tmp, "functions/api/restore.js"));
 const LINKS = JSON.parse(fs.readFileSync(path.join(root, "lib/shop_links.json")));
 const [plink, info] = Object.entries(LINKS).find(([, v]) => v.slug === "nafuda");
 const [plink2] = Object.entries(LINKS).find(([, v]) => v.slug !== "nafuda");
@@ -85,6 +87,37 @@ t("正規購入者：72時間以内は同じリンクで別端末も開ける", 
   const E = { ...ENV, UNLOCKS: KV }; sessions[SID] = good();
   const codes = []; for (let i = 0; i < 4; i++) codes.push((await un(`p=nafuda&session_id=${SID}`, E)).status);
   t("KV あり：同じ決済IDは3台まで、4台目は開かない", codes.join(",") === "302,302,302,403"); }
+// 開き直し（購入時のメールアドレス、2026-12-12）
+{
+  const store = new Map(); const KV = { get: async k => store.get(k) ?? null, put: async (k, v) => { store.set(k, v); } };
+  const SID2 = "cs_live_restoreaaaaaaaaaa";
+  const listed = [{ id: SID2, created: now() - 10 * 86400, payment_status: "paid", customer_details: { email: "Buyer@Example.com" } },
+                  { id: "cs_live_otherbuyeraaaaaaa", created: now() - 86400, payment_status: "paid", customer_details: { email: "other@example.com" } }];
+  let listCalls = 0;
+  const f = async (u) => {
+    if (u.includes("/sessions?")) { listCalls++; if (sessions.__listerr) return new Response("x", { status: 500 });
+      const pl = new URL(u).searchParams.get("payment_link"); return new Response(JSON.stringify({ data: pl === plink ? listed : [], has_more: false }), { status: 200 }); }
+    return stripeFetch(u); };
+  const E = { STRIPE_KEY: "rk_test_dummy", STRIPE_FETCH: f, UNLOCKS: KV };
+  const rs = (p, email, env = E) => { const fd = new FormData(); fd.set("p", p); fd.set("email", email); return RS.onRequestPost({ request: new Request("https://x.dev/api/restore", { method: "POST", body: fd }), env }); };
+  sessions[SID2] = good({ created: now() - 10 * 86400 });
+  let r1 = await rs("nafuda", " buyer@example.COM ");
+  t("開き直し：メールが一致（大文字小文字・空白は無視）、72時間を過ぎていても開く", r1.status === 303 && r1.headers.get("Location") === "/nafuda/tool.html" && cookieOf(r1).startsWith("gs_nafuda="));
+  t("開き直しの印で製品版が開く", (await (await mw("/nafuda/tool", ENV, cookieOf(r1))).text()) === TOOLS.nafuda);
+  t("開き直し：メールが違えば開かない", (await rs("nafuda", "nobody@example.com")).status === 404);
+  t("開き直し：別の商品では開かない", (await rs(other, "buyer@example.com")).status === 404);
+  t("開き直し：入力が不正なら 400", (await rs("nafuda", "not-an-email")).status === 400 && (await rs("nosuch", "buyer@example.com")).status === 400);
+  sessions[SID2] = good({ payment_intent: { status: "succeeded", latest_charge: { refunded: true, amount_refunded: info.amount } } });
+  t("開き直し：返金済みなら開かない", (await rs("nafuda", "buyer@example.com")).status === 404);
+  sessions[SID2] = good();
+  const codes = []; for (let i = 0; i < 3; i++) codes.push((await rs("nafuda", "buyer@example.com")).status);
+  t("開き直し：unlock と合わせて3台まで", codes.join(",") === "303,303,403");
+  t("開き直し：キー無しは開かない", (await rs("nafuda", "buyer@example.com", { UNLOCKS: KV })).status === 503);
+  sessions.__listerr = 1; t("開き直し：Stripe 障害は開かない", (await rs("nafuda", "buyer@example.com")).status === 502); delete sessions.__listerr;
+  t("開き直し：メールアドレスを保存しない", ![...store.keys(), ...store.values()].some(x => /example/i.test(String(x))));
+  store.set("r:" + (await import(path.join(tmp, "lib/shop_metrics.js"))).jstDate(), String(RS.DAY_LIMIT));
+  t("開き直し：1日の上限", (await rs("nafuda", "buyer@example.com")).status === 429);
+}
 // 製品版以外は鍵の対象外
 t("商品ページ・お試しは鍵なしで見られる", (await (await mw("/nafuda/demo.html")).text()) === "TOOL" && (await (await mw("/nafuda/")).text()) === "TOOL");
 console.log(`\n${pass} PASS / ${failN} FAIL`); fs.rmSync(tmp, { recursive: true }); process.exit(failN ? 1 : 0);
