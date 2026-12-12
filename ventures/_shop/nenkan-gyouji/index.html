@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>年間行事予定表｜行事の一覧から、縦に日付・横に12か月の予定表を A4・A3 横1枚に｜GENHAYL</title>
+<meta name="description" content="学校・PTA・町内会・部活・教室の行事の一覧から、縦に1〜31日、横に12か月の年間行事予定表を作って A4・A3 の横1枚に印刷します。曜日・祝日・振替休日は自動、夏休みなどの期間の行事にも対応。年度（4月始まり）・1月始まり。300円・買い切り、お試し版あり。">
+<!--NOINDEX-->
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+</head>
+<body>
+<main>
+<h1>年間行事予定表</h1>
+<p>学校・PTA・町内会・部活・教室などの行事の一覧から、<b>縦に1〜31日、横に12か月</b>の年間行事予定表を作って、A4・A3 の横1枚に印刷するツールです。曜日と祝日（振替休日を含む）は自動で入るので、行事の日付と名前を並べるだけで作れます。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">300円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="https://buy.stripe.com/cNi00kdd6ba32fy58a1gs0W">購入する（Stripe）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、入れられる行事は先頭10件までです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=nenkan-gyouji">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="年間行事予定表の例（見本の行事）。縦に1〜31日、横に4月〜3月、土日・祝日に色" width="720" loading="lazy"></p>
+<p class="note">見本の行事で作った例です。行事は説明のための見本です。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>新年度の学校・PTA・子ども会の年間行事予定を、保護者に配る1枚にまとめたい</li>
+<li>町内会・自治会の1年の行事（清掃・総会・祭り）を回覧用に印刷したい</li>
+<li>Excel で毎年、曜日と祝日を打ち直して予定表を作っている</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li><b>行事の入力</b>：1行に「4/6 始業式」のように日付と行事。「7/21〜8/31 夏休み」のような期間の行事も入れられます。「4/6」「4月6日」「2027/4/6」のどの書き方でも読み、月日だけのときは年度に合わせて年を決めます。CSV（日付,行事 または 開始日,終了日,行事）からも読み込めます</li>
+<li><b>曜日と祝日</b>：曜日、国民の祝日・振替休日・国民の休日を自動で入れ、土曜・日曜・祝日に色を付けます（祝日の名前は入れない設定もあり）</li>
+<li><b>年度・1月始まり</b>：4月始まり（年度）・1月・9月・10月始まりを選べます。31日の無い日は斜線になります</li>
+<li><b>印刷</b>：A4 横・A3 横の1枚に収まるように印刷します。題名と下の余白の文（連絡先など）を入れられます</li>
+<li><b>月ごとの件数</b>と、1年分を「日付・曜日・祝日・行事」の CSV で保存（Excel で開けます）</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>1日に行事が多い場合や行事の名前が長い場合は、その行が高くなり、A4 では2枚になることがあります。名前を短くするか A3 をお使いください</li>
+<li>入力した行事は保存しません。来年も使う場合は、行事の一覧をメモ帳などに残しておくか、CSV で保存してください</li>
+<li>行事ごとの色分け、学校独自の休業日（開校記念日など）の自動の色付けはしません（行事として入れてください）</li>
+<li>祝日は法律の定めに基づいて計算します。将来、祝日が変わった場合は反映されないことがあります</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>月ごとのカレンダーとは違いますか？</th><td>違います。この表は、縦に日付・横に月を並べて、1年の行事を1枚で見渡す形です。月ごとのカレンダーで店の休業日を示すには <a href="../eigyo-calendar/">年間営業カレンダーの作成・印刷</a> をお使いください。</td></tr>
+<tr><th>入力した内容はどこかに送られますか？</th><td>送られません。作成・印刷・保存は、すべてお使いのブラウザの中で行います。</td></tr>
+<tr><th>何件まで入れられますか？</th><td>製品版は件数の制限はありません。</td></tr>
+<tr><th>スマートフォンでも使えますか？</th><td>作成と確認はできます（表は横にスクロール）。印刷はパソコンをおすすめします。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（パソコン・スマートフォン）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">当番の割り振りには <a href="../touban/">当番表の自動作成</a>、行事の出欠の集計には <a href="../shusseki-ritsu/">出欠表の出席率の集計</a> もあります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>
