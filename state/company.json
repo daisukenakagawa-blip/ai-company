@@ -9,7 +9,20 @@
     "target": "事務・EC担当、部活・教室・サークルの世話役など、名簿・出欠・CSV の整理に困っている人",
     "revenue_model": "1件3,000円以下の買い切り（Stripe Payment Link）"
   },
-  "ledger": [],
+  "ledger": [
+    {
+      "date": "2026-12-12 21:23",
+      "type": "revenue",
+      "amount_jpy": 1960,
+      "memo": "Stripe はがき宛名 980円×2件（2026-12-11 9:51・11:28 JST、同じ購入者、返金0）"
+    },
+    {
+      "date": "2026-12-12 21:23",
+      "type": "cost",
+      "amount_jpy": 78,
+      "memo": "Stripe 決済手数料（はがき宛名2件、39円×2、JCT 込み）"
+    }
+  ],
   "approvals": [
     {
       "id": 1,
