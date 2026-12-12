@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>カード・銀行明細の費目別集計｜CSV を読み込んで費目ごと・月ごとの支出の表に｜GENHAYL</title>
+<meta name="description" content="クレジットカード・銀行の明細（CSV・Excel）を読み込んで、食費・水道光熱・通信などの費目ごと、月ごとの支出の表を作ります。複数のカード・口座をまとめて集計、費目の決まりは自分で足せて次回も使えます。明細は送信・保存しません。500円・買い切り、お試し版あり。">
+<!--NOINDEX-->
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+</head>
+<body>
+<main>
+<h1>カード・銀行明細の費目別集計</h1>
+<p>クレジットカードや銀行の明細（CSV・Excel）を読み込んで、<b>費目ごと・月ごとの支出の表</b>を作るツールです。何枚ものカード・口座の明細をまとめて1つの表にできます。家計簿アプリに口座を連携しなくても、明細のファイルだけで1年分の支出を見渡せます。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">500円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="https://buy.stripe.com/fZufZi2ysemf8DW3021gs0U">購入する（Stripe）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、集計は先頭30件の明細までです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=meisai-shukei">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="集計結果の画面の例（見本の明細）。費目別・月別の支出の表、未分類の店、明細の一覧" width="720" loading="lazy"></p>
+<p class="note">見本の明細で集計した例です。店名・金額は説明のための見本です。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>年末や年度末に、1年間で何にいくら使ったかを費目ごとに知りたい</li>
+<li>カードが2〜3枚と銀行の引き落としに分かれていて、合計が分からない</li>
+<li>家計簿アプリに口座やカードのログイン情報を預けたくない</li>
+<li>個人事業の経費を、カードの明細から費目ごとに拾い出して表にしたい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li><b>明細の読み込み</b>：CSV（UTF-8／Shift_JIS を自動判定）・Excel（.xlsx）・表の貼り付け。何枚でもまとめて読み込めます。先頭に案内の行がある明細でも、「利用日」「金額」などの見出しの行を探して読みます</li>
+<li><b>列の自動選択</b>：日付・店名（摘要）・金額の列を自動で選びます（選び直し可）。銀行の「お引出し」「お預入れ」の列にも対応し、入金（給与など）は集計に入れないか、支出から差し引くかを選べます</li>
+<li><b>費目の決まり</b>：「食費：スーパー、生協…」のように、店名に含まれる言葉で費目を付けます。最初から10の費目の例が入っていて、自由に書き換えられます</li>
+<li><b>未分類の店に費目を付ける</b>：集計の後、どの費目にも入らなかった店が金額の多い順に並びます。費目を選ぶと決まりに書き足して、すぐに集計し直します。決まりはお使いのブラウザに保存され、来月・来年もそのまま使えます</li>
+<li><b>集計表</b>：費目×月の表と、費目ごとの合計・割合、月ごとの合計。返品・取消のマイナスは差し引きます。期間（例：2026年1月〜12月）を指定できます</li>
+<li><b>保存と印刷</b>：集計表と、費目を付けた明細を CSV で保存（Excel で開けます）。集計表を印刷できます</li>
+<li><b>二重読み込みの注意</b>：別々のファイルに日付・内容・金額が同じ明細があれば知らせ、1件にまとめることもできます</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>カード会社・銀行のサイトにはつなぎません。明細のファイル（CSV など）はご自身で保存してください。明細を CSV で保存できるかどうかは、カード会社・銀行によって異なります</li>
+<li>PDF や紙の明細、写真からは読み込めません</li>
+<li>費目は店名に含まれる言葉で付けます。同じ店で食品と日用品を買った場合などは、1つの費目になります</li>
+<li>確定申告の書類や帳簿は作りません。経費になるかどうかの判断もしません</li>
+<li>Excel の読み込みは1枚目のシートだけです</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>Excel で同じことはできますか？</th><td>明細を1つのシートにまとめ、費目の列を足して、ピボットテーブルで費目×月に集計できます。カードごとに列の並びや見出しが違うため、まとめる作業と、店ごとに費目を入れる作業が要ります。このツールはその2つを自動で行い、決まりを次回も使えます。</td></tr>
+<tr><th>明細のデータはどこかに送られますか？</th><td>送られません。読み込み・集計・保存は、すべてお使いのブラウザの中で行い、明細は保存しません。費目の決まり（言葉と費目の対応）だけを、次回のためにお使いのブラウザに保存します。</td></tr>
+<tr><th>何件まで使えますか？</th><td>製品版は件数の制限はありません。1年分・数千件の明細もまとめて集計できます。</td></tr>
+<tr><th>スマートフォンでも使えますか？</th><td>使えます。表は横にスクロールして見られます。ファイルの扱いや印刷は、パソコンの方が楽です。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>明細はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（パソコン・スマートフォン）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">明細の CSV が壊れていて読めないときは <a href="../csv-tenken/">壊れた CSV の点検と修復</a>、文字化けするときは <a href="../mojicode-henkan/">文字コード・改行コードの変換</a> もあります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>

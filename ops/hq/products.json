@@ -1,6 +1,6 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "count_selling": 56,
  "products": [
   {
@@ -1842,6 +1842,79 @@
    ],
    "inventory": "他の販売経路へ展開可（Microsoft Store 提出待ち（承認済み・オーナー作業））",
    "notes": ""
+  },
+  {
+   "slug": "meisai-shukei",
+   "name": "カード・銀行明細の費目別集計",
+   "price_jpy": 500,
+   "payment_link": "plink_1UlyLTKA1rNhuXon5V6knl9n",
+   "status": "販売中",
+   "developed": "2026-12-13",
+   "published": "2026-12-13",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": "未取得",
+   "demo_views_14d": "未取得",
+   "demo_use_14d": "未取得",
+   "buy_clicks_14d": "未取得",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "2026-12-13"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "12月",
+    "1月",
+    "2月"
+   ],
+   "sets": [
+    "家計・個人事業主事務"
+   ],
+   "inventory": "新商品（Ver.5.0）",
+   "notes": "Ver.5.0 2本目。年間集計（12月）・家計（1月）・確定申告の準備（2月）の先回り。点数 約55（45〜59 低コスト試作）"
+  },
+  {
+   "slug": "warikan-keisha",
+   "name": "傾斜つき割り勘と集金表",
+   "price_jpy": 300,
+   "payment_link": "plink_1UlyLTKA1rNhuXonVLocGoGK",
+   "status": "販売中",
+   "developed": "2026-12-13",
+   "published": "2026-12-13",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": "未取得",
+   "demo_views_14d": "未取得",
+   "demo_use_14d": "未取得",
+   "buy_clicks_14d": "未取得",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "2026-12-13"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "12月",
+    "1月",
+    "3月",
+    "4月"
+   ],
+   "sets": [
+    "イベント運営"
+   ],
+   "inventory": "新商品（Ver.5.0）",
+   "notes": "Ver.5.0 3本目。忘年会・新年会（12〜1月）・歓送迎会（3〜4月）。無料の割り勘計算が多く点数 約45（低コスト試作）"
   }
  ]
 }

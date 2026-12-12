@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>傾斜つき割り勘と集金表｜新年会・忘年会の会費を区分ごとに割り振って、名前入りの集金表に｜GENHAYL</title>
+<meta name="description" content="新年会・忘年会・歓送迎会の会費を、上司は多め・お酒を飲まない人は少なめのように区分ごとの倍率や固定額で割り振り、100円単位などに丸めて、名前入りの集金表（受け取りのチェック欄・印刷・CSV）と案内文を作ります。300円・買い切り、お試し版あり。">
+<!--NOINDEX-->
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+</head>
+<body>
+<main>
+<h1>傾斜つき割り勘と集金表</h1>
+<p>新年会・忘年会・歓送迎会の幹事さん向けのツールです。会費の合計を、<b>上司・先輩は多め、お酒を飲まない人や途中参加の人は少なめ</b>のように区分ごとの倍率で割り振り、100円単位などに丸めて、<b>名前入りの集金表</b>を作ります。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">300円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="https://buy.stripe.com/8x2cN64GAfqjg6ogQS1gs0V">購入する（Stripe）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、計算は先頭8人までです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=warikan-keisha">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="計算結果の画面の例（見本）。区分ごとの金額、名前入りの集金表、案内文" width="720" loading="lazy"></p>
+<p class="note">見本で計算した例です。名前・金額は説明のための見本です。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>会社の新年会の会費を、役職や飲む・飲まないで差をつけて決めたい</li>
+<li>1人あたりの金額を100円・500円単位にそろえて、集金を楽にしたい</li>
+<li>誰がいくら払うか、受け取ったかを、名前入りの表で管理したい</li>
+<li>参加者に送る会費の案内文をすぐに用意したい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li><b>区分と倍率</b>：「一般：1」「上司・先輩：1.5」「お酒を飲まない：0.7」のように、一般を1として何倍払うかを区分ごとに決めます。区分は自由に増やせて、次回もそのまま使えます</li>
+<li><b>固定の金額</b>：「幹事：固定 0」「学生：固定 2000」のように、決まった金額の人を先に引いてから、残りを倍率で割ります</li>
+<li><b>端数の丸め</b>：1円・10円・100円・500円・1,000円単位で、切り上げ（足りなくならない）・四捨五入・切り捨て。余り・不足の金額を表示し、1人を選んでその人の金額で調整することもできます</li>
+<li><b>参加者の入力</b>：1行に1人、「名前,区分」または名前だけ。Excel の名簿から2列をコピーして貼り付けられます</li>
+<li><b>集金表</b>：番号・名前・区分・金額・受け取りのチェック欄。チェックすると受け取り済みの人数と金額を表示します。印刷・CSV 保存（Excel で開けます）</li>
+<li><b>案内文</b>：区分ごとの会費を書いた案内文を作り、ボタン1つでコピーできます</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>集金や送金はしません。お金のやり取りは今までどおり幹事さんが行います</li>
+<li>入力した参加者や受け取りのチェックは保存しません。ページを閉じる前に、印刷か CSV で保存してください（区分と倍率だけはブラウザに保存されます）</li>
+<li>1つの会の会費を割る道具です。年会費や月謝の納入管理には向きません（<a href="../kaihi-nounyu/">会費・月謝の納入状況の一覧</a>をお使いください）</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>無料の割り勘の計算サイトと何が違いますか？</th><td>1人あたりの金額を出すだけなら、無料の計算サイトや電卓でもできます。このツールは、区分ごとの倍率と固定の金額を組み合わせて割り、端数をそろえたうえで、名前入りの集金表（チェック欄・印刷・CSV）と案内文まで作ります。参加者が多い会の幹事さん向けです。</td></tr>
+<tr><th>入力した名前はどこかに送られますか？</th><td>送られません。計算・印刷・保存は、すべてお使いのブラウザの中で行います。</td></tr>
+<tr><th>何人まで使えますか？</th><td>製品版は人数の制限はありません。</td></tr>
+<tr><th>スマートフォンでも使えますか？</th><td>使えます。会場でチェック欄を押して受け取りを確かめることもできます（ページを閉じるとチェックは消えます）。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（パソコン・スマートフォン）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">席決めには <a href="../zaseki-hyou/">座席表の作成</a>・<a href="../han-wake/">班分け・グループ分け</a>、名札には <a href="../nafuda/">名札・席札の一括印刷</a> もあります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>
