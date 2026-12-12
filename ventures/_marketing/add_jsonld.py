@@ -5,7 +5,7 @@ import json, os, re, html
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 SHOP = os.path.join(ROOT, "ventures/_shop")
 HOST = "https://genhayl-shop.pages.dev"
-MARK = re.compile(r'\n?<script type="application/ld\+json" id="ld-product">.*?</script>', re.S)
+MARK = re.compile(r'\n*<script type="application/ld\+json" id="ld-product">.*?</script>', re.S)
 items = []
 for slug in sorted(os.listdir(SHOP)):
     p = os.path.join(SHOP, slug, "index.html")
