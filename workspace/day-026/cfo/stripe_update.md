@@ -24,3 +24,4 @@
 - 直し方（オーナー）：Cloudflare → Workers & Pages → genhayl-shop → 設定 → 変数とシークレット → **本番（Production）**に STRIPE_KEY（Stripe の制限付きキー：Checkout Sessions・PaymentIntents・Charges の読み取り）→ 保存後に再デプロイ
 - 購入者への対応（オーナー判断）：鍵を直した後に開き直しのページを案内し、2件目を返金する案／両方返金する案
 - 12/12 21:45 JST：オーナーが本番（Production）に STRIPE_KEY を設定。この記録の push で本番を作り直して反映する
+- 12/12 夜：オーナーが STRIPE_KEY を正しいキーに貼り直し（最初は別のキーだった）。この記録の push で本番を作り直す
