@@ -1,7 +1,7 @@
 {
  "_note": "毎朝の経営の実行（CFO）が、Stripe（GPT自動・本番）の Charges と Apify の書き出し・公開統計から記録する。null＝未確認。自己テストは含めない",
- "updated_at": "2026-11-27T00:44:26+00:00",
- "month": "2026-11",
+ "updated_at": "2026-12-12T14:01:29+00:00",
+ "month": "2026-12",
  "divisions": {
   "d1": {
    "revenue_jpy": null,
@@ -11,11 +11,11 @@
    "sources": "Apify 公開統計（外部利用者=30日の利用者−自分）。売上・有料利用者は Console の Analytics の書き出しが無いため未確認"
   },
   "d2": {
-   "revenue_jpy": 0,
-   "other_cost_jpy": 0,
-   "external_users": "未確認（店の閲覧は約9件、利用者としては数えられない。KeyRelay 0）",
-   "paying_customers": 0,
-   "sources": "Stripe Charges 0件（2026-11-27 確認）、KeyRelay D1、店の自社計測"
+   "revenue_jpy": 1960,
+   "other_cost_jpy": 78,
+   "external_users": "未確認（店の閲覧14日332・お試し操作0。KeyRelay 0）",
+   "paying_customers": 1,
+   "sources": "Stripe Charges：はがき宛名 980円×2（12/11、同じ購入者）、手数料 39円×2、返金0（2026-12-12 確認）"
   },
   "d3": {
    "revenue_jpy": 0,
@@ -23,7 +23,7 @@
    "external_users": 0,
    "paying_customers": 0,
    "paid_demands_served": 0,
-   "sources": "2026-11-28 設立。有償需要への対応件数（paid_demands_served）と純利益で評価"
+   "sources": "BOOTH 新設法人の一覧：14日で注文0（オーナー確認 12/12、実証C は終了）。Microsoft Store は d2 の店の経路として計測"
   }
  }
 }
