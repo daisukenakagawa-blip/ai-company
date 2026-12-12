@@ -1,15 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-14",
-   "pv": 0,
-   "entries": 0,
-   "buy": 0,
-   "demo_use": 0,
-   "owner": 0,
-   "capped": false
-  },
-  {
    "date": "2026-10-15",
    "pv": 0,
    "entries": 0,
@@ -539,6 +530,15 @@
    "demo_use": 0,
    "owner": 0,
    "capped": false
+  },
+  {
+   "date": "2026-12-13",
+   "pv": 0,
+   "entries": 0,
+   "buy": 0,
+   "demo_use": 0,
+   "owner": 0,
+   "capped": false
   }
  ],
  "total": {
@@ -672,6 +672,6 @@
  "events": {},
  "buy_sources": {},
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-12T14:27:41+00:00",
- "trigger": "push"
+ "saved_at": "2026-12-12T17:23:26+00:00",
+ "trigger": "schedule"
 }
