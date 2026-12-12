@@ -16,7 +16,7 @@ async function findSessions(env, slug, email) {
     for (let i = 0; i < 5; i++) {
       const q = `payment_link=${pl}&status=complete&limit=100${after ? "&starting_after=" + after : ""}`;
       const r = await f(`https://api.stripe.com/v1/checkout/sessions?${q}`, { headers: { Authorization: `Bearer ${env.STRIPE_KEY}` } });
-      if (!r.ok) throw new Error(String(r.status));
+      if (!r.ok) { let m = ""; try { m = String(((await r.json()).error || {}).message || "").replace(/[^ -~]/g, "").slice(0, 120); } catch (e) { } throw new Error(String(r.status) + (m ? " " + m : "")); }
       const j = await r.json();
       for (const s of j.data || []) {
         const e = ((s.customer_details && s.customer_details.email) || s.customer_email || "").trim().toLowerCase();
@@ -42,7 +42,7 @@ export async function onRequestPost({ request, env }) {
   }
   let hits;
   try { hits = await findSessions(env, slug, email); }
-  catch (e) { const c = /^\d{3}$/.test(String(e && e.message)) ? `（コード ${e.message}）` : ""; return page(502, "購入の確認に失敗しました", `<p>決済サービスへの問い合わせがうまくいきませんでした${c}。少し待ってから、もう一度お試しください。</p>`); }
+  catch (e) { const c = /^\d{3}/.test(String(e && e.message)) ? `（コード ${String(e.message).replace(/[<>&"]/g, "")}）` : ""; return page(502, "購入の確認に失敗しました", `<p>決済サービスへの問い合わせがうまくいきませんでした${c}。少し待ってから、もう一度お試しください。</p>`); }
   let full = false;
   for (const s of hits) {
     const v = await verifyPurchase(env, slug, s.id); // 返金・取り消し・金額・商品を確かめ直す（72時間の制限は掛けない）
