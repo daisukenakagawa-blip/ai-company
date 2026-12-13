@@ -221,6 +221,21 @@
     $("testBtn").onclick = function () { doPrint(true); };
     $("allOn").onclick = function () { state.recs.forEach(function (r) { r.on = true; }); drawList(); };
     $("allOff").onclick = function () { state.recs.forEach(function (r) { r.on = false; }); drawList(); };
+    // 喪中はがきの差出人を外す（2026-12-14）：名前が一致する人のチェックを外す。姓だけ・「○○家」は同じ姓の人を全員
+    if ($("mochuBtn")) $("mochuBtn").onclick = function () {
+      var nz = function (s) { s = String(s || ""); s = s.normalize ? s.normalize("NFKC") : s; return s.replace(/[\s　]+/g, "").replace(/(様|殿|さん)$/, ""); };
+      var want = $("mochuList").value.split(/\r?\n/).map(nz).filter(Boolean), hit = [], miss = [];
+      want.forEach(function (w) {
+        var fam = /家$/.test(w) ? w.slice(0, -1) : null, found = false;
+        state.recs.forEach(function (r) {
+          var m = (r.names || []).some(function (n) { var sei = nz(n.sei), full = sei + nz(n.mei); return w === full || (fam !== null ? fam === sei : w === sei); });
+          if (m) { if (r.on) { r.on = false; hit.push((r.names[0].sei || "") + " " + (r.names[0].mei || "")); } found = true; }
+        });
+        if (!found) miss.push(w);
+      });
+      drawList();
+      $("mochuMsg").textContent = "外した：" + hit.length + " 件" + (hit.length ? "（" + hit.join("、") + "）" : "") + (miss.length ? "　住所録に見つからない：" + miss.join("、") : "");
+    };
   }
   document.addEventListener("DOMContentLoaded", init);
   window.AtenaApp = { state: state, rebuild: rebuild };

@@ -111,6 +111,10 @@ tr{cursor:pointer}tr.cur td{background:#ecfeff}tr.off td{color:#9ca3af}td.w,.wtx
 <div class="two">
 <div>
 <div class="row"><span id="count"></span><button class="sub" id="allOn">全部選ぶ</button><button class="sub" id="allOff">全部外す</button></div>
+<details style="margin:6px 0 10px"><summary style="cursor:pointer;color:#0f766e;font-size:14px">喪中はがきをいただいた方を外す</summary>
+<p class="note" style="margin:6px 0">喪中はがきの差出人の名前を、1行に1人書いてください（「山田 太郎」、または姓だけの「山田」「山田家」）。名前が一致する人の印刷のチェックを外します。姓だけのときは同じ姓の人を全員外すので、結果の一覧で確かめてください。</p>
+<textarea id="mochuList" rows="3" style="width:100%" placeholder="例）山田 太郎&#10;例）佐藤家"></textarea>
+<p style="margin:4px 0"><button class="sub" id="mochuBtn">一致する人を外す</button> <span id="mochuMsg" class="note"></span></p></details>
 <div class="tbl"><table><thead><tr><th>印刷</th><th>#</th><th>宛名</th><th>〒</th><th>住所</th><th>確認</th></tr></thead><tbody id="list"></tbody></table></div>
 <p class="note">行を押すと右に表示します。チェックを外した行は印刷しません。</p>
 </div>
