@@ -533,25 +533,25 @@
   },
   {
    "date": "2026-12-13",
-   "pv": 1,
-   "entries": 1,
-   "buy": 0,
+   "pv": 17,
+   "entries": 14,
+   "buy": 4,
    "demo_use": 0,
    "owner": 0,
    "capped": false
   }
  ],
  "total": {
-  "pv": 347,
-  "entries": 227,
-  "buy": 0,
+  "pv": 363,
+  "entries": 240,
+  "buy": 4,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 118,
+  "/atena-hagaki/": 129,
   "/": 99,
-  "/atena-hagaki/demo.html": 33,
+  "/atena-hagaki/demo.html": 35,
   "/kibou-kyuu/": 3,
   "/zaiseki-suii/": 3,
   "/lesson-jikanwari/": 3,
@@ -562,6 +562,7 @@
   "/furikae-nokori/": 3,
   "/kiroku-best/": 3,
   "/fukusu-sentaku/": 3,
+  "/fuutou-atena/": 3,
   "/tate-yoko/": 3,
   "/retsu-soroe/": 3,
   "/csv-bunkatsu/": 3,
@@ -569,7 +570,6 @@
   "/tokushoho.html": 2,
   "/shift-tenken/": 2,
   "/zaseki-hyou/": 2,
-  "/fuutou-atena/": 2,
   "/touban/": 2,
   "/tanaoroshi/": 2,
   "/jusho-bunkatsu/": 2,
@@ -582,6 +582,7 @@
   "/bangou-fukugen/": 2,
   "/eigyoubi/": 2,
   "/json-csv/": 2,
+  "/atena-hagaki/tool.html": 2,
   "/.git/": 1,
   "/admin/backup/": 1,
   "/v1/kv/": 1,
@@ -607,16 +608,17 @@
   "/warikan-keisha/": 1
  },
  "sources": {
-  "（直接・不明）": 157,
-  "ref:msstore": 54,
+  "（直接・不明）": 161,
+  "ref:msstore": 61,
   "www.google.com": 8,
   "ref:x": 4,
   "www.google.co.jp": 2,
+  "buy.stripe.com": 2,
   "www.baidu.com": 1,
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
  },
  "countries": {
-  "JP": 102,
+  "JP": 115,
   "US": 65,
   "FI": 14,
   "PL": 13,
@@ -637,9 +639,10 @@
   "SE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 111,
+  "/atena-hagaki/": 122,
   "/": 91,
   "/atena-hagaki/demo.html": 2,
+  "/atena-hagaki/tool.html": 2,
   "/admin/backup/": 1,
   "/v1/kv/": 1,
   "/v2/keys/": 1,
@@ -665,16 +668,21 @@
   "/warikan-keisha/": 1
  },
  "source_country": {
-  "ref:msstore JP": 20,
-  "（直接・不明） JP": 12,
+  "ref:msstore JP": 27,
+  "（直接・不明） JP": 16,
   "（直接・不明） US": 11,
+  "buy.stripe.com JP": 2,
   "（直接・不明） SE": 1,
   "（直接・不明） TH": 1,
   "ref:x US": 1
  },
- "events": {},
- "buy_sources": {},
+ "events": {
+  "buy /atena-hagaki/": 4
+ },
+ "buy_sources": {
+  "msstore /atena-hagaki/": 4
+ },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-12T22:12:02+00:00",
- "trigger": "push"
+ "saved_at": "2026-12-13T09:16:53+00:00",
+ "trigger": "schedule"
 }
