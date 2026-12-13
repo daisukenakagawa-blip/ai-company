@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>会計報告書（収支決算書）の作成｜PTA・町内会・サークルの出納帳から、総会に出す決算書と内訳を｜GENHAYL</title>
+<meta name="description" content="PTA・町内会・子ども会・サークルの1年分の収支の明細（出納帳）から、総会に出す収支決算書（収入の部・支出の部・予算との差異・次年度繰越金・監査の署名欄）と科目ごとの内訳を作ります。500円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "会計報告書（収支決算書）の作成", "description": "PTA・町内会・子ども会・サークルの1年分の収支の明細（出納帳）から、総会に出す収支決算書（収入の部・支出の部・予算との差異・次年度繰越金・監査の署名欄）と科目ごとの内訳を作ります。500円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/kaikei-houkoku/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "500", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/kaikei-houkoku/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
+</head>
+<body>
+<main>
+<h1>会計報告書（収支決算書）の作成</h1>
+<p>PTA・町内会・自治会・子ども会・サークル・同窓会などの会計係さん向けのツールです。1年分の<b>収支の明細（出納帳）</b>から、総会で配る<b>収支決算書</b>（収入の部・支出の部・予算との差異・次年度繰越金・会計と監査の署名欄）と、<b>科目ごとの内訳</b>を作ります。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">500円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="https://buy.stripe.com/9B6fZi0qk7XR07q3021gs0Y">購入する（Stripe）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、明細は先頭10件までです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=kaikei-houkoku">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="収支決算書の例（見本）。収入の部・支出の部の予算額・決算額・差異、次年度繰越金、会計と監査の署名欄" width="720" loading="lazy"></p>
+<p class="note">見本のデータで作った例です。団体名・金額は説明のための見本です。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>年度末の総会に向けて、出納帳から決算書をまとめたい</li>
+<li>科目ごとの合計と、予算との差異を間違いなく出したい</li>
+<li>監査の人に見せる、科目ごとの内訳（日付・摘要・金額）を用意したい</li>
+<li>前任者の Excel の決算書の数式が壊れていて、作り直したい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li><b>明細の読み込み</b>：Excel の出納帳から範囲をコピーして貼り付け、または CSV・テキストのファイル（UTF-8・Shift_JIS）。先頭行の見出し（日付・科目・摘要・収入・支出）で列を決めます。「収支」「金額」の2列の形も読めます</li>
+<li><b>収支決算書</b>：収入の部（前年度繰越金と科目ごとの決算額）、支出の部、収入合計・支出合計・次年度繰越金。明細の「前年度繰越金」の行は自動で繰越金にします</li>
+<li><b>予算との差異</b>：「収入 会費 90000」「支出 事務費 10000」のように予算を書くと、予算額と差異（△はマイナス）の列が付きます。予算だけあって使わなかった科目（予備費など）も表に出します</li>
+<li><b>署名欄</b>：「上記のとおり報告します」と会計の署名欄、監査の文と署名欄（人数は自由）</li>
+<li><b>科目ごとの内訳</b>：科目ごとに日付・摘要・金額と計。決算書とあわせて A4 縦で印刷できます。決算書は CSV（Excel で開けます）でも保存できます</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>税務の申告書や、法人・NPO の会計基準に沿った財務諸表は作りません。任意団体の総会資料向けの収支決算書です</li>
+<li>帳簿の正しさ（領収書との突き合わせ）は確かめません。監査は今までどおり監査の方が行います</li>
+<li>Excel のファイル（.xlsx）を直接は読みません。範囲をコピーして貼り付けるか、CSV で保存してから読み込んでください</li>
+<li>入力した明細は保存しません。印刷か CSV で保存してください（団体名・年度・予算・名前だけはブラウザに保存されます）</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>Excel で作るのと何が違いますか？</th><td>科目ごとの合計は Excel の SUMIF やピボットテーブルでも出せます。このツールは、科目の集計・予算との差異・繰越金の計算・署名欄・科目ごとの内訳までを、明細を貼り付けるだけで決算書の形にします。毎年同じ予算の書き方で使えます。</td></tr>
+<tr><th>入力した明細はどこかに送られますか？</th><td>送られません。計算・印刷・保存は、すべてお使いのブラウザの中で行います。</td></tr>
+<tr><th>何件まで使えますか？</th><td>製品版は件数の制限はありません。</td></tr>
+<tr><th>スマートフォンでも使えますか？</th><td>使えます。印刷はパソコンが便利です。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（パソコン・スマートフォン）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">会費の集金状況には <a href="../kaihi-nounyu/">会費・月謝の納入状況の一覧</a>、来年度の行事には <a href="../nenkan-gyouji/">年間行事予定表</a> もあります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>
