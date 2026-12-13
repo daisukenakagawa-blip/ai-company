@@ -26,3 +26,19 @@ include = ["/", "/api/*"] + [f"/{s}/*" for s in slugs]
 assert len(include) <= 100, "routes の規則が 100 を超える"
 (ROOT / "ventures/_shop/_routes.json").write_text(json.dumps({"version": 1, "include": include, "exclude": []}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(f"_routes.json：{len(include)} 規則")
+
+# 開き直しのページ（/restore.html）の商品の選択肢を、売っている全商品にそろえる（2026-12-14）
+# 12/13 に公開した4商品が選択肢に無く、その商品の購入者が開き直せない状態だった
+import html as _html, re as _re
+rp = ROOT / "ventures/_shop/restore.html"
+rs = rp.read_text(encoding="utf-8")
+opts = []
+for s in slugs:
+    ip = ROOT / "ventures/_shop" / s / "index.html"
+    m = _re.search(r"<h1>(.*?)</h1>", ip.read_text(encoding="utf-8"), _re.S) if ip.exists() else None
+    name = _html.unescape(_re.sub("<.*?>", "", m.group(1))).strip() if m else s
+    opts.append(f'<option value="{s}">{_html.escape(name)}</option>')
+new = _re.sub(r'(<select id="p" name="p" required>\n)(?:<option[^\n]*\n)+', lambda m: m.group(1) + "\n".join(opts) + "\n", rs, count=1)
+assert new.count("<option") == len(slugs), "restore.html の選択肢を書き換えられない"
+rp.write_text(new, encoding="utf-8")
+print(f"restore.html：選択肢 {len(slugs)} 件")

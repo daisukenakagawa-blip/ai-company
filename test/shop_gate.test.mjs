@@ -124,6 +124,14 @@ t("正規購入者：72時間以内は同じリンクで別端末も開ける", 
   t("別名のキー：正しい形の方を選ぶ", W.STRIPE_KEY === "rk_test_dummykey123" && L.withStripeKey({ STRIPE_KEY: "rk_live_aaaaaaaaaaaa" }).STRIPE_KEY === "rk_live_aaaaaaaaaaaa" && L.withStripeKey({}).STRIPE_KEY === undefined);
   t("別名のキー：unlock で開く", (await un(`p=nafuda&session_id=${SID}`, E)).status === 302);
   t("どれも正しい形でなければ差し替えない（Stripe が断るので開かない）", L.withStripeKey({ STRIPE_KEY: "cdgw-x", STRIPE_KEY3: "nope" }).STRIPE_KEY === "cdgw-x"); }
+// 購入済みの表示（2026-12-14）：印がある端末では、商品ページの購入ボタンを「製品版を開く」に替える
+{ sessions[SID] = good(); const c = cookieOf(await un(`p=nafuda&session_id=${SID}`));
+  const req = (p, ck) => new Request("https://x.dev" + p, { headers: ck ? { Cookie: ck } : {} }), U = p => new URL("https://x.dev" + p);
+  t("購入済み：印があれば商品ページで購入済みと分かる", await MW.ownedOn(req("/nafuda/", c), ENV, U("/nafuda/")) === true);
+  t("購入済み：印が無ければ購入済みにしない", await MW.ownedOn(req("/nafuda/"), ENV, U("/nafuda/")) === false);
+  t("購入済み：別の商品の印では購入済みにしない", await MW.ownedOn(req(`/${other}/`, c.replace("gs_nafuda", "gs_" + other)), ENV, U(`/${other}/`)) === false);
+  t("購入済み：キーが無ければ購入済みにしない", await MW.ownedOn(req("/nafuda/", c), {}, U("/nafuda/")) === false);
+  t("購入済みの表示：製品版への案内と開き直しの案内", MW.ownedBanner("nafuda").includes("/nafuda/tool.html") && MW.restoreLink("nafuda").includes("/restore.html?p=nafuda")); }
 // 製品版以外は鍵の対象外
 t("商品ページ・お試しは鍵なしで見られる", (await (await mw("/nafuda/demo.html")).text()) === "TOOL" && (await (await mw("/nafuda/")).text()) === "TOOL");
 console.log(`\n${pass} PASS / ${failN} FAIL`); fs.rmSync(tmp, { recursive: true }); process.exit(failN ? 1 : 0);

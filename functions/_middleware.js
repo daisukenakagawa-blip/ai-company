@@ -10,15 +10,30 @@ const notice = res => (res.headers.get("Content-Type") || "").includes("text/htm
   ? new HTMLRewriter().on("body", { element(e) { e.prepend(NOTE, { html: true }); } }).transform(res) : res;
 // 商品ページ・お試し版に計測の小さなスクリプトを差し込む（HTMLRewriter が無い試験環境ではそのまま返す）
 // 購入ボタン（buy.stripe.com への直リンク）は /api/buy 経由に書き換え、押された数と来た経路をサーバーで数える（2026-12-12）
-const beacon = (res, request) => {
+// 購入済みの表示（2026-12-14）：12/11・12/13 の購入者2人がどちらも同じ商品を2回買った。アプリ（Microsoft Store）の起動画面は
+// 商品ページで、購入後も「購入する」が出るため、買い直しにつながった疑い。この端末に購入の印があれば、購入ボタンを「製品版を開く」に替える。
+// 印の無い人には、購入ボタンの横に「購入済みの方（開き直す）」を出す。製品版を開くときの確認（Fail Closed）は今までどおり
+export const ownedBanner = slug => `<div style="background:#ecfdf5;border:1px solid #6ee7b7;color:#065f46;padding:12px 16px;margin:12px;border-radius:8px;font-size:15px;line-height:1.7"><b>この端末では購入済みです。</b>もう一度購入する必要はありません。<a href="/${slug}/tool.html" style="color:#047857;font-weight:700">製品版を開く →</a></div>`;
+export const restoreLink = slug => `<a class="try" href="/restore.html?p=${slug}">購入済みの方（製品版を開く）</a>`;
+export async function ownedOn(request, env, u) {
+  const slug = u.pathname.split("/")[1] || "";
+  if (!env || !env.STRIPE_KEY || !/^[a-z0-9-]{2,40}$/.test(slug) || !isProduct(slug)) return false;
+  try { return (await readToken(env.STRIPE_KEY, slug, getCookie(request, `gs_${slug}`))).ok; } catch (e) { return false; }
+}
+const beacon = (res, request, owned = false) => {
   if (!(typeof HTMLRewriter !== "undefined" && res.status === 200 && (res.headers.get("Content-Type") || "").includes("text/html"))) return res;
-  let rw = new HTMLRewriter().on("body", { element(e) { e.append(BEACON, { html: true }); } });
+  let rw = new HTMLRewriter().on("body", { element(e) { e.append(BEACON, { html: true }); if (owned && slugOf(request)) e.prepend(ownedBanner(slugOf(request)), { html: true }); } });
   if (request) {
     const u = new URL(request.url), slug = (u.pathname.split("/")[1] || ""), src = source(request, u);
-    rw = rw.on('a[href^="https://buy.stripe.com/"]', { element(e) { const h = buyHref(e.getAttribute("href"), slug, src); if (h) { e.setAttribute("href", h); e.setAttribute("rel", "nofollow"); } } });
+    rw = rw.on('a[href^="https://buy.stripe.com/"]', { element(e) {
+      if (owned) { e.setAttribute("href", `/${slug}/tool.html`); e.removeAttribute("rel"); e.setInnerContent("購入済み：製品版を開く"); return; }
+      const h = buyHref(e.getAttribute("href"), slug, src); if (h) { e.setAttribute("href", h); e.setAttribute("rel", "nofollow"); }
+      if (e.getAttribute("id") === "buy" && isProduct(slug)) e.after(restoreLink(slug), { html: true });
+    } });
   }
   return rw.transform(res);
 };
+const slugOf = request => { try { const s = new URL(request.url).pathname.split("/")[1] || ""; return isProduct(s) ? s : ""; } catch (e) { return ""; } };
 // オーナーの閲覧を計測から外す印：/?owner=1 を一度開く（owner=0 で外す）
 const ownerSwitch = (u) => {
   const v = u.searchParams.get("owner"); if (v !== "1" && v !== "0") return null;
@@ -34,9 +49,9 @@ export async function onRequest({ request, env, next, waitUntil }) {
   const sw = ownerSwitch(new URL(request.url)); if (sw) return sw;
   try { const rec = recordView(request, env || {}); if (waitUntil) waitUntil(rec); else await rec; } catch (e) { }
   const pm = u.pathname.match(PRODUCT);
-  if (pm && u.searchParams.get("locked") === "1" && isProduct(pm[1])) return beacon(notice(await next()), request);
+  if (pm && u.searchParams.get("locked") === "1" && isProduct(pm[1])) return beacon(notice(await next()), request, await ownedOn(request, env, u));
   const m = u.pathname.match(TOOL);
-  if (!m) { const res = await next(); return wantsBeacon(u) ? beacon(res, request) : res; }
+  if (!m) { const res = await next(); return wantsBeacon(u) ? beacon(res, request, await ownedOn(request, env, u)) : res; }
   const slug = m[1];
   if (!isProduct(slug) || !env.STRIPE_KEY) return locked(slug, request);
   const t = await readToken(env.STRIPE_KEY, slug, getCookie(request, `gs_${slug}`));

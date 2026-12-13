@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>香典帳の集計と香典返しの一覧｜合計・関係別の集計と、半返しの目安で品物の価格帯と数を一覧に｜GENHAYL</title>
+<meta name="description" content="葬儀・法要の香典帳（Excel・CSV・貼り付け）から、香典の合計・関係別・金額別の集計と、半返し・3分の1返しの目安に合わせた香典返しの一覧（誰に・いくらの品を・何個）を作ります。当日返しとの差額にも対応。500円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "香典帳の集計と香典返しの一覧", "description": "葬儀・法要の香典帳（Excel・CSV・貼り付け）から、香典の合計・関係別・金額別の集計と、半返し・3分の1返しの目安に合わせた香典返しの一覧（誰に・いくらの品を・何個）を作ります。当日返しとの差額にも対応。500円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/koden-chou/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "500", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/koden-chou/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
+</head>
+<body>
+<main>
+<h1>香典帳の集計と香典返しの一覧</h1>
+<p>葬儀・法要のあとの、香典の整理と香典返しの準備のためのツールです。香典帳（Excel・CSV・貼り付け）から、<b>香典の合計・関係別・金額別の集計</b>と、<b>半返しの目安に合わせた香典返しの一覧</b>（誰に・いくらの品を・何個用意するか）を作ります。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">500円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="https://buy.stripe.com/4gM28s3Cwemf6vO4461gs0X">購入する（Stripe）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、集計は先頭10件までです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=koden-chou">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="集計結果の画面の例（見本）。関係別・金額別の集計と、香典返しの品の価格帯ごとの数" width="720" loading="lazy"></p>
+<p class="note">見本のデータで集計した例です。名前・金額・住所は説明のための見本です。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>葬儀の受付でまとめた香典帳から、合計と内訳をすぐに出したい</li>
+<li>半返しの目安で、誰にいくらの品を送るかを一覧にしたい</li>
+<li>カタログの価格帯ごとに、品物を何個注文すればよいか知りたい</li>
+<li>当日返しをお渡しした人のうち、後日あらためて送る人だけを選びたい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li><b>香典帳の読み込み</b>：Excel から範囲をコピーして貼り付け、または CSV・テキストのファイル（UTF-8・Shift_JIS）。先頭行の見出し（名前・金額・関係・郵便番号・住所・備考）で列を決めます。金額は「5,000円」「1万円」「1万5千円」のようにも書けます</li>
+<li><b>集計</b>：件数・合計・平均、関係別（親戚・会社・友人など）の件数と合計、金額別の件数</li>
+<li><b>香典返しの目安</b>：半返し・3分の1返し・4分の1。当日返しの品の額と「この額以下は当日返しで済ませる」額を入れると、後日送る人と差額の目安を出します</li>
+<li><b>品物の価格帯</b>：カタログの価格（例：2,000・3,000・5,000円…）を入れると、目安以下で一番近い（または一番近い）価格帯を選び、価格帯ごとの数と合計を出します</li>
+<li><b>一覧の印刷・CSV 保存</b>：全件、または後日送る人だけ。送り先の CSV は、当店の<a href="../atena-hagaki/">はがきの宛名印刷</a>・<a href="../fuutou-atena/">封筒の宛名印刷</a>・<a href="../atena-label/">宛名ラベル</a>でそのまま読み込めます</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>香典返しの金額やしきたりは、地域・宗教・家によって違います。このツールは決めた決まりで計算するだけで、どうするべきかの助言はしません</li>
+<li>品物の注文・発送、お礼状の文面づくりはしません</li>
+<li>供花・供物・連名など金額の無い行は「金額なし」として一覧に残し、計算には入れません（個別にご判断ください）</li>
+<li>入力した香典帳は保存しません。ページを閉じる前に、印刷か CSV で保存してください（返しの決まりと価格帯だけはブラウザに保存されます）</li>
+<li>Excel のファイル（.xlsx）を直接は読みません。Excel から範囲をコピーして貼り付けるか、CSV で保存してから読み込んでください</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>Excel の香典帳を自分で集計するのと何が違いますか？</th><td>合計や関係別の集計だけなら、Excel の関数やピボットテーブルでもできます。このツールは、当日返しとの差額の計算、カタログの価格帯への振り分け、価格帯ごとの数、送り先だけの CSV までを一度に作ります。</td></tr>
+<tr><th>入力した名前や住所はどこかに送られますか？</th><td>送られません。集計・印刷・保存は、すべてお使いのブラウザの中で行います。</td></tr>
+<tr><th>何件まで使えますか？</th><td>製品版は件数の制限はありません。</td></tr>
+<tr><th>スマートフォンでも使えますか？</th><td>使えます。一覧の表は横にスクロールして見られます。印刷はパソコンが便利です。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（パソコン・スマートフォン）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">お礼状や送り状の宛名には <a href="../atena-hagaki/">はがきの宛名印刷</a>・<a href="../fuutou-atena/">封筒の宛名印刷</a>、送付状には <a href="../soufujou/">送付状の一括作成</a> もあります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>
