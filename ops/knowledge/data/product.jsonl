@@ -5,3 +5,5 @@
 {"id": "prd-keyrelay", "date": "2026-11-27", "division": "d2", "name": "KeyRelay（無料ベータ）", "status": "公開", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "移行先としての検索", "note": "開発費は AI の作業のみで追加支出0円（有料 API 未使用）"}
 {"id": "prd-table-export", "date": "2026-11-27", "division": "d2", "name": "Chrome 拡張「表を Excel へ」", "status": "試作・未公開", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "Chrome Web Store（未登録）", "note": "開発費は AI の作業のみで追加支出0円（有料 API 未使用）"}
 {"id": "prd-ship-csv", "date": "2026-11-27", "division": "d2", "name": "Shopify の注文 → 送り状 CSV（B2クラウド・クリックポスト）", "status": "試作・試験済み・未公開", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "予定：Shopify App Store（登録・掲載料は承認が必要）"}
+{"id": "prod-shoujou", "date": "2026-12-15", "division": "d2", "name": "賞状・修了証の名前入れ一括印刷（500円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
+{"id": "prod-haifu-busuu", "date": "2026-12-15", "division": "d2", "name": "町内会の班別 配布部数表と回覧の順（300円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}

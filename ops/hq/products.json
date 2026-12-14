@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
  "updated": "2026-12-15",
- "count_selling": 61,
+ "count_selling": 63,
  "products": [
   {
    "slug": "atena-hagaki",
@@ -589,6 +589,41 @@
    ],
    "inventory": "そのまま販売可",
    "notes": ""
+  },
+  {
+   "slug": "haifu-busuu",
+   "name": "町内会の班別 配布部数表と回覧の順",
+   "price_jpy": 300,
+   "payment_link": "plink_1UmhHqKA1rNhuXonzjqxG59n",
+   "status": "販売中",
+   "developed": "2026-12-15",
+   "published": "2026-12-15",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "3月",
+    "4月"
+   ],
+   "sets": [
+    "地域・団体"
+   ],
+   "inventory": "",
+   "notes": "Ver.5.0 低コストの試作（44点）"
   },
   {
    "slug": "han-wake",
@@ -1420,7 +1455,7 @@
     "宛名・印刷"
    ],
    "inventory": "季節需要あり・そのまま販売可",
-   "notes": "Ver.5.0 の最初の新商品。はがき宛名の関連・1月初めの季節需要。Stripe の決済リンク待ち（コネクタが読み取り専用）。点数 50（45〜59：低コストの試作で需要検証）"
+   "notes": "Ver.5.0 の最初の新商品。はがき宛名の関連・1月初めの季節需要。Stripe の決済リンク待ち（コネクタが読み取り専用）。点数 50（45〜59：低コストの試作で需要検証） 12/15 お年玉くじの当選チェックを追加"
   },
   {
    "slug": "nenkan-gyouji",
@@ -1682,6 +1717,41 @@
    ],
    "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
    "notes": ""
+  },
+  {
+   "slug": "shoujou",
+   "name": "賞状・修了証の名前入れ一括印刷",
+   "price_jpy": 500,
+   "payment_link": "plink_1UmhFyKA1rNhuXonxBid3ZuU",
+   "status": "販売中",
+   "developed": "2026-12-15",
+   "published": "2026-12-15",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "2月",
+    "3月"
+   ],
+   "sets": [
+    "イベント・行事"
+   ],
+   "inventory": "",
+   "notes": "Ver.5.0 低コストの試作（55点）"
   },
   {
    "slug": "shusseki-ritsu",
