@@ -148,6 +148,40 @@
   // 表示・保存用：後ろの敬称だけ除く（空白はそのまま）
   function displayName(s) { s = nfkc(s).trim(); var prev; do { prev = s; s = s.replace(/[\s\u3000]*(御一同様|ご一同様|ご家族様|御家族様|一同|様方|さま|様|さん|殿|御中|先生)$/, ""); } while (s !== prev && s.length); return s; }
 
-  var api = { displayName: displayName, key: key, exactKey: exactKey, bookPerson: bookPerson, splitReceived: splitReceived, match: match, guessColumns: guessColumns, truthy: truthy, toCsv: toCsv, parseCsv: parseCsv, decodeBytes: decodeBytes };
+
+  // お年玉くじ（2026-12-15 追加）：届いた1枚の行の末尾の6桁の番号（「12組」も可）を名前から分ける
+  function splitLotto(line) {
+    var s = nfkc(line).trim();
+    var m = s.match(/(?:^|[^\d])((?:\d{1,3}\s*組\s*)?(\d{6})(?:\s*番)?)\s*$/);
+    if (!m) return { name: String(line).trim(), number: "" };
+    var name = s.slice(0, s.length - m[1].length).replace(/[\s,、，\t]*(番号|お年玉|No\.?)?[\s:：,、，\t]*$/i, "").trim();
+    return { name: name, number: m[2] };
+  }
+  // 当選番号：1行に「等級 番号 番号…」（例「1等 123456」「2等 4567」「3等 12 34」）。下何桁かで照合する
+  function parseWinners(text) {
+    var out = [], bad = [];
+    String(text || "").split(/\r?\n/).forEach(function (l) {
+      var s = nfkc(l).trim(); if (!s) return;
+      var m = s.match(/^([^\d]*\d?\s*等|[^\d]+)?[\s:：、,]*(.*)$/);
+      var label = (m && m[1] ? m[1] : "").replace(/[\s:：、,]+$/, "").trim();
+      var nums = ((m && m[2]) || "").match(/\d+/g) || [];
+      nums = nums.filter(function (n) { return n.length <= 6; });
+      if (!nums.length) { bad.push(s); return; }
+      nums.forEach(function (n) { out.push({ label: label || "当選", num: n }); });
+    });
+    return { winners: out, bad: bad };
+  }
+  // cards：splitLotto の結果の配列。戻り値：当選した札の一覧と、番号の無い枚数
+  function checkLotto(cards, winText) {
+    var w = parseWinners(winText), hits = [], noNum = 0, withNum = 0;
+    cards.forEach(function (c, i) {
+      if (!c.number) { noNum++; return; }
+      withNum++;
+      w.winners.forEach(function (x) { if (c.number.slice(-x.num.length) === x.num) hits.push({ no: i + 1, name: c.name, number: c.number, label: x.label, win: x.num }); });
+    });
+    return { hits: hits, noNum: noNum, withNum: withNum, winners: w.winners, bad: w.bad };
+  }
+
+  var api = { splitLotto: splitLotto, parseWinners: parseWinners, checkLotto: checkLotto, displayName: displayName, key: key, exactKey: exactKey, bookPerson: bookPerson, splitReceived: splitReceived, match: match, guessColumns: guessColumns, truthy: truthy, toCsv: toCsv, parseCsv: parseCsv, decodeBytes: decodeBytes };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.Henshin = api;
 })(this);

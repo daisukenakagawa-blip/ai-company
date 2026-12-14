@@ -57,7 +57,10 @@ table.res{border-collapse:collapse;width:100%;font-size:14px;background:#fff}tab
 <h2>2. 届いた年賀状の差出人</h2>
 <textarea id="recv" rows="9" placeholder="1行に1枚ずつ、はがきに書かれた名前を入力&#10;例）山田太郎・花子&#10;例）高橋美咲 様"></textarea>
 <div class="drop" id="dropRecv" style="margin-top:6px;padding:10px">名前の一覧のファイルからも読み込めます　<input type="file" id="fileRecv" accept=".csv,.txt,.xlsx,.xls"></div>
-<p class="note">連名（「山田太郎・花子」）、敬称（様・さん・ご一同様）、空白、旧字（髙・﨑・邊・澤 など）は照合のときに自動でそろえます。</p>
+<p class="note">連名（「山田太郎・花子」）、敬称（様・さん・ご一同様）、空白、旧字（髙・﨑・邊・澤 など）は照合のときに自動でそろえます。名前の後ろに、はがきのお年玉くじの6桁の番号を書くと（例「山田太郎 123456」）、下の当選番号と照合します。</p>
+<h2 style="margin-top:12px">3. お年玉くじの当選番号（任意）</h2>
+<textarea id="lotto" rows="3" placeholder="1行に「等級 番号」。下の桁で照合します。&#10;例）1等 123456&#10;例）3等 12 34"></textarea>
+<p class="note">当選番号は例年1月に日本郵便から発表されます。見本の番号は説明用で、実際の当選番号ではありません。</p>
 </div>
 </div>
 <p class="row"><button id="runBtn" style="font-size:16px;padding:11px 22px">照合する</button></p>
@@ -69,6 +72,7 @@ table.res{border-collapse:collapse;width:100%;font-size:14px;background:#fff}tab
 <p id="sum" style="font-size:16px;margin:0 0 8px"></p>
 <p class="row noprint"><button id="csvNeed">返信が必要・要確認の人を CSV で保存</button><button class="sub" id="csvNot">出したが届いていない人を CSV で保存</button><button class="sub" id="printBtn">一覧を印刷（チェック欄つき）</button></p>
 <p class="note noprint">保存した CSV に住所を足せば、<a href="../atena-hagaki/" target="_blank">はがきの宛名印刷</a>でそのまま返信の宛名を印刷できます。1月8日以降は寒中見舞いとして出すのが一般的です。</p>
+<div id="lottoRes" style="display:none;margin-bottom:14px"></div>
 <h3>返信が必要（届いたが、住所録に無い人）</h3><div id="t-need"></div>
 <h3>要確認（住所録に同じ名字の人がいる）</h3><div id="t-unsure"></div>
 <h3>やり取り済み</h3><div id="t-both"></div>

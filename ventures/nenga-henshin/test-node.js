@@ -29,4 +29,10 @@ t("Shift_JIS の CSV を読める", H.decodeBytes(sj.buffer) === "山田");
 t("保存用の名前：敬称だけ除き空白は残す", H.displayName("小林家ご一同様") === "小林家" && H.displayName("佐藤 裕子 様") === "佐藤 裕子");
 t("連名の一致に字の違いの印を付けない", r.both.some(x => x.line.startsWith("山田花子") && !x.yure));
 t("渡邊↔渡辺は字の違いあり", r.both.some(x => x.line.startsWith("渡辺") && x.yure));
+// お年玉くじ（12/15）
+const L = ["山田太郎・花子 123456", "高橋 12組 004567", "佐藤一郎", "鈴木 番号:654321"].map(H.splitLotto);
+t("番号を名前から分ける", JSON.stringify(L.map(x => [x.name, x.number])) === JSON.stringify([["山田太郎・花子", "123456"], ["高橋", "004567"], ["佐藤一郎", ""], ["鈴木", "654321"]]));
+const LR = H.checkLotto(L, "1等 123456\n2等 4567\n3等 21 99\n読めない");
+t("当選の照合（下の桁）", JSON.stringify(LR.hits.map(x => [x.no, x.label])) === JSON.stringify([[1, "1等"], [2, "2等"], [4, "3等"]]) && LR.noNum === 1 && LR.bad.length === 1);
+t("番号つきでも名前の照合は同じ", H.match([H.bookPerson(1, { name: "高橋 一郎" })], [H.splitLotto("高橋一郎 様 123456").name]).both.length === 1);
 console.log(`${pass} PASS / ${fail} FAIL`); process.exit(fail ? 1 : 0);
