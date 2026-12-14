@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>賞状・修了証の名前入れ一括印刷｜名簿から1人1枚、縦書きで賞状用紙に印刷｜GENHAYL</title>
+<meta name="description" content="名簿（氏名・種目・順位）を貼り付けると、1人1枚の賞状・修了証・感謝状を縦書き（横書きも可）で作り、市販の賞状用紙（A4・B5・B4・A3）にまとめて印刷できます。種目・順位の差し込み、漢数字、長い名前の自動縮小、位置の微調整。500円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "賞状・修了証の名前入れ一括印刷", "description": "名簿（氏名・種目・順位）を貼り付けると、1人1枚の賞状・修了証・感謝状を縦書き（横書きも可）で作り、市販の賞状用紙（A4・B5・B4・A3）にまとめて印刷できます。種目・順位の差し込み、漢数字、長い名前の自動縮小、位置の微調整。500円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/shoujou/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "500", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/shoujou/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
+</head>
+<body>
+<main>
+<h1>賞状・修了証の名前入れ一括印刷</h1>
+<p>校内の記録会・スポーツ少年団の大会・習い事の発表会や検定・講習会の修了式などで、<b>名簿から1人1枚の賞状・修了証・感謝状</b>を作り、市販の賞状用紙にまとめて印刷するツールです。種目や順位も名簿から差し込めます。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">500円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="https://buy.stripe.com/28E3cw6OIgung6o0RU1gs0Z">購入する（Stripe）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、作れるのは名簿の先頭3人分までです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=shoujou">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="縦書きの賞状の例（見本）。表題「賞状」、種目と順位、氏名と殿、本文、日付、授与者" width="720" loading="lazy"></p>
+<p class="note">見本のデータで作った例です（明朝体の無い環境で表示したため、ゴシック体になっています。Windows・Mac では明朝体で印刷されます）。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>記録会・大会の入賞者全員分の賞状に、名前・種目・順位を1枚ずつ手書きしている</li>
+<li>Word の差し込み印刷で縦書きの賞状を作ろうとして、数字が横に寝る・名前がはみ出す</li>
+<li>講習会・検定の修了証を、受講者名簿から一度に印刷したい</li>
+<li>高価な賞状用紙を無駄にしないよう、先に普通紙で位置を合わせたい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li><b>名簿の読み込み</b>：Excel の名簿から範囲をコピーして貼り付け、または CSV・テキストのファイル（UTF-8・Shift_JIS）。1行目に「氏名」などの見出しがあれば、ほかの列（種目・順位・学年など）を文面の <b>{種目}</b> <b>{順位}</b> のように差し込めます</li>
+<li><b>文面の見本</b>：賞状・修了証・感謝状・表彰状。表題・頭書（種目や順位の行）・本文・日付・授与者（団体名と役職・名前）を自由に変えられます。敬称は 殿・様・なし</li>
+<li><b>縦書き</b>（用紙は横向き）と <b>横書き</b>（用紙は縦向き）。縦書きでは数字を漢数字にできます（第15回 → 第十五回、3月20日 → 三月二十日）</li>
+<li><b>長い名前の自動縮小</b>：名前が長い人は、1行に収まるよう文字を小さくします。文面が枠からはみ出すときはお知らせします</li>
+<li><b>用紙と位置</b>：A4・B5・B4・A3。飾り枠に合わせた余白、0.5mm 単位の位置の調整、<b>1枚目だけの試し印刷</b>。明朝・ゴシック</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>賞状用紙そのもの（飾り枠・金の縁）は作りません。市販の賞状用紙か、普通紙に印刷します</li>
+<li>毛筆の書体は使えません。お使いのパソコンにある明朝体・ゴシック体で印刷します</li>
+<li>Excel のファイル（.xlsx）を直接は読みません。範囲をコピーして貼り付けるか、CSV で保存してから読み込んでください</li>
+<li>プリンターによって印刷の位置が少しずれることがあります。1枚目だけの試し印刷と位置の調整で合わせてください</li>
+<li>入力した名簿は保存しません（文面・用紙の設定だけはブラウザに保存されます）</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>Word の差し込み印刷と何が違いますか？</th><td>Word でも差し込み印刷はできますが、縦書きの数字の向き・名前の長さに合わせた文字の大きさ・用紙の向きの設定に手間がかかります。このツールは名簿を貼り付けるだけで、縦書きの賞状の形で1人1枚にします。</td></tr>
+<tr><th>入力した名簿はどこかに送られますか？</th><td>送られません。作成・印刷は、すべてお使いのブラウザの中で行います。</td></tr>
+<tr><th>何人分まで作れますか？</th><td>製品版は人数の制限はありません。</td></tr>
+<tr><th>スマートフォンでも使えますか？</th><td>作成と確認はできます。印刷はパソコンが便利です。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（パソコン・スマートフォン）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">名札・席札には <a href="../nafuda/">名札・席札の一括印刷</a>、発表会には <a href="../happyokai-program/">発表会のプログラムと時刻表</a>、記録の整理には <a href="../kiroku-best/">記録の自己ベストと伸び</a> もあります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>

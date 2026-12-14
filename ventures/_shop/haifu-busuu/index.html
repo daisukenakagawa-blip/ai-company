@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>町内会の班別 配布部数表と回覧の順｜世帯の名簿から、班ごとの部数と回覧の確認表を｜GENHAYL</title>
+<meta name="description" content="町内会・自治会・マンションの世帯の名簿から、班（組）ごとの配布部数表（広報誌・ごみカレンダー・回覧板など、予備の部数つき）と、班ごとの回覧の順と確認表（班長から・番地の順）を作って印刷。配布しない世帯の除外、CSV 保存。300円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "町内会の班別 配布部数表と回覧の順", "description": "町内会・自治会・マンションの世帯の名簿から、班（組）ごとの配布部数表（広報誌・ごみカレンダー・回覧板など、予備の部数つき）と、班ごとの回覧の順と確認表（班長から・番地の順）を作って印刷。配布しない世帯の除外、CSV 保存。300円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/haifu-busuu/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "300", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/haifu-busuu/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
+</head>
+<body>
+<main>
+<h1>町内会の班別 配布部数表と回覧の順</h1>
+<p>町内会・自治会・マンション管理組合の役員さん向けのツールです。<b>世帯の名簿</b>から、班（組）ごとに何部配ればよいかの<b>配布部数表</b>と、班ごとの<b>回覧の順と確認表</b>（見た日・確認の欄つき）を作ります。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">300円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="https://buy.stripe.com/7sY8wQdd6a5Z2fyeIK1gs10">購入する（Stripe）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、名簿は先頭20世帯までです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=haifu-busuu">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="班別の配布部数表と、1班の回覧の順と確認表の例（見本）" width="720" loading="lazy"></p>
+<p class="note">見本のデータで作った例です。町内会の名前・世帯名は説明のための見本です。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>広報誌・お知らせが届くたびに、班ごとの部数を数えて班長さんに分けている</li>
+<li>転入・転出・空き家で世帯数が変わり、部数の表を毎年作り直している</li>
+<li>新年度に班長が替わるので、班ごとの回覧の順番表を配り直したい</li>
+<li>回覧板が途中で止まるので、見た日と確認の欄がある回覧表を付けたい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li><b>名簿の読み込み</b>：Excel の名簿から範囲をコピーして貼り付け、または CSV・テキストのファイル（UTF-8・Shift_JIS）。1行目の見出しで列を決めます（班／組、世帯名／氏名／世帯主、住所、役、配布）</li>
+<li><b>配布部数表</b>：配布物を「広報誌 世帯 1」「回覧板 班 1」のように書くと、班ごとの部数と合計を出します。班ごとの予備の部数、班長の名前、受け取りの確認欄つき。班は 1班・2班・10班 の順に並べます</li>
+<li><b>配布しない世帯</b>：「配布」の列が ×・不要・空き家 などの世帯は数から外し、表の下に名前を出します</li>
+<li><b>回覧の順と確認表</b>：班ごとに1枚。名簿の順か住所（番地）の順で、班長から回し始める順にもできます。見た日・確認の欄、最後に班長へ戻す案内つき</li>
+<li><b>印刷と保存</b>：部数表と回覧表を別々に A4 で印刷。部数表は CSV（Excel で開けます）で保存できます</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>名簿の管理（転入・転出の記録）はしません。お手持ちの名簿から、そのつど表を作ります</li>
+<li>班分けそのもの（どの世帯をどの班にするか）は決めません。名簿の「班」の列のとおりに集計します</li>
+<li>Excel のファイル（.xlsx）を直接は読みません。範囲をコピーして貼り付けるか、CSV で保存してから読み込んでください</li>
+<li>入力した名簿は保存しません（配布物・設定・町内会の名前だけはブラウザに保存されます）</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>Excel で作るのと何が違いますか？</th><td>班ごとの世帯数は Excel の COUNTIF やピボットテーブルでも出せます。このツールは、配布物ごとの部数（予備を含む）・配布しない世帯の除外・班ごとの回覧表までを、名簿を貼り付けるだけで作ります。広報誌が増えても、配布物の行を足すだけです。</td></tr>
+<tr><th>入力した名簿はどこかに送られますか？</th><td>送られません。集計・印刷・保存は、すべてお使いのブラウザの中で行います。</td></tr>
+<tr><th>何世帯まで使えますか？</th><td>製品版は世帯数の制限はありません。</td></tr>
+<tr><th>スマートフォンでも使えますか？</th><td>使えます。印刷はパソコンが便利です。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（パソコン・スマートフォン）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">総会の資料には <a href="../kaikei-houkoku/">会計報告書（収支決算書）の作成</a>、1年の行事には <a href="../nenkan-gyouji/">年間行事予定表</a>、役員の当番には <a href="../touban/">当番表の自動作成</a> もあります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>

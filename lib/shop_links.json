@@ -303,5 +303,15 @@
   "slug": "csv-seikei",
   "amount": 980,
   "currency": "jpy"
+ },
+ "plink_1UmhFyKA1rNhuXonxBid3ZuU": {
+  "slug": "shoujou",
+  "amount": 500,
+  "currency": "jpy"
+ },
+ "plink_1UmhHqKA1rNhuXonzjqxG59n": {
+  "slug": "haifu-busuu",
+  "amount": 300,
+  "currency": "jpy"
  }
 }
