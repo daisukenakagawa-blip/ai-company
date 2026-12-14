@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-14",
-   "pv": 1,
-   "entries": 1,
+   "pv": 20,
+   "entries": 12,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,16 +542,17 @@
   }
  ],
  "total": {
-  "pv": 365,
-  "entries": 242,
+  "pv": 384,
+  "entries": 253,
   "buy": 4,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 129,
-  "/": 100,
-  "/atena-hagaki/demo.html": 35,
+  "/atena-hagaki/": 139,
+  "/": 101,
+  "/atena-hagaki/demo.html": 37,
+  "/atena-hagaki/tool.html": 8,
   "/kibou-kyuu/": 3,
   "/zaiseki-suii/": 3,
   "/lesson-jikanwari/": 3,
@@ -582,7 +583,6 @@
   "/bangou-fukugen/": 2,
   "/eigyoubi/": 2,
   "/json-csv/": 2,
-  "/atena-hagaki/tool.html": 2,
   "/.git/": 1,
   "/admin/backup/": 1,
   "/v1/kv/": 1,
@@ -609,8 +609,8 @@
   "/kaikei-houkoku/": 1
  },
  "sources": {
-  "（直接・不明）": 162,
-  "ref:msstore": 61,
+  "（直接・不明）": 165,
+  "ref:msstore": 69,
   "www.google.com": 8,
   "ref:x": 5,
   "www.google.co.jp": 2,
@@ -619,7 +619,7 @@
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
  },
  "countries": {
-  "JP": 115,
+  "JP": 125,
   "US": 66,
   "FI": 14,
   "PL": 13,
@@ -630,18 +630,18 @@
   "TH": 2,
   "SG": 2,
   "QA": 2,
+  "SI": 2,
   "HK": 1,
   "FR": 1,
   "CN": 1,
   "IN": 1,
   "ES": 1,
   "UA": 1,
-  "SI": 1,
   "SE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 122,
-  "/": 92,
+  "/atena-hagaki/": 132,
+  "/": 93,
   "/atena-hagaki/demo.html": 2,
   "/atena-hagaki/tool.html": 2,
   "/admin/backup/": 1,
@@ -670,14 +670,15 @@
   "/kaikei-houkoku/": 1
  },
  "source_country": {
-  "ref:msstore JP": 27,
-  "（直接・不明） JP": 16,
+  "ref:msstore JP": 35,
+  "（直接・不明） JP": 18,
   "（直接・不明） US": 11,
   "ref:x US": 2,
   "buy.stripe.com JP": 2,
   "（直接・不明） SE": 1,
   "（直接・不明） TH": 1,
-  "（直接・不明） NL": 1
+  "（直接・不明） NL": 1,
+  "（直接・不明） SI": 1
  },
  "events": {
   "buy /atena-hagaki/": 4
@@ -686,6 +687,6 @@
   "msstore /atena-hagaki/": 4
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-13T22:17:04+00:00",
- "trigger": "push"
+ "saved_at": "2026-12-14T09:41:03+00:00",
+ "trigger": "schedule"
 }
