@@ -18,3 +18,4 @@
 {"at": "2026-12-11T10:27:42+00:00", "job": "radar_analyze", "status": "ok", "api_calls": 4, "api_errors": 0, "jpy": 20.85, "output": "ops/agents/out/2026-12-11-radar.md", "error": "", "seconds": 77.8}
 {"at": "2026-12-12T10:38:28+00:00", "job": "radar_analyze", "status": "ok", "api_calls": 4, "api_errors": 0, "jpy": 20.24, "output": "ops/agents/out/2026-12-12-radar.md", "error": "", "seconds": 75.3}
 {"at": "2026-12-13T08:46:34+00:00", "job": "radar_analyze", "status": "ok", "api_calls": 2, "api_errors": 0, "jpy": 6.68, "output": "ops/agents/out/2026-12-13-radar.md", "error": "", "seconds": 26.2}
+{"at": "2026-12-14T09:02:44+00:00", "job": "radar_analyze", "status": "ok", "api_calls": 1, "api_errors": 0, "jpy": 0.35, "output": "ops/agents/out/2026-12-14-radar.md", "error": "", "seconds": 8.9}
