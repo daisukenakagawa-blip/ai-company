@@ -7,3 +7,6 @@
 {"id": "prd-ship-csv", "date": "2026-11-27", "division": "d2", "name": "Shopify の注文 → 送り状 CSV（B2クラウド・クリックポスト）", "status": "試作・試験済み・未公開", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "予定：Shopify App Store（登録・掲載料は承認が必要）"}
 {"id": "prod-shoujou", "date": "2026-12-15", "division": "d2", "name": "賞状・修了証の名前入れ一括印刷（500円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
 {"id": "prod-haifu-busuu", "date": "2026-12-15", "division": "d2", "name": "町内会の班別 配布部数表と回覧の順（300円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
+{"id": "prod-onamae-seal", "date": "2026-12-16", "division": "d2", "name": "入園・入学のお名前シール印刷（500円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
+{"id": "prod-renban-ticket", "date": "2026-12-16", "division": "d2", "name": "連番つき抽選券・食券の印刷（300円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
+{"id": "prod-price-card", "date": "2026-12-16", "division": "d2", "name": "プライスカード（値札）の一括印刷（500円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}

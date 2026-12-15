@@ -26,7 +26,7 @@
     "revenue_jpy": 3920,
     "fees_jpy": 156,
     "refunds_jpy": 0,
-    "as_of": "2026-12-14（Stripe 実測。12/11 購入者A 980円×2、12/13 購入者B 980円×2（経路 gs-msstore）。2人とも同じ日に2回購入＝買い直しの可能性が高く、独立した購入者は2人）"
+    "as_of": "2026-12-16"
    },
    "grade": "需要兆候",
    "seasons": [
@@ -38,7 +38,7 @@
     "宛名・印刷"
    ],
    "inventory": "他の販売経路へ展開可（Microsoft Store 公開中（12/2〜））",
-   "notes": "12/11・12/13 に第三者の購入（2人、どちらも2回ずつ）。購入者Bは12/12 の鍵の修正の後で、購入→30分後に再び購入ボタン。アプリ（Microsoft Store）の起動画面が商品ページで購入済みが分からないことが原因の疑い→12/14 に購入済みの端末では「製品版を開く」に替え、印の無い人には「購入済みの方」の案内を追加。12/14 喪中の方を外す機能"
+   "notes": "12/11・12/13 に第三者の購入（2人、どちらも2回ずつ）。購入者Bは12/12 の鍵の修正の後で、購入→30分後に再び購入ボタン。アプリ（Microsoft Store）の起動画面が商品ページで購入済みが分からないことが原因の疑い→12/14 に購入済みの端末では「製品版を開く」に替え、印の無い人には「購入済みの方」の案内を追加。12/14 喪中の方を外す機能 12/16 お試し版を見本つきで開く実験"
   },
   {
    "slug": "atena-label",
@@ -73,7 +73,7 @@
     "宛名・印刷"
    ],
    "inventory": "季節需要あり・そのまま販売可",
-   "notes": ""
+   "notes": "12/16 1件ずつ入力を追加"
   },
   {
    "slug": "bangou-fukugen",
@@ -524,7 +524,7 @@
     "宛名・印刷"
    ],
    "inventory": "他の販売経路へ展開可（Microsoft Store 提出待ち（承認済み・オーナー作業））",
-   "notes": ""
+   "notes": "12/16 1件ずつ入力を追加"
   },
   {
    "slug": "gessha-seikyu",
@@ -1532,8 +1532,8 @@
    "price_jpy": 500,
    "payment_link": "plink_1Un3nIKA1rNhuXonFkwMBK4T",
    "status": "販売中",
-   "developed": "未取得",
-   "published": "未取得",
+   "developed": "2026-12-16",
+   "published": "2026-12-16",
    "channels": [
     "自社ストア"
    ],
@@ -1551,10 +1551,17 @@
     "as_of": "未取得"
    },
    "grade": "未検証",
-   "seasons": [],
-   "sets": [],
+   "seasons": [
+    "1月",
+    "2月",
+    "3月",
+    "4月"
+   ],
+   "sets": [
+    "学校・子ども"
+   ],
    "inventory": "",
-   "notes": ""
+   "notes": "Ver.5.0（66点）。印刷済みのお名前シールに実在の有料需要"
   },
   {
    "slug": "pikkingu",
@@ -1594,8 +1601,8 @@
    "price_jpy": 500,
    "payment_link": "plink_1Un3nJKA1rNhuXonGQMXHQZm",
    "status": "販売中",
-   "developed": "未取得",
-   "published": "未取得",
+   "developed": "2026-12-16",
+   "published": "2026-12-16",
    "channels": [
     "自社ストア"
    ],
@@ -1613,10 +1620,14 @@
     "as_of": "未取得"
    },
    "grade": "未検証",
-   "seasons": [],
-   "sets": [],
+   "seasons": [
+    "通年"
+   ],
+   "sets": [
+    "小売"
+   ],
    "inventory": "",
-   "notes": ""
+   "notes": "Ver.5.0 低コストの試作（55点）。kakaku-kaitei と相互にリンク"
   },
   {
    "slug": "renban-check",
@@ -1656,8 +1667,8 @@
    "price_jpy": 300,
    "payment_link": "plink_1Un3nJKA1rNhuXonejC8w2sd",
    "status": "販売中",
-   "developed": "未取得",
-   "published": "未取得",
+   "developed": "2026-12-16",
+   "published": "2026-12-16",
    "channels": [
     "自社ストア"
    ],
@@ -1675,10 +1686,19 @@
     "as_of": "未取得"
    },
    "grade": "未検証",
-   "seasons": [],
-   "sets": [],
+   "seasons": [
+    "1月",
+    "7月",
+    "8月",
+    "9月",
+    "12月"
+   ],
+   "sets": [
+    "イベント・行事",
+    "地域・団体"
+   ],
    "inventory": "",
-   "notes": ""
+   "notes": "Ver.5.0 低コストの試作（52点）"
   },
   {
    "slug": "renrakusaki",
