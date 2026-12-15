@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-14T15:48:30+00:00",
+ "checked_at": "2026-12-15T16:02:44+00:00",
  "threshold": 0.8,
  "apify": {
   "plan": "FREE",
-  "monthly_usage_usd": 0.028279476937598857,
+  "monthly_usage_usd": 0.028355243732047973,
   "max_monthly_usage_usd": 5,
   "cycle_end": "2026-12-25T23:59:59.999Z",
   "usage_ratio": 0.0057,
