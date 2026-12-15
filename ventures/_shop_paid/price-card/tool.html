@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>プライスカード（値札）の一括印刷</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+.pc{position:absolute;display:flex;flex-direction:column;overflow:hidden;background:#fff;line-height:1.2}
+.pc.cut{outline:.1mm dashed #9aa1ab;outline-offset:-.05mm}
+.pc>*{flex:none}.nm{font-weight:700;white-space:nowrap}.nm.two{white-space:normal;display:block;max-height:2.4em;overflow:hidden;line-height:1.2}
+.nt{color:#444;white-space:nowrap;margin-top:.15em}
+.tg{align-self:flex-start;color:#fff;border-radius:.3em;padding:.1em .6em;margin-bottom:.25em;font-weight:700;white-space:nowrap}
+.pr{margin-top:auto;text-align:right;white-space:nowrap}.pr .l{text-align:left;color:#333}.pr .od{color:#333}
+.v{font-weight:800;line-height:1.05;font-variant-numeric:tabular-nums}.v small{font-size:.42em;font-weight:700}.v i{font-style:normal;font-size:.72em;font-weight:400;color:#333}
+.sp{color:#666;text-align:left;margin-top:.1em}
+.mincho .sheet{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif}.maru .sheet{font-family:"Hiragino Maru Gothic ProN","BIZ UDGothic","Yu Gothic","Noto Sans JP",sans-serif}
+</style>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>プライスカード（値札）の一括印刷</h1>
+<p class="lead">商品の一覧（Excel・CSV）を貼り付けると、<b>税込の価格を自動で計算したプライスカード（値札・棚札）</b>を A4 にまとめて印刷できます。入力はこのブラウザの中だけで処理し、送信しません。</p>
+
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 商品の一覧</h2>
+<textarea id="items" rows="7" placeholder="Excel の表を、見出しごとコピーして貼り付けてください。&#10;使える見出し：商品名、税抜価格、税込価格、税率、単位、説明（産地）、通常価格（税込で）、区分、枚数&#10;例）商品名,税抜価格,税率&#10;例）有機にんじん,185,8%"></textarea>
+<div class="row"><label class="mf"><span>CSV・テキストのファイル</span><input type="file" id="file" accept=".csv,.txt,.tsv,text/csv,text/plain"></label></div>
+<h2>2. 価格の読み方</h2>
+<div class="row">
+<label class="mf"><span>見出しが「価格」だけのとき</span><select id="base"><option value="ex">税抜として読む</option><option value="inc">税込として読む</option></select></label>
+<label class="mf"><span>税率の列が無いとき</span><select id="rate"><option value="10">10%</option><option value="8">8%（軽減税率）</option></select></label>
+<label class="mf"><span>税込の1円未満</span><select id="round"><option value="floor">切り捨て</option><option value="round">四捨五入</option><option value="ceil">切り上げ</option></select></label>
+</div>
+<h2>3. 札の見た目</h2>
+<div class="row">
+<label class="mf"><span>大きさ</span><select id="size"><option value="91x55">名刺サイズ 91×55mm（A4 に10枚）</option><option value="62x40">棚札 62×40mm（21枚）</option><option value="45x28">小 45×28mm（40枚）</option><option value="97x140">A6 くらい 97×140mm（4枚）</option><option value="194x140">A5 くらい 194×140mm（2枚）</option></select></label>
+<label class="mf"><span>色</span><select id="color"><option value="#111111">黒</option><option value="#0f766e">緑</option><option value="#1d4ed8">青</option><option value="#b45309">茶</option><option value="#b91c1c">赤</option></select></label>
+<label class="mf"><span>書体</span><select id="font"><option value="gothic">ゴシック</option><option value="maru">丸ゴシック</option><option value="mincho">明朝</option></select></label>
+<label class="mf"><span>お店の名前（無くても可）</span><input id="shop" style="width:12em"></label>
+<label class="mf"><span>空ける枚数（使いかけの用紙）</span><input id="skip" type="number" min="0" value="0" style="width:5em"></label>
+</div>
+<div class="row"><label><input type="checkbox" id="showEx" checked> 税抜の価格も小さく入れる</label><label><input type="checkbox" id="cut" checked> 切り取り線を印刷する</label></div>
+<p class="note">一覧は保存しません（設定だけ、このブラウザに保存されます）。説明は棚札以上、区分（おすすめ・新入荷など）は全部の大きさに入ります。</p>
+<p><button id="runBtn" class="big">札を作る</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="print1Btn" class="sub">1枚目だけ試し印刷</button><button id="printBtn">全部を印刷する</button><span class="note" id="count"></span></div>
+<p class="note noprint">印刷の設定は「用紙 A4・縦」「倍率 100%（実際のサイズ）」「余白 なし」、色を付けるときは「背景のグラフィック」をオンに。まず1枚目だけを普通紙に印刷して、大きさと位置を確かめてください。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=0;</script>
+<script src="common.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -313,5 +313,20 @@
   "slug": "haifu-busuu",
   "amount": 300,
   "currency": "jpy"
+ },
+ "plink_1Un3nIKA1rNhuXonFkwMBK4T": {
+  "slug": "onamae-seal",
+  "amount": 500,
+  "currency": "jpy"
+ },
+ "plink_1Un3nJKA1rNhuXonejC8w2sd": {
+  "slug": "renban-ticket",
+  "amount": 300,
+  "currency": "jpy"
+ },
+ "plink_1Un3nJKA1rNhuXonGQMXHQZm": {
+  "slug": "price-card",
+  "amount": 500,
+  "currency": "jpy"
  }
 }

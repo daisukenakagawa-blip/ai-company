@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>連番つき抽選券・食券の印刷（半券つき）</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+.tk{position:absolute;display:flex;overflow:hidden;background:#fff}
+.tk.cut{outline:.1mm dashed #9aa1ab;outline-offset:-.05mm}
+.stb{flex:none;border-right:.25mm dashed #777;display:flex;flex-direction:column;justify-content:space-between;line-height:1.2;white-space:nowrap}
+.stb .wr{color:#555;border-top:.1mm solid #aaa;padding-top:.6mm}
+.bd{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;justify-content:space-between;line-height:1.2;white-space:nowrap}
+.hd{display:flex;justify-content:space-between;align-items:baseline;gap:2mm}
+.kn{font-weight:700;text-align:center}.no{font-weight:700;font-variant-numeric:tabular-nums}.bd .no{text-align:right}.no small{font-size:.6em;font-weight:400}.ft{color:#444}
+.mg{padding:14mm 12mm}.mg h3{font-size:5mm;margin:0 0 4mm}.mg table{width:100%;border-collapse:collapse;font-size:3.5mm}.mg th,.mg td{border:.2mm solid #666;padding:1.6mm 2mm;text-align:left;height:9.500mm}.mg th{background:#f1f3f5;font-size:3mm}.mg .r{text-align:right}
+</style>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>連番つき抽選券・食券の印刷（半券つき）</h1>
+<p class="lead">抽選券・食券・整理券を、<b>通し番号と半券つき</b>で A4 にまとめて印刷します。<b>切って重ねると番号順</b>にそろう並べ方と、<b>売る担当ごとの番号の管理表</b>つきです。入力はこのブラウザの中だけで処理し、送信しません。</p>
+
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 券の種類と枚数</h2>
+<textarea id="kinds" rows="4" placeholder="1行に1種類。券の名前,枚数,金額（無くても可）,番号の頭（無くても可）&#10;例）焼きそば,100,300円&#10;例）抽選券,200"></textarea>
+<div class="row">
+<label class="mf" style="flex:1 1 16em"><span>催し・お店の名前</span><input id="event" placeholder="例：○○町内会 夏まつり"></label>
+<label class="mf" style="flex:2 1 20em"><span>下に入れる注意書き（日時・場所・有効期限など）</span><input id="foot" placeholder="例：当日限り有効・払い戻しはできません"></label>
+</div>
+<h2>2. 番号と並べ方</h2>
+<div class="row">
+<label class="mf"><span>最初の番号</span><input id="start" type="number" min="0" value="1" style="width:6em"></label>
+<label class="mf"><span>番号のけた数（空欄は自動）</span><input id="digits" type="number" min="1" max="8" style="width:6em"></label>
+<label class="mf"><span>A4 1枚あたり</span><select id="per"><option value="10">10枚（97×56mm）</option><option value="8">8枚（97×70mm）</option><option value="5">5枚（横長 194×56mm）</option><option value="16">16枚（97×35mm）</option><option value="21">21枚（65×40mm）</option></select></label>
+<label class="mf"><span>並べ方</span><select id="order"><option value="stack">切って重ねると番号順</option><option value="row">ページの中で番号順</option></select></label>
+<label class="mf"><span>色</span><select id="color"><option value="#b91c1c">赤</option><option value="#1d4ed8">青</option><option value="#15803d">緑</option><option value="#111111">黒</option></select></label>
+</div>
+<div class="row">
+<label><input type="checkbox" id="stub" checked> 半券（控え）を付ける</label>
+<label class="mf"><span>半券に書いてもらう欄</span><input id="stubText" value="氏名" style="width:8em"></label>
+<label><input type="checkbox" id="cut" checked> 切り取り線を印刷する</label>
+</div>
+<h2>3. 売る・配る担当ごとの番号（無くても可）</h2>
+<textarea id="who" rows="3" placeholder="1行に1人。担当,枚数（券が1種類のとき）または 担当,券の名前,枚数&#10;例）山田,焼きそば,50"></textarea>
+<p class="note">書くと、担当ごとの番号の範囲と、売れた枚数・残り・金額を書き込む「番号の管理表」を最後のページに付けます。</p>
+<p><button id="runBtn" class="big">券を作る</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="print1Btn" class="sub">1枚目だけ試し印刷</button><button id="printBtn">全部を印刷する</button><span class="note" id="count"></span></div>
+<p class="note noprint">印刷の設定は「用紙 A4・縦」「倍率 100%（実際のサイズ）」「余白 なし」、色を付けるときは「背景のグラフィック」をオンに。まず1枚目だけを普通紙に印刷して、大きさと位置を確かめてください。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=0;</script>
+<script src="common.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

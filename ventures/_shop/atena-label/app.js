@@ -207,6 +207,23 @@
     "架空 美咲,980-0011,宮城県仙台市青葉区上杉1丁目2-3,,,,\n" +
     "例山 次郎,460-0008,愛知県名古屋市中区栄4-5-6,サンプルハイツ202,,,\n";
 
+  // ---------- 1件ずつ入力（住所録のファイルが無い人向け。保存も送信もしない） ----------
+  var manual = [], MHEAD = ["氏名", "郵便番号", "住所", "建物名", "会社名", "部署"], MIDS = ["mName", "mZip", "mAddr1", "mAddr2", "mCompany", "mDept"];
+  function manualAdd() {
+    var v = MIDS.map(function (k) { return $(k).value.trim(); });
+    if ((!v[0] && !v[4]) || !v[2]) { alert("氏名（または会社名）と住所を入れてください"); return; }
+    manual.push(v); $("hasHead").checked = true;
+    loadRows([MHEAD].concat(manual), "入力した宛先。");
+    MIDS.forEach(function (k) { $(k).value = ""; });
+    $("mInfo").textContent = manual.length + " 件を入力しました";
+    drawList(); preview(); $("mName").focus();
+  }
+  function manualSave() {
+    if (!manual.length) { alert("まだ宛先を入力していません"); return; }
+    var csv = "\uFEFF" + [MHEAD].concat(manual).map(function (r) { return r.map(function (c) { return /[",\n]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c; }).join(","); }).join("\r\n") + "\r\n";
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" })); a.download = "住所録.csv"; document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
   function init() {
     var h = "";
     Object.keys(Lb.PRESETS).forEach(function (k) { h += '<option value="' + k + '">' + Lb.PRESETS[k].name + "</option>"; });
@@ -220,6 +237,7 @@
     dz.ondragleave = function () { dz.classList.remove("over"); };
     dz.ondrop = function (e) { e.preventDefault(); dz.classList.remove("over"); if (e.dataTransfer.files[0]) readFile(e.dataTransfer.files[0]); };
     $("pasteBtn").onclick = function () { var t = $("paste").value; if (t.trim()) loadRows(A.parseCSV(t), "貼り付け。"); };
+    if ($("mAdd")) { $("mAdd").onclick = manualAdd; $("mSave").onclick = manualSave; }
     $("sampleBtn").onclick = function () { $("hasHead").checked = true; loadRows(A.parseCSV(SAMPLE), "見本のデータ（架空）。"); };
     $("preset").onchange = function () { if ($("preset").value !== "custom") applyPreset($("preset").value); onSheetChange(); };
     SHEET_KEYS.forEach(function (k) { $(k).addEventListener("input", function () { $("preset").value = "custom"; onSheetChange(); }); });

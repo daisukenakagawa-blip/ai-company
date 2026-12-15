@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>プライスカード・値札を商品の一覧から一括印刷（税込を自動計算・8%と10%）｜GENHAYL</title>
+<meta name="description" content="Excel の商品の一覧を貼り付けるだけで、プライスカード（値札）を A4 にまとめて印刷。税抜から税込を自動計算（8%・10%、端数処理を選択）、名刺サイズ・棚札・A6・A5 の5種類、値下げの札、産地や説明、枚数の指定に対応。小さなお店・直売所・バザーに。500円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "プライスカード（値札）の一括印刷", "description": "Excel の商品の一覧を貼り付けるだけで、プライスカード（値札）を A4 にまとめて印刷。税抜から税込を自動計算（8%・10%、端数処理を選択）、名刺サイズ・棚札・A6・A5 の5種類、値下げの札、産地や説明、枚数の指定に対応。小さなお店・直売所・バザーに。500円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/price-card/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "500", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/price-card/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
+</head>
+<body>
+<main>
+<h1>プライスカード（値札）の一括印刷</h1>
+<p>小さなお店・直売所・マルシェ・バザー向けに、Excel の商品の一覧から<b>プライスカード（値札・棚札）</b>をまとめて作って印刷するツールです。<b>税抜の価格から税込を計算</b>し、8% と 10% が混ざっていても1度に作れます。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">500円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="https://buy.stripe.com/fZu4gAb4Yfqj3jCgQS1gs13">購入する（Stripe）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、作れるのは先頭8枚までです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=price-card">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="名刺サイズのプライスカードを A4 に並べた例。税込の価格が大きく、税抜・単位・説明が小さく入っている" width="640" loading="lazy"></p>
+<p class="note">見本のデータで作った例です。名前・品名・金額は説明のための架空のものです。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>値札を1枚ずつ Word や手書きで作っていて、価格が変わるたびに作り直している</li>
+<li>食品（8%）と雑貨（10%）が混ざっていて、税込の計算を間違えないか不安</li>
+<li>棚札・カウンターの大きな札など、同じ商品を違う大きさで作りたい</li>
+<li>値上げ・値下げで、たくさんの札を一度に替えたい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li><b>一覧から一度に</b>：Excel の表を見出しごと貼り付けるか、CSV を読み込みます。列の順は自由で、「商品名」「税抜価格」「税率」「単位」「説明」などの見出しで見分けます</li>
+<li><b>税込の計算</b>：商品ごとに 8%・10% を分けて計算。1円未満は切り捨て・四捨五入・切り上げを選べます。税込の列もある表では、計算と違う行をお知らせします</li>
+<li><b>税込を大きく表示</b>：税込の価格を大きく、税抜は小さく（消すこともできます）</li>
+<li><b>5種類の大きさ</b>：名刺サイズ（10枚）・棚札（21枚）・小（40枚）・A6 くらい（4枚）・A5 くらい（2枚）</li>
+<li><b>値下げの札</b>：「通常価格」（税込で書きます）の列があると、元の価格に線を引いて赤い札にします。「おすすめ」「新入荷」などの印も入れられます</li>
+<li>商品名が長いときは2行にして、自動で小さくします。商品ごとの枚数、使いかけの用紙の途中からの印刷にも対応</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>バーコード・QR コード・写真・ロゴは入れられません</li>
+<li>レジや在庫のソフトとはつながりません</li>
+<li>Excel のファイル（.xlsx）を直接は読みません。表をコピーして貼り付けるか、CSV で保存してください</li>
+<li>税率が 8% か 10% かの判断はしません。商品ごとの税率は一覧に書いてください</li>
+<li>札立て・用紙は付きません。市販の用紙に合わせるときは、普通紙で大きさを確かめてください</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>無料のテンプレートと何が違いますか？</th><td>数枚なら無料のテンプレートで足ります。このツールは、一覧から一度に作る・税率の違う商品の税込を計算する・価格が変わったら貼り直すだけで作り直せる、という点が違います。</td></tr>
+<tr><th>税込価格だけの一覧でも使えますか？</th><td>使えます。見出しを「税込価格」にすると、そのまま印刷します（税抜は入りません）。</td></tr>
+<tr><th>値下げの札で気をつけることは？</th><td>「通常価格」には、実際にその値段で売っていた価格を書いてください。売った実績の無い価格と比べると、景品表示法の不当な二重価格表示になるおそれがあります。</td></tr>
+<tr><th>入力した内容はどこかに送られますか？</th><td>送られません。作成・印刷は、すべてお使いのブラウザの中で行います。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（印刷はパソコンをおすすめします）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">値上げの計算には <a href="../kakaku-kaitei/">価格改定の一括計算</a>、棚卸しには <a href="../tanaoroshi/">棚卸の記入用シート印刷</a>、商品コードの確認には <a href="../code-kensa/">商品コードの検査</a> もあります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>

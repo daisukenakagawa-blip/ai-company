@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>入園・入学のお名前シール印刷</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+.lb{position:absolute;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff}
+.lb.cut{outline:.1mm dashed #b6bcc4;outline-offset:-.05mm}
+.tx{text-align:center;line-height:1.12;white-space:nowrap;min-width:0}.mn{font-weight:700}.sb{color:#333}
+.mk{flex:none}
+.maru .sheet{font-family:"Hiragino Maru Gothic ProN","BIZ UDGothic","Yu Gothic","Noto Sans JP",sans-serif}
+.gothic .sheet{font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}
+.kyoukasho .sheet{font-family:"YuKyokasho","UD デジタル 教科書体 NK-R","UD Digi Kyokasho NK-R","Hiragino Maru Gothic ProN","Noto Sans JP",sans-serif}
+#sizes{border-collapse:collapse;font-size:14px}#sizes th,#sizes td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left}#sizes .sz{white-space:nowrap}
+@media print{.lb.cut{outline-color:#c3c8ce}}
+</style>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>入園・入学のお名前シール印刷</h1>
+<p class="lead">名前を入れると、<b>かばん用の特大から算数セット用の極小まで6種類の大きさ</b>のお名前シールを、A4 のシール用紙に並べて印刷できます。入力はこのブラウザの中だけで処理し、送信しません。</p>
+
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 名前</h2>
+<textarea id="kids" rows="4" placeholder="1行に1人。名前,ひらがな,組 の順（ひらがなと組は無くてもかまいません）&#10;例）山田 さくら,やまだ さくら,1ねん2くみ&#10;例）山田 はると,やまだ はると,ひよこぐみ"></textarea>
+<div class="row"><label class="mf"><span>名簿のファイル（CSV・テキスト。組の全員分を作るとき）</span><input type="file" id="file" accept=".csv,.txt,.tsv,text/csv,text/plain"></label></div>
+<h2>2. 大きさと枚数（1人あたり）</h2>
+<div class="tblw"><table id="sizes"><tbody id="sizeRows"></tbody></table></div>
+<h2>3. 見た目</h2>
+<div class="row">
+<label class="mf"><span>文字</span><select id="style"><option value="kana">ひらがな</option><option value="both">漢字＋ふりがな（特大・大・中）、ほかはひらがな</option><option value="kanji">漢字</option></select></label>
+<label class="mf"><span>マーク</span><select id="mark"><option>なし</option><option>星</option><option>ハート</option><option>花</option><option>さかな</option><option>くるま</option><option>葉っぱ</option></select></label>
+<label class="mf"><span>マークの色</span><select id="color"><option value="#e0567a">ピンク</option><option value="#2f7fd1">青</option><option value="#2f9e62">緑</option><option value="#e08a1e">オレンジ</option><option value="#7a5cc0">むらさき</option><option value="#333333">黒</option></select></label>
+<label class="mf"><span>書体</span><select id="font"><option value="maru">丸ゴシック</option><option value="gothic">ゴシック</option><option value="kyoukasho">教科書体</option></select></label>
+<label><input type="checkbox" id="showCls" checked> 特大・大に組を入れる</label>
+<label><input type="checkbox" id="given"> 小・細長・極小は下の名前だけにする</label>
+<label><input type="checkbox" id="cut" checked> 切り取り線を印刷する</label>
+</div>
+<p class="note">名前は保存しません（枚数と見た目の設定だけ、このブラウザに保存されます）。丸ゴシック・教科書体は、お使いの端末に入っていないときは近い書体になります。</p>
+<p><button id="runBtn" class="big">シールを並べる</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="print1Btn" class="sub">1枚目だけ試し印刷</button><button id="printBtn">全部を印刷する</button><span class="note" id="count"></span></div>
+<p class="note noprint" id="room"></p>
+<p class="note noprint">印刷の設定は「用紙 A4・縦」「倍率 100%（実際のサイズ）」「余白 なし」、色を付けるときは「背景のグラフィック」をオンに。まず1枚目だけを普通紙に印刷して、大きさと位置を確かめてください。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=0;</script>
+<script src="common.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

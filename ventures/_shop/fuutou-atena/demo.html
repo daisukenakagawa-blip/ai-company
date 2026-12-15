@@ -68,6 +68,18 @@ tr{cursor:pointer}tr.cur td{background:#ecfeff}tr.off td{color:#9ca3af}td.w,.wtx
 <details><summary class="note">Excel の表をコピーして貼り付ける</summary>
 <textarea id="paste" rows="5" placeholder="Excel で見出しごと範囲を選んでコピーし、ここに貼り付け"></textarea>
 <button class="sub" id="pasteBtn">貼り付けたデータを読み込む</button></details>
+<details id="manualBox" style="margin-top:6px"><summary style="font-size:14px;cursor:pointer;color:#0f766e"><b>住所録のファイルが無いときは、ここに1件ずつ入力</b></summary>
+<div class="grid" style="margin-top:6px">
+<label>氏名<br><input type="text" id="mName" placeholder="例：山田 太郎" style="width:100%"></label>
+<label>郵便番号<br><input type="text" id="mZip" inputmode="numeric" placeholder="例：100-0001" style="width:100%"></label>
+<label>住所<br><input type="text" id="mAddr1" placeholder="例：東京都千代田区千代田1-1" style="width:100%"></label>
+<label>建物名・部屋番号<br><input type="text" id="mAddr2" placeholder="任意" style="width:100%"></label>
+<label>会社名<br><input type="text" id="mCompany" placeholder="任意。会社だけの宛名は氏名を空欄に" style="width:100%"></label>
+<label>部署<br><input type="text" id="mDept" placeholder="任意" style="width:100%"></label>
+</div>
+<p class="row"><button id="mAdd">この宛先を足す</button><button class="sub" id="mSave">入力した宛先を CSV で保存</button><span class="note" id="mInfo"></span></p>
+<p class="note">入力した宛先は保存されないため、ページを閉じる前に「CSV で保存」で残せば、次回はそのファイルを読み込めます（Excel でも開けます）。</p>
+</details>
 <p id="loadMsg" class="note"></p>
 </section>
 

@@ -211,6 +211,8 @@
     $("pasteBtn").onclick = function () { var t = $("paste").value; if (t.trim()) loadRows(A.parseCSV(t), "貼り付け。"); };
     if ($("mAdd")) { $("mAdd").onclick = manualAdd; $("mSave").onclick = manualSave; }
     $("sampleBtn").onclick = function () { $("hasHead").checked = true; loadRows(A.parseCSV(SAMPLE), "見本のデータ（架空）。"); };
+    // お試し版は、見本を読み込んだ状態で開く（2026-12-16 の実験）。自分の住所録を読み込むか入力すると入れ替わる
+    if (LIMIT !== Infinity) { $("hasHead").checked = true; loadRows(A.parseCSV(SAMPLE), "いまは見本のデータ（架空）を表示しています。自分の住所録を読み込むか入力すると、入れ替わります。"); }
     ["sZip", "sAddr1", "sAddr2", "sName", "sRenmei", "useSender", "numStyle", "font", "offX", "offY", "keisho"].forEach(function (k) {
       $(k).addEventListener("input", function () { saveSettings(); if (state.rows.length) rebuild(); });
       $(k).addEventListener("change", function () { saveSettings(); if (state.rows.length) rebuild(); });
