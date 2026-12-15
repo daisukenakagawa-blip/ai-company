@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-16",
-   "pv": 1,
-   "entries": 1,
+   "pv": 2,
+   "entries": 2,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,8 +542,8 @@
   }
  ],
  "total": {
-  "pv": 434,
-  "entries": 273,
+  "pv": 435,
+  "entries": 274,
   "buy": 4,
   "demo_use": 0,
   "owner": 2
@@ -613,7 +613,7 @@
  "sources": {
   "（直接・不明）": 180,
   "ref:msstore": 71,
-  "ref:x": 8,
+  "ref:x": 9,
   "www.google.com": 8,
   "www.google.co.jp": 2,
   "buy.stripe.com": 2,
@@ -622,7 +622,7 @@
  },
  "countries": {
   "JP": 135,
-  "US": 70,
+  "US": 71,
   "FI": 15,
   "PL": 13,
   "NL": 11,
@@ -671,13 +671,14 @@
   "/retsu-soroe/": 1,
   "/json-csv/": 1,
   "/kaikei-houkoku/": 1,
-  "/shoujou/": 1
+  "/shoujou/": 1,
+  "/renban-ticket/": 1
  },
  "source_country": {
   "ref:msstore JP": 37,
   "（直接・不明） JP": 26,
   "（直接・不明） US": 14,
-  "ref:x US": 3,
+  "ref:x US": 4,
   "buy.stripe.com JP": 2,
   "（直接・不明） CA": 2,
   "（直接・不明） SE": 1,
@@ -696,6 +697,6 @@
   "msstore /atena-hagaki/": 4
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-15T22:07:17+00:00",
- "trigger": "push"
+ "saved_at": "2026-12-15T22:11:42+00:00",
+ "trigger": "schedule"
 }
