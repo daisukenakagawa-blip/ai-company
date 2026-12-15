@@ -1,15 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-17",
-   "pv": 0,
-   "entries": 0,
-   "buy": 0,
-   "demo_use": 0,
-   "owner": 0,
-   "capped": false
-  },
-  {
    "date": "2026-10-18",
    "pv": 0,
    "entries": 0,
@@ -533,8 +524,17 @@
   },
   {
    "date": "2026-12-15",
-   "pv": 29,
-   "entries": 2,
+   "pv": 49,
+   "entries": 19,
+   "buy": 0,
+   "demo_use": 0,
+   "owner": 0,
+   "capped": false
+  },
+  {
+   "date": "2026-12-16",
+   "pv": 0,
+   "entries": 0,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,17 +542,18 @@
   }
  ],
  "total": {
-  "pv": 413,
-  "entries": 255,
+  "pv": 433,
+  "entries": 272,
   "buy": 4,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 141,
-  "/": 103,
-  "/atena-hagaki/demo.html": 37,
+  "/atena-hagaki/": 150,
+  "/": 107,
+  "/atena-hagaki/demo.html": 40,
   "/atena-hagaki/tool.html": 8,
+  "/warikan-keisha/": 5,
   "/kibou-kyuu/": 4,
   "/koushu-nittei/": 4,
   "/furikae-nokori/": 4,
@@ -586,7 +587,6 @@
   "/code-kensa/": 2,
   "/meibo-choufuku/": 2,
   "/renban-check/": 2,
-  "/warikan-keisha/": 2,
   "/kaikei-houkoku/": 2,
   "/.git/": 1,
   "/admin/backup/": 1,
@@ -611,28 +611,29 @@
   "/meisai-shukei/": 1
  },
  "sources": {
-  "（直接・不明）": 167,
-  "ref:msstore": 69,
+  "（直接・不明）": 179,
+  "ref:msstore": 71,
+  "ref:x": 8,
   "www.google.com": 8,
-  "ref:x": 5,
   "www.google.co.jp": 2,
   "buy.stripe.com": 2,
   "www.baidu.com": 1,
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
  },
  "countries": {
-  "JP": 125,
-  "US": 67,
-  "FI": 14,
+  "JP": 135,
+  "US": 69,
+  "FI": 15,
   "PL": 13,
   "NL": 11,
-  "GB": 5,
-  "DE": 3,
+  "GB": 6,
+  "DE": 4,
   "MX": 2,
   "TH": 2,
   "SG": 2,
   "QA": 2,
   "SI": 2,
+  "CA": 2,
   "HK": 1,
   "FR": 1,
   "CN": 1,
@@ -642,8 +643,9 @@
   "SE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 132,
-  "/": 95,
+  "/atena-hagaki/": 141,
+  "/": 99,
+  "/warikan-keisha/": 4,
   "/atena-hagaki/demo.html": 2,
   "/atena-hagaki/tool.html": 2,
   "/admin/backup/": 1,
@@ -668,20 +670,24 @@
   "/renban-check/": 1,
   "/retsu-soroe/": 1,
   "/json-csv/": 1,
-  "/warikan-keisha/": 1,
-  "/kaikei-houkoku/": 1
+  "/kaikei-houkoku/": 1,
+  "/shoujou/": 1
  },
  "source_country": {
-  "ref:msstore JP": 35,
-  "（直接・不明） JP": 18,
-  "（直接・不明） US": 12,
-  "ref:x US": 2,
+  "ref:msstore JP": 37,
+  "（直接・不明） JP": 26,
+  "（直接・不明） US": 13,
+  "ref:x US": 3,
   "buy.stripe.com JP": 2,
+  "（直接・不明） CA": 2,
   "（直接・不明） SE": 1,
   "（直接・不明） TH": 1,
   "（直接・不明） NL": 1,
   "（直接・不明） SI": 1,
-  "（直接・不明） GB": 1
+  "（直接・不明） GB": 1,
+  "ref:x GB": 1,
+  "ref:x FI": 1,
+  "（直接・不明） DE": 1
  },
  "events": {
   "buy /atena-hagaki/": 4
@@ -690,6 +696,6 @@
   "msstore /atena-hagaki/": 4
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-14T22:03:59+00:00",
- "trigger": "push"
+ "saved_at": "2026-12-15T15:40:47+00:00",
+ "trigger": "schedule"
 }
