@@ -43,3 +43,4 @@
 | 2026-12-12 | Gap Engine 上位（OSSInsight 79・OSS 代替の一斉起票）・Radar 12/11（OpenAI・Claude・OpenRouter の値上げ・廃止、Rust の保守終了 crate） | 判定済みの題材の繰り返し | 新しい機会なし | `workspace/day-026/researcher/market_gaps.md` |
 | 2026-12-12 | ストック素材の売り場（Adobe Stock・PIXTA、AI 生成素材の委託販売） | 公式：PIXTA が AI 生成素材の販売を 2026-05-22 で終了、Adobe Stock は表示すれば可・類似作の量産禁止 | 不採用（34点・L3・短期）。供給過剰・量産が前提・優位性なし | 同上 |
 | 2026-12-16 | Gap Engine 上位（OSSInsight 77・OSS 代替の一斉起票） | 判定済みの題材の繰り返し | 新しい機会なし（2位以下は2リポジトリ以下） | `workspace/market-gaps/signals-2026-12-16.md` |
+| 2026-12-17 | Gap Engine 上位（OSSInsight 46・ほかは2リポジトリ以下） | 判定済みの題材の繰り返し | 新しい機会なし | `workspace/market-gaps/signals-2026-12-17.md` |
