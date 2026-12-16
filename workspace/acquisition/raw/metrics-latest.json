@@ -1,15 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-18",
-   "pv": 0,
-   "entries": 0,
-   "buy": 0,
-   "demo_use": 0,
-   "owner": 0,
-   "capped": false
-  },
-  {
    "date": "2026-10-19",
    "pv": 0,
    "entries": 0,
@@ -539,11 +530,20 @@
    "demo_use": 0,
    "owner": 0,
    "capped": false
+  },
+  {
+   "date": "2026-12-17",
+   "pv": 1,
+   "entries": 1,
+   "buy": 0,
+   "demo_use": 0,
+   "owner": 0,
+   "capped": false
   }
  ],
  "total": {
-  "pv": 444,
-  "entries": 282,
+  "pv": 445,
+  "entries": 283,
   "buy": 4,
   "demo_use": 0,
   "owner": 2
@@ -613,7 +613,7 @@
  "sources": {
   "（直接・不明）": 187,
   "ref:msstore": 72,
-  "ref:x": 9,
+  "ref:x": 10,
   "www.google.com": 8,
   "www.google.co.jp": 2,
   "buy.stripe.com": 2,
@@ -622,7 +622,7 @@
  },
  "countries": {
   "JP": 141,
-  "US": 73,
+  "US": 74,
   "FI": 15,
   "PL": 13,
   "NL": 11,
@@ -672,13 +672,14 @@
   "/json-csv/": 1,
   "/kaikei-houkoku/": 1,
   "/shoujou/": 1,
-  "/renban-ticket/": 1
+  "/renban-ticket/": 1,
+  "/hagaki-bunmen/": 1
  },
  "source_country": {
   "ref:msstore JP": 38,
   "（直接・不明） JP": 31,
   "（直接・不明） US": 16,
-  "ref:x US": 4,
+  "ref:x US": 5,
   "buy.stripe.com JP": 2,
   "（直接・不明） CA": 2,
   "（直接・不明） SE": 1,
@@ -697,6 +698,6 @@
   "msstore /atena-hagaki/": 4
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-16T13:45:50+00:00",
- "trigger": "schedule"
+ "saved_at": "2026-12-16T22:18:43+00:00",
+ "trigger": "push"
 }
