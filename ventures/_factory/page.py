@@ -42,6 +42,8 @@ h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
 img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
 table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
 @media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}"""
+def _pwa(s):   # Microsoft Store 用（spec の pwa に色を書いた商品だけ。manifest・sw.js・アイコンは商品の置き場所に別に置く）
+    return f'<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="{s["pwa"]}"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js",{{scope:"./"}}).catch(function(){{}});</script>\n' if s.get("pwa") else ""
 def _li(xs): return "<ul>\n" + "\n".join(f"<li>{x}</li>" for x in xs) + "\n</ul>"
 def _app(s, limit):
     demo = limit > 0; tag = " お試し版" if demo else ""
@@ -55,7 +57,7 @@ def _app(s, limit):
 {robots}<title>{s["name"]}{tag}</title>
 <style>
 {CSS}{s["css"]}</style>
-</head>
+{_pwa(s)}</head>
 <body>
 <main>
 <div class="noprint">
@@ -101,7 +103,7 @@ def build(s):
 <style>
 {SHOP_CSS}
 </style>
-</head>
+{_pwa(s)}</head>
 <body>
 <main>
 <h1>{s["name"]}</h1>

@@ -1,0 +1,31 @@
+{
+ "name": "はがきの文面印刷（寒中見舞い・挨拶状）",
+ "short_name": "はがき文面",
+ "description": "寒中見舞い・喪中はがき・引っ越しや転勤の挨拶・お礼状の文面を、文例から選んで縦書きではがきに印刷。宛先ごとの一言も入れられます。",
+ "lang": "ja",
+ "dir": "ltr",
+ "start_url": "/hagaki-bunmen/?ref=msstore",
+ "scope": "/hagaki-bunmen/",
+ "id": "/hagaki-bunmen/",
+ "display": "standalone",
+ "background_color": "#f7f7f5",
+ "theme_color": "#6d28d9",
+ "categories": [
+  "productivity",
+  "utilities"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

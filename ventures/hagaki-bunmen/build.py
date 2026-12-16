@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "_factory"))
 from page import build
-build(dict(slug="hagaki-bunmen", name="はがきの文面印刷（寒中見舞い・挨拶状）", price=500, limit=2, buy="https://buy.stripe.com/fZu4gA4GAgunbQ86ce1gs14", scripts=["tate.js"],
+build(dict(slug="hagaki-bunmen", name="はがきの文面印刷（寒中見舞い・挨拶状）", price=500, limit=2, buy="https://buy.stripe.com/fZu4gA4GAgunbQ86ce1gs14", scripts=["tate.js"], pwa="#6d28d9",
 title="はがきの文面を縦書きで印刷（寒中見舞い・喪中・引っ越し・お礼状）宛先ごとの一言も",
 desc="寒中見舞い・余寒見舞い・喪中はがき・引っ越しや転勤の挨拶・お礼状の文面を、文例から選んで縦書きではがきに印刷。文字の大きさと折り返しは自動、住所録の「一言」の列から宛先ごとに違うひとことを添えられます。写真・絵柄も。インストール不要、Mac・Windows 対応。500円・買い切り、お試し版あり。",
 lead="文例を選んで直すだけで、はがきの<b>文面（裏面）</b>を縦書きで印刷できます。宛先ごとに違う<b>一言</b>も入れられます。",
