@@ -183,14 +183,14 @@
 
   // ---------- 1件ずつ入力（住所録のファイルが無い人向け。保存も送信もしない） ----------
   var manual = [];
-  var MHEAD = ["氏名", "郵便番号", "住所", "建物名", "連名"];
+  var MHEAD = ["氏名", "郵便番号", "住所", "建物名", "連名", "会社名"];
   function manualAdd() {
-    var v = ["mName", "mZip", "mAddr1", "mAddr2", "mRenmei"].map(function (k) { return $(k).value.trim(); });
-    if (!v[0] || !v[2]) { alert("氏名と住所を入れてください"); return; }
+    var v = ["mName", "mZip", "mAddr1", "mAddr2", "mRenmei", "mComp"].map(function (k) { return $(k).value.trim(); });
+    if ((!v[0] && !v[5]) || !v[2]) { alert("氏名（または会社名）と住所を入れてください"); return; }
     manual.push(v);
     $("hasHead").checked = true;
     loadRows([MHEAD].concat(manual), "入力した宛先。");
-    ["mName", "mZip", "mAddr1", "mAddr2", "mRenmei"].forEach(function (k) { $(k).value = ""; });
+    ["mName", "mZip", "mAddr1", "mAddr2", "mRenmei", "mComp"].forEach(function (k) { $(k).value = ""; });
     $("mInfo").textContent = manual.length + " 件を入力しました";
     state.cur = manual.length - 1; drawList(); preview(); $("mName").focus();
   }

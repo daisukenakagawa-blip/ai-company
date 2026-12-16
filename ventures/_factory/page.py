@@ -31,6 +31,7 @@ textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea
 }
 @page{size:210mm 297mm;margin:0}
 """
+PRINT_NOTE = "印刷の設定は「用紙 A4・縦」「倍率 100%（実際のサイズ）」「余白 なし」、色を付けるときは「背景のグラフィック」をオンに。まず1枚目だけを普通紙に印刷して、大きさと位置を確かめてください。"
 SHOP_CSS = """body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
 main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
 h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
@@ -70,14 +71,14 @@ def _app(s, limit):
 <div id="result" style="display:none">
 <ul class="notice noprint" id="warn" style="display:none"></ul>
 {s["result"]}
-<p class="note noprint">印刷の設定は「用紙 A4・縦」「倍率 100%（実際のサイズ）」「余白 なし」、色を付けるときは「背景のグラフィック」をオンに。まず1枚目だけを普通紙に印刷して、大きさと位置を確かめてください。</p>
+<p class="note noprint">{s.get("print_note") or PRINT_NOTE}</p>
 <div id="sheets"></div>
 </div>
 <p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
 </main>
 <script>window.GC_LIMIT={limit};</script>
 <script src="common.js"></script>
-<script src="core.js"></script>
+{"".join(f'<script src="{x}"></script>' + chr(10) for x in s.get("scripts", []))}<script src="core.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
@@ -86,6 +87,7 @@ def build(s):
     slug = s["slug"]; shop = ROOT / "ventures/_shop" / slug; paid = ROOT / "ventures/_shop_paid" / slug
     shop.mkdir(parents=True, exist_ok=True); paid.mkdir(parents=True, exist_ok=True)
     shutil.copy(ROOT / "ventures/_factory/common.js", shop / "common.js")
+    if "tate.js" in s.get("scripts", []): shutil.copy(ROOT / "ventures/_factory/tate.js", shop / "tate.js")
     (shop / "demo.html").write_text(_app(s, s["limit"]), encoding="utf-8")
     (paid / "tool.html").write_text(_app(s, 0), encoding="utf-8")
     faq = "\n".join(f"<tr><th>{q}</th><td>{a}</td></tr>" for q, a in s["faq"])
@@ -110,7 +112,7 @@ def build(s):
 <p class="note">{s["demo_note"]}決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p={slug}">購入時のメールアドレスで開き直せます</a>。</p>
 
 <p><img src="screenshot-result.png" alt="{s["shot_alt"]}" width="640" loading="lazy"></p>
-<p class="note">見本のデータで作った例です。名前・品名・金額は説明のための架空のものです。</p>
+{"".join(f'<p><img src="{f}" alt="{a}" width="640" loading="lazy"></p>' + chr(10) for f, a in s.get("shots", []))}<p class="note">見本のデータで作った例です。名前・品名・金額は説明のための架空のものです。</p>
 
 <h2>こんなときに</h2>
 {_li(s["when"])}

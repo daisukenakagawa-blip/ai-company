@@ -4,6 +4,8 @@
 import sys, pathlib, threading, http.server, io, re
 from playwright.sync_api import sync_playwright
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+PAPER = (210, 297)   # mm。はがきなどは --paper 100x148
+if "--paper" in sys.argv: i = sys.argv.index("--paper"); PAPER = tuple(float(x) for x in sys.argv[i + 1].split("x")); del sys.argv[i:i + 2]
 slug = sys.argv[1]; out = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else "/tmp")
 class H(http.server.SimpleHTTPRequestHandler):
     def translate_path(self, p):
@@ -30,7 +32,7 @@ with sync_playwright() as p:
                 if w == 1100:
                     import pypdf
                     r = pypdf.PdfReader(io.BytesIO(g.pdf(prefer_css_page_size=True, print_background=True))); mb = r.pages[0].mediabox
-                    check(t + "印刷のページ数", len(r.pages) == n, (len(r.pages), n)); check(t + "A4 縦", abs(float(mb.width) - 595) < 3 and abs(float(mb.height) - 842) < 3, mb)
+                    check(t + "印刷のページ数", len(r.pages) == n, (len(r.pages), n)); check(t + "用紙の大きさ", abs(float(mb.width) - PAPER[0] * 72 / 25.4) < 3 and abs(float(mb.height) - PAPER[1] * 72 / 25.4) < 3, mb)
                     g.emulate_media(media="print"); g.locator("#sheets .sheet").first.screenshot(path=str(out / f"{slug}-{page_name}-sheet.png")); g.emulate_media(media="screen")
             sw = g.evaluate("document.documentElement.scrollWidth"); check(t + "横スクロールなし", sw <= w, sw)
             check(t + "JS エラーなし", not errs, errs); check(t + "外部への通信なし", not ext, ext); c.close()

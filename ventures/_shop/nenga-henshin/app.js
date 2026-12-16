@@ -118,9 +118,9 @@
   $("runBtn").addEventListener("click", run);
   $("csvNeed").addEventListener("click", function () {
     if (!last) return;
-    var rows = [["氏名", "区分", "住所録の同じ名字の人", "郵便番号", "住所"]];
-    last.needReply.forEach(function (x) { rows.push([H.displayName(x.line), "返信が必要", "", "", ""]); });
-    last.unsure.forEach(function (x) { rows.push([H.displayName(x.line), "要確認", x.candidates.join("、"), "", ""]); });
+    var rows = [["氏名", "区分", "住所録の同じ名字の人", "郵便番号", "住所", "一言"]];
+    last.needReply.forEach(function (x) { rows.push([H.displayName(x.line), "返信が必要", "", "", "", ""]); });
+    last.unsure.forEach(function (x) { rows.push([H.displayName(x.line), "要確認", x.candidates.join("、"), "", "", ""]); });
     download("年賀状_返信が必要.csv", rows);
   });
   $("csvNot").addEventListener("click", function () {

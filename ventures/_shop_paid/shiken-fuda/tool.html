@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>試験会場の番号札と教室割の掲示</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+.tg{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;overflow:hidden;line-height:1.2;white-space:nowrap}
+.tg.cut{outline:.1mm dashed #b6bcc4;outline-offset:-.05mm}.no{font-weight:700;line-height:1.08;font-family:"Helvetica Neue",Arial,"Noto Sans JP",sans-serif;margin:auto}
+.sh{position:absolute;inset:0;padding:14mm 14mm 10mm;overflow:hidden;text-align:center}.t1{font-weight:700;line-height:1.3}.t2{font-size:6mm;margin:2mm 0 6mm;min-height:8mm}
+.al{border-collapse:collapse;width:100%}.al th,.al td{border:.3mm solid #333;padding:2mm;height:15mm;line-height:1.15;white-space:nowrap}.al th{font-size:5mm;background:#f1f3f5;height:9mm}.al td:first-child{font-weight:700}
+.dr{display:flex;flex-direction:column;align-items:center}.rm{font-weight:700;line-height:1.2;white-space:nowrap;margin:8mm 0 10mm}.lb2{font-size:9mm}.rg{font-weight:700;line-height:1.15;white-space:nowrap;margin:4mm 0 auto;font-family:"Helvetica Neue",Arial,"Noto Sans JP",sans-serif}.ar{font-size:.5em;line-height:1.1}.dr .t2{font-size:8mm;min-height:11mm}
+.ck{text-align:left;padding:10mm 12mm}.t3{font-size:6mm;line-height:1.3}.t4{font-size:3.6mm;margin:1mm 0 3mm;white-space:nowrap}
+.cg{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(25,9.9mm);grid-auto-flow:column;column-gap:4mm}.cc{display:flex;align-items:center;gap:3mm;border-bottom:.15mm solid #bbb;white-space:nowrap}.cc i{width:5.5mm;height:5.5mm;border:.3mm solid #333;flex:none}
+</style>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>試験会場の番号札と教室割の掲示</h1>
+<p class="lead">教室と受験番号の範囲を入れると、<b>机の番号札・教室割の掲示・入口の掲示・受付の確認表</b>をまとめて印刷できます。入力はこのブラウザの中だけで処理し、送信しません。</p>
+
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 教室と番号</h2>
+<textarea id="rooms" rows="6" placeholder="1行に1教室。教室,始めの番号,終わりの番号,場所 の順（場所は無くてもかまいません）&#10;例）第1教室,1001,1030,本館 2階&#10;人数で割り当てるとき：第1教室,30（続きの番号を順に割り当てます）"></textarea>
+<div class="row"><label class="mf"><span>ファイル（CSV・テキスト）から</span><input type="file" id="file" accept=".csv,.txt,.tsv,text/csv,text/plain"></label>
+<label class="mf"><span>人数で割り当てるときの始めの番号</span><input id="first" value="1001" style="width:8em"></label>
+<label class="mf"><span>欠番（札を作らない番号）</span><input id="skip" style="width:15em" placeholder="例：1007、1040-1041"></label></div>
+<h2>2. 書くこと</h2>
+<div class="row"><label class="mf"><span>試験・催しの名前</span><input id="title" style="width:20em" placeholder="例：冬の公開模試"></label>
+<label class="mf"><span>番号の呼び方</span><input id="label" value="受験番号" style="width:8em"></label></div>
+<h2>3. 作るもの</h2>
+<div class="row"><label><input type="checkbox" id="kAll" checked> 教室割の掲示（全教室の一覧）</label><label><input type="checkbox" id="kDoor" checked> 教室の入口の掲示（1教室1枚）</label><label><input type="checkbox" id="kTag" checked> 机の番号札</label><label><input type="checkbox" id="kCheck" checked> 受付・出欠の確認表</label></div>
+<div class="row">
+<label class="mf"><span>番号札の大きさ（切った後）</span><select id="size"><option value="2">2枚（210×148mm）</option><option value="4">4枚（105×148mm）</option><option value="8" selected>8枚（105×74mm）</option><option value="10">10枚（105×59mm）</option><option value="18">18枚（70×49mm）</option><option value="24">24枚（70×37mm）</option></select></label>
+<label class="mf"><span>番号札の並べ方</span><select id="order"><option value="stack">切って重ねると番号順</option><option value="page">ページごとに番号順</option></select></label>
+<label><input type="checkbox" id="showRoom" checked> 札に教室の名前を入れる</label><label><input type="checkbox" id="showTitle"> 札に試験の名前を入れる</label><label><input type="checkbox" id="cut" checked> 切り取り線を印刷する</label>
+</div>
+<p class="note">試験の名前と見た目の設定だけ、このブラウザに保存されます。</p>
+<p><button id="runBtn" class="big">まとめて作る</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="print1Btn" class="sub">1枚目だけ試し印刷</button><button id="printBtn">全部を印刷する</button><span class="note" id="count"></span></div>
+<p class="note noprint">印刷の設定は「用紙 A4・縦」「倍率 100%（実際のサイズ）」「余白 なし」、色を付けるときは「背景のグラフィック」をオンに。まず1枚目だけを普通紙に印刷して、大きさと位置を確かめてください。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=0;</script>
+<script src="common.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

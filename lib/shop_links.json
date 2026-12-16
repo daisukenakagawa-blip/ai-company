@@ -328,5 +328,20 @@
   "slug": "price-card",
   "amount": 500,
   "currency": "jpy"
+ },
+ "plink_1UnQPeKA1rNhuXonQooqbJlu": {
+  "slug": "hagaki-bunmen",
+  "amount": 500,
+  "currency": "jpy"
+ },
+ "plink_1UnQPfKA1rNhuXonyt0MIdvd": {
+  "slug": "oufuku-hagaki",
+  "amount": 980,
+  "currency": "jpy"
+ },
+ "plink_1UnQPfKA1rNhuXonaXsehV3S": {
+  "slug": "shiken-fuda",
+  "amount": 300,
+  "currency": "jpy"
  }
 }

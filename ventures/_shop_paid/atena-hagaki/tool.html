@@ -72,6 +72,7 @@ tr{cursor:pointer}tr.cur td{background:#ecfeff}tr.off td{color:#9ca3af}td.w,.wtx
 <label>郵便番号<br><input id="mZip" inputmode="numeric" placeholder="例：100-0001" style="width:100%"></label>
 <label>住所<br><input id="mAddr1" placeholder="例：東京都千代田区千代田1-1" style="width:100%"></label>
 <label>建物名・部屋番号<br><input id="mAddr2" placeholder="任意" style="width:100%"></label>
+<label>会社名<br><input id="mComp" placeholder="任意。会社だけの宛名は「御中」" style="width:100%"></label>
 <label>連名（家族の名前）<br><input id="mRenmei" placeholder="任意。例：花子、一郎" style="width:100%"></label>
 </div>
 <p class="row"><button id="mAdd">この宛先を足す</button><button class="sub" id="mSave">入力した宛先を CSV で保存</button><span class="note" id="mInfo"></span></p>
@@ -137,7 +138,7 @@ tr{cursor:pointer}tr.cur td{background:#ecfeff}tr.off td{color:#9ca3af}td.w,.wtx
 </div>
 </section>
 
-<p class="note">年が明けたら：届いた年賀状と、ここで使った住所録を照らし合わせて返事を出していない人を探し、お年玉くじの当選番号も一緒に調べられる <a href="../nenga-henshin/">年賀状の返信チェック</a>（別売り 300円・お試し版あり）もあります。</p>
+<p class="note">年が明けたら：届いた年賀状と、ここで使った住所録を照らし合わせて返事を出していない人を探し、お年玉くじの当選番号も一緒に調べられる <a href="../nenga-henshin/">年賀状の返信チェック</a>（別売り 300円・お試し版あり）もあります。寒中見舞いなどの裏面の文章は、宛先ごとの一言も入れられる <a href="../hagaki-bunmen/">はがきの文面印刷</a>（別売り 500円・お試し版あり）で作れます。</p>
 <p class="note">住所録はこのブラウザの中だけで処理し、どこにも送信しません。お問い合わせ・返金は <a href="../tokushoho.html">特定商取引法に基づく表記</a> の連絡先へ。</p>
 </main>
 <div id="printArea"></div>
