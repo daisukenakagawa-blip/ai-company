@@ -33,7 +33,7 @@ with sync_playwright() as p:
                     import pypdf
                     r = pypdf.PdfReader(io.BytesIO(g.pdf(prefer_css_page_size=True, print_background=True))); mb = r.pages[0].mediabox
                     check(t + "印刷のページ数", len(r.pages) == n, (len(r.pages), n)); check(t + "用紙の大きさ", abs(float(mb.width) - PAPER[0] * 72 / 25.4) < 3 and abs(float(mb.height) - PAPER[1] * 72 / 25.4) < 3, mb)
-                    g.emulate_media(media="print"); g.locator("#sheets .sheet").first.screenshot(path=str(out / f"{slug}-{page_name}-sheet.png")); g.emulate_media(media="screen")
+                    g.emulate_media(media="print"); g.locator("#sheets .sheet").first.screenshot(path=str(out / f"{slug}-{page_name}-sheet.png")); g.emulate_media(media="screen"); g.evaluate("dispatchEvent(new Event('resize'))")
             sw = g.evaluate("document.documentElement.scrollWidth"); check(t + "横スクロールなし", sw <= w, sw)
             check(t + "JS エラーなし", not errs, errs); check(t + "外部への通信なし", not ext, ext); c.close()
     b.close()

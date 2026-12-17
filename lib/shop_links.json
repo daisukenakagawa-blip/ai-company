@@ -343,5 +343,20 @@
   "slug": "shiken-fuda",
   "amount": 300,
   "currency": "jpy"
+ },
+ "plink_1UnmlnKA1rNhuXonJRiSHf11": {
+  "slug": "sekiji-hyou",
+  "amount": 980,
+  "currency": "jpy"
+ },
+ "plink_1UnmloKA1rNhuXoncerAedLA": {
+  "slug": "shiki-shidai",
+  "amount": 500,
+  "currency": "jpy"
+ },
+ "plink_1UnmloKA1rNhuXonbpFuELb8": {
+  "slug": "hikkoshi-label",
+  "amount": 300,
+  "currency": "jpy"
  }
 }

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>席次表を自分で作って印刷｜円卓・長テーブル、肩書きと敬称も自動で配置（披露宴・謝恩会）｜GENHAYL</title>
+<meta name="description" content="名簿（卓・氏名・肩書き）を貼り付けるだけで、披露宴・謝恩会・祝賀会の席次表を A4・B4・A3 で印刷。円卓と長テーブル、氏名の均等割り付け、家族の敬称、全員がそろう文字の大きさを自動で決めます。受付と会場に渡す備考つきの一覧も同じ名簿から。980円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "席次表の作成（披露宴・謝恩会・祝賀会）", "description": "名簿（卓・氏名・肩書き）を貼り付けるだけで、披露宴・謝恩会・祝賀会の席次表を A4・B4・A3 で印刷。円卓と長テーブル、氏名の均等割り付け、家族の敬称、全員がそろう文字の大きさを自動で決めます。受付と会場に渡す備考つきの一覧も同じ名簿から。980円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/sekiji-hyou/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "980", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/sekiji-hyou/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
+</head>
+<body>
+<main>
+<h1>席次表の作成（披露宴・謝恩会・祝賀会）</h1>
+<p>結婚披露宴・謝恩会・祝賀会・周年の宴会などの<b>席次表</b>を、名簿から作るツールです。卓・氏名・肩書きの表を貼り付けると、円卓や長テーブルの左右に名前を並べ、全員の文字の大きさがそろうように自動で割り付けます。席の変更は、名簿の行を直して作り直すだけです。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">980円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="https://buy.stripe.com/eVq7sM0qk6TNbQ8dEG1gs17">購入する（Stripe）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、作れるのは名簿の先頭12人までです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=sekiji-hyou">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="席次表の例。高砂の下に円卓が6つ並び、左右に肩書きと氏名が入っている" width="640" loading="lazy"></p>
+<p><img src="screenshot-list.png" alt="同じ名簿から作る、受付・会場の確認用の一覧の例。ふりがな順に、卓・席と料理の備考がつく" width="640" loading="lazy"></p>
+<p class="note">見本のデータで作った例です。名前・品名・金額は説明のための架空のものです。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>Word や Excel のテンプレートで席次表を作っているが、人数や肩書きが変わるたびに図形と文字の位置を直している</li>
+<li>肩書きの長い人がいて、1人だけ文字が小さくなったり、隣の卓にはみ出したりする</li>
+<li>席の変更が直前まで続き、受付の名簿や会場に渡す一覧と食い違いそう</li>
+<li>謝恩会・祝賀会・周年の宴会で、円卓の席の案内を人数分印刷したい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li><b>名簿から自動で配置</b>：Excel の表をコピーして貼り付けるか、CSV を読み込みます。見出し（卓・氏名・肩書き・敬称・ふりがな・備考）の順番は問いません</li>
+<li><b>円卓と長テーブル</b>：卓の並びは「A B」「C D E」のように前の列から自由に決められます。空きの場所（-）も作れます</li>
+<li><b>文字の大きさは自動</b>：いちばん人数の多い卓に合わせて、全員が同じ大きさでそろう最大の文字にします。氏名は5字分の幅に均等に割り付け、長い名前と長い肩書きだけを詰めます</li>
+<li><b>敬称</b>：「様」を自動で付け、父・母・兄弟姉妹・祖父母は付けない設定にできます。「くん」「ちゃん」「先生」や、付けない人も1人ずつ決められます</li>
+<li><b>間違いのお知らせ</b>：同じ氏名が2回ある、卓の書き忘れ、並べ方と名簿の食い違い、(株) などの略した書き方を知らせます</li>
+<li><b>受付・会場の一覧</b>：同じ名簿から、受付の確認欄・卓・席・備考（料理やアレルギー、介助など）のついた一覧を作ります。ふりがながあれば五十音順です</li>
+<li>A4・B4・A3 の横。明朝体とゴシック体、線の色、枠を選べます</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li><b>縦書き</b>の席次表、写真・イラスト・プロフィール・お料理の献立の面は作れません。席次表の面だけです</li>
+<li>円卓の周りを丸く囲む配置ではなく、卓の左右に名前を並べる形です</li>
+<li>席順を自動で決めることや、席次・肩書きの正しさの判断はしません。席の上座・下座や敬称の習慣は、地域や会場で違うことがあります。会場の担当の方にもお確かめください</li>
+<li>「髙」「﨑」などの字は、お使いのパソコンの書体にあるものだけ印刷できます</li>
+<li>会場によっては席次表の持ち込みに決まりや料金があります。先に会場にお確かめください</li>
+<li>人数が多いと A4 では文字が小さくなります（見本は6卓・26名）。B4 か A3 をお使いください</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>無料のテンプレートや無料のサイトでも作れますか？</th><td>はい。Word・Canva などの無料のテンプレートや、席を画面で動かして作る無料のサイトもあります。凝ったデザインや写真を入れたいときはそちらが向いています。このツールは、席や肩書きの変更を名簿の側だけで直せること、全員の文字の大きさがそろうこと、受付・会場の一覧が同じ名簿から出ることが違いです。</td></tr>
+<tr><th>家のプリンターは A4 までです</th><td>用紙で A3 や B4 を選び、印刷の画面で「PDF に保存」を選ぶと、その大きさの PDF になります。コンビニや印刷のお店で印刷できます。</td></tr>
+<tr><th>席札も作れますか？</th><td>席札は <a href="../nafuda/">名札・席札の一括印刷</a> で、同じ名簿（卓の列つき）から作れます。</td></tr>
+<tr><th>名簿は保存されますか？</th><td>保存しません。題と見た目の設定だけをブラウザに残します。</td></tr>
+<tr><th>入力した内容はどこかに送られますか？</th><td>送られません。作成・印刷は、すべてお使いのブラウザの中で行います。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（印刷はパソコンをおすすめします）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">四角い机・教室形式の席は <a href="../zaseki-hyou/">座席表の作成</a>、席札は <a href="../nafuda/">名札・席札の一括印刷</a>、会の進行は <a href="../shiki-shidai/">式次第の印刷</a>、招待の宛名は <a href="../fuutou-atena/">封筒の宛名印刷</a> があります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>

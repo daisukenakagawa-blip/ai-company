@@ -61,5 +61,6 @@
   };
   api.print = function (cls) { if (cls) document.body.classList.add(cls); window.print(); if (cls) setTimeout(function () { document.body.classList.remove(cls); }, 500); };
   if (typeof window !== "undefined" && typeof document !== "undefined") window.addEventListener("resize", function () { if (document.querySelector("#sheets .pv")) api.fitPreview(); });
+  if (typeof window !== "undefined" && typeof document !== "undefined") window.addEventListener("afterprint", function () { if (document.querySelector("#sheets .pv")) api.fitPreview(); });
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.GC = api;
 })(this);

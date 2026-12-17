@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>席次表の作成（披露宴・謝恩会・祝賀会）</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+.mincho .sheet{font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif CJK JP","Noto Serif JP","MS PMincho",serif}
+.gothic .sheet{font-family:"Hiragino Sans","Yu Gothic","YuGothic","Noto Sans CJK JP","Noto Sans JP","MS PGothic",sans-serif}
+.sheet{width:297mm;height:209.4mm;--c:#8a6d3b}
+.mp{position:absolute;inset:0;overflow:hidden}.mp>div{position:absolute;white-space:nowrap;line-height:1}
+.ln{left:0;right:0;text-align:center;display:flex;align-items:center;justify-content:center}.tt{letter-spacing:.08em}.sb,.ft{color:#444}
+.hd{border:.35mm solid var(--c);border-radius:2mm;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly}
+.tb{border:.4mm solid var(--c);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--c)}.tb.lg{border-radius:1.5mm}
+.tl{color:#333;display:flex;align-items:center}.nm{display:flex;align-items:center}.nm.r{justify-content:flex-end}
+.nj{display:inline-flex;justify-content:space-between}.nj i{font-style:normal}.nl{display:inline-block;text-align:left}.nl b{display:inline-block;font-weight:400;transform-origin:0 50%}.hn{display:inline-block;text-align:right}
+.fr{inset:4.5mm;border:.35mm solid var(--c)}.fr.double{outline:.2mm solid var(--c);outline-offset:-1.6mm}
+.fr.corner{border:0;background:linear-gradient(var(--c),var(--c)) 0 0/16mm .4mm,linear-gradient(var(--c),var(--c)) 0 0/.4mm 16mm,linear-gradient(var(--c),var(--c)) 100% 0/16mm .4mm,linear-gradient(var(--c),var(--c)) 100% 0/.4mm 16mm,linear-gradient(var(--c),var(--c)) 0 100%/16mm .4mm,linear-gradient(var(--c),var(--c)) 0 100%/.4mm 16mm,linear-gradient(var(--c),var(--c)) 100% 100%/16mm .4mm,linear-gradient(var(--c),var(--c)) 100% 100%/.4mm 16mm;background-repeat:no-repeat}
+.lp{position:absolute;left:0;top:0;width:297mm;height:209mm;padding:9mm 10mm;transform-origin:0 0;font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}.lt{font-size:4mm;margin-bottom:2mm;white-space:nowrap}
+.lg2{display:grid;grid-template-columns:1fr 1fr;gap:7mm;align-items:start}.lg2 table{border-collapse:collapse;width:100%;table-layout:fixed}.lg2 th,.lg2 td{border:.2mm solid #999;height:5.7mm;padding:0 1.2mm;white-space:nowrap;overflow:hidden;font-size:3.4mm;line-height:1.2;text-align:left}.lg2 th{background:#f1f3f5;font-size:3mm}
+.lg2 th:nth-child(1){width:9mm}.lg2 th:nth-child(2){width:44mm}.lg2 th:nth-child(3){width:19mm}.lg2 th:nth-child(4){width:9mm}.lg2 td:nth-child(1),.lg2 td:nth-child(4){text-align:center}
+</style>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>席次表の作成（披露宴・謝恩会・祝賀会）</h1>
+<p class="lead">名簿（卓・氏名・肩書き）を貼り付けると、円卓や長テーブルの<b>席次表</b>と、<b>受付・会場に渡す一覧</b>を作ります。入力はこのブラウザの中だけで処理し、送信しません。</p>
+
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 名簿（席の順に、1行に1人）</h2>
+<textarea id="people" rows="8" placeholder="卓,氏名,肩書き,敬称,備考 の順。Excel の表を見出しごとコピーして貼り付けることもできます（見出し：卓・氏名・肩書き・敬称・ふりがな・備考）&#10;例）A,例田 誠一,新郎上司 株式会社みほん商事／営業部 部長&#10;　　E,山田 正,新郎父"></textarea>
+<div class="row"><label class="mf"><span>ファイル（CSV・テキスト）から</span><input type="file" id="file" accept=".csv,.txt,.tsv,text/csv,text/plain"></label>
+<label><input type="checkbox" id="noFamily" checked> 父・母・兄弟姉妹・祖父母には敬称を付けない</label></div>
+<p class="note">敬称は、空なら「様」になります。「くん」「ちゃん」「先生」など別の敬称や、付けない人（「なし」）は、敬称の列に書いてください。肩書きの中の「／」で2行に分かれます。</p>
+<h2>2. 書くこと</h2>
+<div class="row"><label class="mf"><span>題</span><input id="title" style="width:24em" placeholder="例：山田家・佐藤家　結婚披露宴　御席表"></label>
+<label class="mf"><span>日付・会場など</span><input id="sub" style="width:18em"></label></div>
+<div class="row"><label class="mf"><span>前の席の呼び方</span><input id="head" value="高砂" style="width:8em" placeholder="高砂・ステージ・来賓席"></label>
+<label class="mf"><span>前の席の名前（無くてもかまいません）</span><input id="pair" style="width:18em" placeholder="例：新郎　太郎　　新婦　花子"></label></div>
+<label class="mf"><span>下に入れる一文（無くてもかまいません）</span><input id="foot" style="width:100%" value="ご芳名・お席順に誤りがございましたら、慶びの席に免じてお許しくださいますようお願い申し上げます"></label>
+<h2>3. 卓の並びと見た目</h2>
+<div class="row"><label class="mf" style="flex:1 1 16em"><span>卓の並べ方（空なら自動。前の列から1行ずつ）</span><textarea id="rows" rows="3" placeholder="例）&#10;A B&#10;C D E&#10;F G"></textarea></label>
+<label class="mf"><span>自動のとき、横に並べる卓</span><select id="per"><option value="0">おまかせ</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label></div>
+<div class="row"><label class="mf"><span>卓の形</span><select id="shape"><option value="round">円卓</option><option value="long">長テーブル</option></select></label>
+<label class="mf"><span>席の順（名簿の順に）</span><select id="order"><option value="lr">左右交互（1番が左上、2番が右上）</option><option value="side">左を上から、次に右を上から</option></select></label>
+<label class="mf"><span>用紙（横）</span><select id="paper"><option>A4</option><option>B4</option><option>A3</option></select></label>
+<label class="mf"><span>書体</span><select id="font"><option value="mincho">明朝体</option><option value="gothic">ゴシック体</option></select></label>
+<label class="mf"><span>線の色</span><input type="color" id="color" value="#8a6d3b" style="width:60px;height:32px"></label>
+<label class="mf"><span>枠</span><select id="frame"><option value="double">二重の線</option><option value="corner">四すみだけ</option><option value="none">なし</option></select></label></div>
+<div class="row"><label><input type="checkbox" id="kMap" checked> 席次表</label><label><input type="checkbox" id="kList" checked> 受付・会場の確認用の一覧（備考つき）</label></div>
+<p class="note">題・見た目の設定だけ、このブラウザに保存されます。名簿は保存しません。画面を閉じる前に、名簿は Excel などに残してください。</p>
+<p><button id="runBtn" class="big">席次表を作る</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="print1Btn" class="sub">1枚目だけ印刷する</button><button id="printBtn">全部を印刷する</button><span class="note" id="count"></span></div>
+<p class="note noprint">印刷の設定は、選んだ用紙（A4・B4・A3）の「横」、倍率「100%（実際のサイズ）」、余白「なし」、「背景のグラフィック」をオンに。家のプリンターが A4 までのときは、PDF に保存して、コンビニの印刷サービスやお店で A3・B4 に印刷できます。まず1枚目を普通紙に印刷して、名前の字と位置を確かめてください。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=0;</script>
+<script src="common.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

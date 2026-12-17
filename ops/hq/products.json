@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
- "updated": "2026-12-17",
- "count_selling": 69,
+ "updated": "2026-12-18",
+ "count_selling": 72,
  "products": [
   {
    "slug": "atena-hagaki",
@@ -16,10 +16,10 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 156,
-   "demo_views_14d": 41,
+   "views_14d": 161,
+   "demo_views_14d": 43,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 4,
+   "buy_clicks_14d": 5,
    "sales": {
     "orders": 4,
     "buyers": 2,
@@ -602,7 +602,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 0,
+   "views_14d": 2,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -736,6 +736,42 @@
    ],
    "inventory": "季節需要あり・そのまま販売可",
    "notes": ""
+  },
+  {
+   "slug": "hikkoshi-label",
+   "name": "引っ越しの箱ラベルと荷物の一覧",
+   "price_jpy": 300,
+   "payment_link": "plink_1UnmloKA1rNhuXonbpFuELb8",
+   "status": "販売中",
+   "developed": "2026-12-18",
+   "published": "2026-12-18",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "2026-12-17"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "2月",
+    "3月",
+    "4月"
+   ],
+   "sets": [
+    "新生活"
+   ],
+   "inventory": "",
+   "notes": "Ver.5.0 低コストの試作（48点）。判断 2027-02-28"
   },
   {
    "slug": "irisu-kansan",
@@ -973,7 +1009,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 4,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1338,7 +1374,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1846,6 +1882,46 @@
    "notes": ""
   },
   {
+   "slug": "sekiji-hyou",
+   "name": "席次表の作成（披露宴・謝恩会・祝賀会）",
+   "price_jpy": 980,
+   "payment_link": "plink_1UnmlnKA1rNhuXonJRiSHf11",
+   "status": "販売中",
+   "developed": "2026-12-18",
+   "published": "2026-12-18",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "2026-12-17"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "3月",
+    "4月",
+    "5月",
+    "6月",
+    "10月",
+    "11月"
+   ],
+   "sets": [
+    "イベント・行事",
+    "結婚式準備"
+   ],
+   "inventory": "",
+   "notes": "Ver.5.0 低コストの試作（48点）。判断 2027-02-28"
+  },
+  {
    "slug": "shift-tenken",
    "name": "シフト表の集計と点検",
    "price_jpy": 500,
@@ -1910,6 +1986,44 @@
    ],
    "sets": [
     "教室・スクール運営",
+    "イベント・行事"
+   ],
+   "inventory": "",
+   "notes": "Ver.5.0 低コストの試作（48点）。判断 2027-02-28"
+  },
+  {
+   "slug": "shiki-shidai",
+   "name": "式次第の印刷（壁の掲示・配布・めくり・進行表）",
+   "price_jpy": 500,
+   "payment_link": "plink_1UnmloKA1rNhuXoncerAedLA",
+   "status": "販売中",
+   "developed": "2026-12-18",
+   "published": "2026-12-18",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "2026-12-17"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "2月",
+    "3月",
+    "4月",
+    "5月"
+   ],
+   "sets": [
+    "学校・教室",
     "イベント・行事"
    ],
    "inventory": "",
