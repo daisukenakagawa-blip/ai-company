@@ -533,25 +533,25 @@
   },
   {
    "date": "2026-12-17",
-   "pv": 4,
-   "entries": 4,
-   "buy": 0,
+   "pv": 11,
+   "entries": 9,
+   "buy": 1,
    "demo_use": 0,
    "owner": 0,
    "capped": false
   }
  ],
  "total": {
-  "pv": 448,
-  "entries": 286,
-  "buy": 4,
+  "pv": 455,
+  "entries": 291,
+  "buy": 5,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 156,
+  "/atena-hagaki/": 161,
   "/": 110,
-  "/atena-hagaki/demo.html": 41,
+  "/atena-hagaki/demo.html": 43,
   "/atena-hagaki/tool.html": 8,
   "/warikan-keisha/": 5,
   "/kibou-kyuu/": 4,
@@ -611,8 +611,8 @@
   "/nenga-henshin/": 1
  },
  "sources": {
-  "（直接・不明）": 188,
-  "ref:msstore": 72,
+  "（直接・不明）": 191,
+  "ref:msstore": 74,
   "ref:x": 12,
   "www.google.com": 8,
   "www.google.co.jp": 2,
@@ -621,7 +621,7 @@
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
  },
  "countries": {
-  "JP": 141,
+  "JP": 146,
   "US": 76,
   "FI": 15,
   "PL": 13,
@@ -643,7 +643,7 @@
   "SE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 147,
+  "/atena-hagaki/": 152,
   "/": 102,
   "/warikan-keisha/": 4,
   "/kaikei-houkoku/": 3,
@@ -676,8 +676,8 @@
   "/renban-ticket/": 1
  },
  "source_country": {
-  "ref:msstore JP": 38,
-  "（直接・不明） JP": 31,
+  "ref:msstore JP": 40,
+  "（直接・不明） JP": 34,
   "（直接・不明） US": 17,
   "ref:x US": 6,
   "buy.stripe.com JP": 2,
@@ -692,12 +692,12 @@
   "（直接・不明） DE": 1
  },
  "events": {
-  "buy /atena-hagaki/": 4
+  "buy /atena-hagaki/": 5
  },
  "buy_sources": {
-  "msstore /atena-hagaki/": 4
+  "msstore /atena-hagaki/": 5
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-17T03:15:27+00:00",
+ "saved_at": "2026-12-17T08:54:56+00:00",
  "trigger": "schedule"
 }
