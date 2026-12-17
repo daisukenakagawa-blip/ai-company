@@ -759,7 +759,7 @@
     "revenue_jpy": 0,
     "fees_jpy": 0,
     "refunds_jpy": 0,
-    "as_of": "2026-12-17"
+    "as_of": "2026-12-18"
    },
    "grade": "未検証",
    "seasons": [
@@ -771,7 +771,7 @@
     "新生活"
    ],
    "inventory": "",
-   "notes": "Ver.5.0 低コストの試作（48点）。判断 2027-02-28"
+   "notes": "Ver.5.0 低コストの試作（48点）。判断 2027-04-30"
   },
   {
    "slug": "irisu-kansan",
@@ -1903,7 +1903,7 @@
     "revenue_jpy": 0,
     "fees_jpy": 0,
     "refunds_jpy": 0,
-    "as_of": "2026-12-17"
+    "as_of": "2026-12-18"
    },
    "grade": "未検証",
    "seasons": [
@@ -1919,7 +1919,7 @@
     "結婚式準備"
    ],
    "inventory": "",
-   "notes": "Ver.5.0 低コストの試作（48点）。判断 2027-02-28"
+   "notes": "Ver.5.0（62点）。外注は1部312〜709円の有料需要。判断 2027-06-30"
   },
   {
    "slug": "shift-tenken",
@@ -2013,7 +2013,7 @@
     "revenue_jpy": 0,
     "fees_jpy": 0,
     "refunds_jpy": 0,
-    "as_of": "2026-12-17"
+    "as_of": "2026-12-18"
    },
    "grade": "未検証",
    "seasons": [
@@ -2027,7 +2027,7 @@
     "イベント・行事"
    ],
    "inventory": "",
-   "notes": "Ver.5.0 低コストの試作（48点）。判断 2027-02-28"
+   "notes": "Ver.5.0 低コストの試作（58点）。判断 2027-05-31"
   },
   {
    "slug": "shimei-bunkatsu",

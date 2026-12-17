@@ -13,3 +13,6 @@
 {"id": "prod-hagaki-bunmen", "date": "2026-12-17", "division": "d2", "name": "はがきの文面印刷（寒中見舞い・挨拶状）（500円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
 {"id": "prod-oufuku-hagaki", "date": "2026-12-17", "division": "d2", "name": "往復はがきの印刷（案内状・出欠の返信・宛名）（980円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
 {"id": "prod-shiken-fuda", "date": "2026-12-17", "division": "d2", "name": "試験会場の番号札と教室割の掲示（300円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
+{"id": "prod-sekiji-hyou", "date": "2026-12-18", "division": "d2", "name": "席次表の作成（980円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
+{"id": "prod-shiki-shidai", "date": "2026-12-18", "division": "d2", "name": "式次第の印刷（500円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
+{"id": "prod-hikkoshi-label", "date": "2026-12-18", "division": "d2", "name": "引っ越しの箱ラベルと荷物の一覧（300円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
