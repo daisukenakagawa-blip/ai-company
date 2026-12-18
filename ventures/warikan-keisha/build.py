@@ -39,7 +39,8 @@ BODY = """<main>
 <div>
 <h2>参加者 <span class="note" id="count"></span></h2>
 <textarea id="people" rows="10" placeholder="1行に1人。「名前,区分」または名前だけ（区分は一番上の区分）&#10;例）山田,上司・先輩&#10;例）鈴木"></textarea>
-<p class="note">Excel の名簿から「名前」「区分」の2列をコピーして貼り付けられます。</p>
+<div class="row"><label class="mf"><span>名簿のファイル（CSV・テキスト）から</span><input type="file" id="pfile" accept=".csv,.txt,.tsv,text/csv,text/plain"></label></div>
+<p class="note">Excel の名簿から「名前」「区分」の2列をコピーして貼り付けるか、CSV を読み込めます（1行目が「名前」「氏名」の見出しなら飛ばします）。</p>
 </div>
 <div>
 <h2>区分と倍率</h2>

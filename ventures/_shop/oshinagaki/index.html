@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>お品書き・壁に貼るメニューの短冊を縦書きで印刷｜品名と値段の一覧から（居酒屋・食堂・模擬店・屋台）｜GENHAYL</title>
+<meta name="description" content="品名と値段の一覧を貼り付けるだけで、壁に貼るメニューの短冊（A4 に2〜4本）、縦書きのお品書き、横書きの卓上メニューをまとめて印刷。値段は漢数字にも、税抜から税込の計算（10%・8%、端数処理を選択）にも対応。見出しで分類、ひとことの添え書き。500円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "お品書き・メニューの短冊を印刷（縦書き・値段つき）", "description": "品名と値段の一覧を貼り付けるだけで、壁に貼るメニューの短冊（A4 に2〜4本）、縦書きのお品書き、横書きの卓上メニューをまとめて印刷。値段は漢数字にも、税抜から税込の計算（10%・8%、端数処理を選択）にも対応。見出しで分類、ひとことの添え書き。500円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/oshinagaki/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "500", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/oshinagaki/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
+</head>
+<body>
+<main>
+<h1>お品書き・メニューの短冊を印刷（縦書き・値段つき）</h1>
+<p>品名と値段の一覧から、居酒屋・食堂・喫茶店の<b>壁に貼るメニューの短冊</b>と、<b>縦書きのお品書き</b>、<b>横書きの卓上メニュー</b>を A4 でまとめて印刷するツールです。値段を変えたときは一覧を直して印刷し直すだけで、全部の紙がそろいます。文化祭の模擬店・お祭りの屋台・バザーにも使えます。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">500円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="https://buy.stripe.com/8x24gAeha5PJg6o6ce1gs1b">購入する（Stripe）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、作れるのは最初の5品までです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=oshinagaki">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="壁に貼るメニューの短冊の例。縦書きの品名と漢数字の値段" width="640" loading="lazy"></p>
+<p><img src="screenshot-list.png" alt="同じ一覧から作る縦書きのお品書きの例" width="640" loading="lazy"></p>
+<p><img src="screenshot-menu.png" alt="同じ一覧から作る横書きの卓上メニューの例。見出しと点線つき" width="640" loading="lazy"></p>
+<p class="note">見本のデータで作った例です。名前・品名・金額は説明のための架空のものです。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>値上げや季節の入れ替えのたびに、短冊やメニューを手書きし直している</li>
+<li>壁の短冊・お品書き・卓上メニューで、値段が食い違ってしまう</li>
+<li>税抜の値段表から、税込の値段を計算して書き直すのが手間</li>
+<li>文化祭の模擬店・お祭りの屋台で、見やすい品書きをすぐに用意したい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li><b>短冊</b>：A4 に2・3・4本。品名は縦書きで、長い品名は2列に分け、文字の大きさは短冊の幅に合わせて自動。値段は下にまとめ、ひとこと（「おすすめ」「二個」など）を小さく添えます</li>
+<li><b>縦書きのお品書き</b>：右から題・見出し・品名と値段を並べます。品数が多いときは次のページへ</li>
+<li><b>横書きの卓上メニュー</b>：見出しごとに、品名と値段を点線でつなぎます。品数に合わせて文字の大きさと1段・2段を自動で決めます</li>
+<li><b>値段</b>：漢数字（七百八十円）か数字。税抜の値段から税込（10%・8%）に直す計算と、端数の処理（切り捨て・四捨五入・切り上げ）。「時価」などの文字もそのまま出せます</li>
+<li>書体（明朝・教科書体・ゴシック）、値段を赤で、枠の線、店の名前</li>
+<li>Excel の一覧を貼り付けるか、CSV を読み込めます</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>写真・イラスト・ロゴは入れられません。文字だけの品書きです</li>
+<li>筆で書いたような書体は入っていません（お使いのパソコンの明朝体・教科書体・ゴシック体で印刷します。教科書体が無いパソコンでは明朝体になります）</li>
+<li>木札・ラミネートなどの加工はできません。紙に印刷して、必要ならラミネートしてください</li>
+<li>軽減税率（持ち帰り 8%・店内 10%）の両方の値段を1枚に並べる表示には対応していません。どちらかの率で作ってください</li>
+<li>税込の表示のしかた（総額表示）の決まりは、お店の責任でご確認ください</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>無料のテンプレートとの違いは？</th><td>1品ずつ文字を打ち込んで大きさを調整する代わりに、一覧から全部の短冊・お品書き・卓上メニューを同じ値段で作れる点です。品数が少なく、変更もめったに無いなら、無料のテンプレートで十分です。</td></tr>
+<tr><th>短冊の大きさは？</th><td>A4 の縦の長さ（29.7cm）で、幅は 3本なら 7cm、4本なら約 5.2cm、2本なら 10.5cm です。もっと大きな短冊は、A3 の用紙に拡大して印刷してください。</td></tr>
+<tr><th>スマートフォンだけで使えますか？</th><td>作成と確認はできます。印刷は、倍率 100% を選べるパソコンをおすすめします。</td></tr>
+<tr><th>入力した内容はどこかに送られますか？</th><td>送られません。作成・印刷は、すべてお使いのブラウザの中で行います。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（印刷はパソコンをおすすめします）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">店頭の値札は <a href="../price-card/">プライスカード（値札）の印刷</a>、食券・引換券は <a href="../renban-ticket/">連番つき抽選券・食券の印刷</a>、店の休みの案内は <a href="../eigyo-calendar/">営業日カレンダー</a> があります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>

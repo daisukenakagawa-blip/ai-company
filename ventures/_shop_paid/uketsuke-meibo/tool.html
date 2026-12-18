@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>受付名簿を五十音で窓口に分ける（案内札・受付表・集計）</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+.sg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;text-align:center}
+.st{position:absolute;top:24mm;left:15mm;right:15mm;white-space:nowrap;color:#333}.sn{font-size:22mm;font-weight:700;background:#0f766e;color:#fff;padding:3mm 12mm;border-radius:4mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sl{font-weight:800;margin:14mm 0 6mm;white-space:nowrap;line-height:1.1}.ss{font-size:8mm;color:#333}
+.ls{position:absolute;inset:0;padding:11mm 12mm;font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}.lh{font-size:4.4mm;margin-bottom:2.5mm;white-space:nowrap;overflow:hidden;display:flex;gap:2mm}.lh .tl{color:#333;align-self:center}.lh .pg{margin-left:auto;font-size:3.4mm;color:#555}
+.ls table{border-collapse:collapse;width:100%;table-layout:fixed}.ls th,.ls td{border:.2mm solid #777;height:8.2mm;padding:0 1.3mm;font-size:3.4mm;line-height:1.15;white-space:nowrap;overflow:hidden;text-align:left}.ls th{background:#eef2f1;height:7mm;font-size:2.8mm;text-align:center}
+.t th:nth-child(1){width:10mm}.t th:nth-child(2){width:47mm}.t th:nth-child(3){width:41mm}.t.k th:nth-child(4){width:18mm}
+.t td:nth-child(1){text-align:right;color:#555}.t th:nth-last-child(-n+3):not(:last-child){width:11mm}.t.f th:nth-last-child(-n+3):not(:last-child){width:11mm}.t td:nth-last-child(2),.t.f td:nth-last-child(3){text-align:center}
+.t.f.k th:nth-child(5),.t.f:not(.k) th:nth-child(4){width:17mm}.t.f.k td:nth-child(5),.t.f:not(.k) td:nth-child(4){text-align:right}
+.lf{margin-top:3mm;font-size:3.6mm;white-space:nowrap}
+.sm td{height:11mm;font-size:4.2mm}.sm .tt td{font-weight:700;background:#f7f7f5}.sn2{font-size:3.4mm;color:#444;margin-top:4mm}
+.al{columns:4;column-gap:3mm;font-size:3.4mm}.ai{display:flex;align-items:baseline;gap:1.4mm;height:5.6mm;white-space:nowrap;overflow:hidden;break-inside:avoid;border-bottom:.1mm solid #ddd}.ai b{display:inline-block;width:5mm;text-align:center;background:#0f766e;color:#fff;border-radius:.8mm;font-size:3mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}.ai .ak{color:#666}
+</style>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>受付名簿を五十音で窓口に分ける（案内札・受付表・集計）</h1>
+<p class="lead">名簿（氏名・ふりがな）から、<b>五十音で人数がそろうように受付の窓口を分け</b>、<b>案内札・受付表・集計表</b>をまとめて作ります。入力はこのブラウザの中だけで処理し、送信しません。</p>
+
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 名簿</h2>
+<textarea id="list" rows="9" placeholder="1行に1人。氏名,ふりがな,区分,会費 の順。区分と会費は無くてもかまいません&#10;例）山田 太郎,やまだ たろう,会員,5000&#10;Excel の表をそのまま貼り付けても読めます"></textarea>
+<div class="row"><label class="mf"><span>ファイル（CSV・テキスト）から</span><input type="file" id="file" accept=".csv,.txt,.tsv,text/csv,text/plain"></label>
+<label class="mf"><span>会の名前（札・表の上に）</span><input id="title" style="width:16em" placeholder="例：〇〇会 新年会"></label>
+<label class="mf"><span>会費（名簿に無い人の分）</span><input id="fee" style="width:7em" inputmode="numeric" placeholder="例：5000"></label></div>
+<h2>2. 窓口の分け方</h2>
+<div class="row"><label class="mf"><span>窓口の数</span><select id="n"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></label>
+<label class="mf"><span>分け方</span><select id="mode"><option value="auto">おまかせ（人数がそろう方）</option><option value="row">行の単位（あ・か行）</option><option value="char">字の単位（あ〜し）</option></select></label>
+<label class="mf"><span>窓口の呼び方</span><select id="dname"><option value="abc">A・B・C</option><option value="num">1・2・3</option></select></label>
+<label class="mf"><span>別の窓口にする区分（無くてもかまいません）</span><input id="sep" style="width:8em" placeholder="例：来賓"></label></div>
+<h2>3. 作るもの</h2>
+<div class="row"><label><input type="checkbox" id="kSign" checked> 窓口の案内札</label><label><input type="checkbox" id="kSheet" checked> 窓口ごとの受付表</label><label class="mf"><span>受付表の最後の空いた行</span><input id="spare" value="5" style="width:5em" inputmode="numeric"></label><label><input type="checkbox" id="kSum" checked> 集計表</label><label><input type="checkbox" id="kAll" checked> 全員の一覧（どの窓口かを引く）</label></div>
+<p class="note">会の名前と見た目の設定だけ、このブラウザに保存されます。名簿は保存しません。</p>
+<p><button id="runBtn" class="big">受付の表を作る</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="print1Btn" class="sub">1枚目だけ試し印刷</button><button id="printBtn">全部を印刷する</button><span class="note" id="count"></span></div>
+<p class="note noprint">印刷の設定は「用紙 A4・縦」「倍率 100%（実際のサイズ）」「余白 なし」、色を付けるときは「背景のグラフィック」をオンに。まず1枚目だけを普通紙に印刷して、大きさと位置を確かめてください。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=0;</script>
+<script src="common.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

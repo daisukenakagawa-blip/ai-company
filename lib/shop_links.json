@@ -358,5 +358,20 @@
   "slug": "hikkoshi-label",
   "amount": 300,
   "currency": "jpy"
+ },
+ "plink_1Uo9O9KA1rNhuXonModcG7s1": {
+  "slug": "oudanmaku",
+  "amount": 500,
+  "currency": "jpy"
+ },
+ "plink_1Uo9OAKA1rNhuXonbqPNHaBR": {
+  "slug": "oshinagaki",
+  "amount": 500,
+  "currency": "jpy"
+ },
+ "plink_1Uo9OBKA1rNhuXon2jyAEu1V": {
+  "slug": "uketsuke-meibo",
+  "amount": 500,
+  "currency": "jpy"
  }
 }

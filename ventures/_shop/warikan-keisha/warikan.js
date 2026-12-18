@@ -20,8 +20,9 @@
   // 参加者：1行に「名前,区分」「名前　区分」または名前だけ（区分は先頭の区分）
   function parsePeople(text, groups) {
     var names = groups.map(function (g) { return g.name; }), out = [], unknown = [];
-    String(text || "").split(/\r?\n/).forEach(function (line) {
+    String(text || "").replace(/^\ufeff/, "").split(/\r?\n/).forEach(function (line) {
       var raw = nfkc(line).trim(); if (!raw) return;
+      if (!out.length && !unknown.length && /^(名前|氏名|お名前|参加者|参加者名)\s*([,\t，]|$)/.test(raw)) return;   // CSV の見出しの行（2026-12-19）
       var name = raw, g = "";
       var cols = raw.split(/\s*[,\t，]\s*/).filter(Boolean);
       if (cols.length >= 2) { name = cols[0]; g = cols[1]; }

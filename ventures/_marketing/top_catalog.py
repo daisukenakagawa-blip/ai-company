@@ -5,16 +5,16 @@ import re, pathlib
 P = pathlib.Path(__file__).resolve().parents[1] / "_shop/index.html"
 CAT = {
  "はがき・宛名": "atena-hagaki hagaki-bunmen oufuku-hagaki nenga-henshin fuutou-atena atena-label soufujou",
- "行事・式典": "sekiji-hyou shiki-shidai shoujou nafuda zaseki-hyou shiken-fuda renban-ticket happyokai-program warikan-keisha koden-chou taisen-hyou han-wake nenkan-gyouji mendan-wariate",
- "学校・教室・塾": "onamae-seal shiken-fuda lesson-jikanwari koushu-nittei lesson-kaisu gessha-seikyu happyokai-program furikae-nokori kiroku-best kaihi-nounyu shusseki-ritsu zaiseki-suii shoujou mendan-wariate dankai-hyouka",
- "町内会・団体": "oufuku-hagaki haifu-busuu kaikei-houkoku nenkan-gyouji kaihi-nounyu renban-ticket touban shiki-shidai",
+ "行事・式典": "oudanmaku uketsuke-meibo sekiji-hyou shiki-shidai shoujou nafuda zaseki-hyou shiken-fuda renban-ticket happyokai-program warikan-keisha koden-chou taisen-hyou han-wake nenkan-gyouji mendan-wariate",
+ "学校・教室・塾": "oudanmaku onamae-seal shiken-fuda lesson-jikanwari koushu-nittei lesson-kaisu gessha-seikyu happyokai-program furikae-nokori kiroku-best kaihi-nounyu shusseki-ritsu zaiseki-suii shoujou mendan-wariate dankai-hyouka",
+ "町内会・団体": "uketsuke-meibo oufuku-hagaki haifu-busuu kaikei-houkoku nenkan-gyouji kaihi-nounyu renban-ticket touban shiki-shidai",
  "仕事・勤務": "kibou-kyuu shift-tenken jikantai-ninzu jikan-goukei eigyoubi eigyo-calendar soufujou fukusu-sentaku yoyaku-kasanari touban hikkoshi-label dankai-hyouka",
- "お店・受注・在庫": "price-card juchu-jikan irisu-kansan kakaku-kaitei pikkingu nyuka-kenpin buhin-keisan kigen-ichiran hacchu-sho code-kensa tanaoroshi",
+ "お店・受注・在庫": "oshinagaki price-card juchu-jikan irisu-kansan kakaku-kaitei pikkingu nyuka-kenpin buhin-keisan kigen-ichiran hacchu-sho code-kensa tanaoroshi",
  "暮らし": "hikkoshi-label onamae-seal meisai-shukei warikan-keisha nenga-henshin koden-chou atena-hagaki",
  "名簿・CSV の整理": "meibo-choufuku jusho-bunkatsu shimei-bunkatsu renrakusaki mail-tenken csv-seikei csv-sabun csv-ketsugo csv-bunkatsu csv-tenken mojicode-henkan bangou-fukugen tate-yoko json-csv retsu-soroe renban-check",
 }
 # 検索で見つかるようにする別の言い方（商品の機能と合うものだけ）
-WORD = {"shoujou": "卒業 表彰 免状 認定証", "sekiji-hyou": "結婚 宴会 卒業 円卓 座席", "nafuda": "結婚 席札 ネームプレート 宴会", "onamae-seal": "名前シール 入学 新学期 記名", "kaikei-houkoku": "決算 総会", "fuutou-atena": "招待状 長3 角2", "atena-hagaki": "年賀状 喪中 寒中見舞い", "hikkoshi-label": "引越 荷物 移転 段ボール", "shiki-shidai": "プログラム 看板 入社式", "warikan-keisha": "幹事 飲み会 宴会", "meisai-shukei": "家計簿 確定申告", "soufujou": "添え状 送り状", "renban-ticket": "チケット くじ 整理券", "price-card": "値札 ポップ", "touban": "当番表 掃除", "koden-chou": "葬儀 香典返し"}
+WORD = {"shoujou": "卒業 表彰 免状 認定証", "sekiji-hyou": "結婚 宴会 卒業 円卓 座席", "nafuda": "結婚 席札 ネームプレート 宴会", "onamae-seal": "名前シール 入学 新学期 記名", "kaikei-houkoku": "決算 総会", "fuutou-atena": "招待状 長3 角2", "atena-hagaki": "年賀状 喪中 寒中見舞い", "hikkoshi-label": "引越 荷物 移転 段ボール", "shiki-shidai": "プログラム 看板 入社式", "warikan-keisha": "幹事 飲み会 宴会", "meisai-shukei": "家計簿 確定申告", "soufujou": "添え状 送り状", "renban-ticket": "チケット くじ 整理券", "price-card": "値札 ポップ", "touban": "当番表 掃除", "oudanmaku": "看板 ポスター 応援 歓迎 卒業 大きな文字 拡大", "oshinagaki": "メニュー 品書き 居酒屋 飲食店 文化祭 屋台 値段表", "uketsuke-meibo": "受付 五十音 総会 新年会 同窓会 芳名 名簿", "koden-chou": "葬儀 香典返し"}
 of = {}
 for i, (c, ss) in enumerate(CAT.items()):
     for s in ss.split(): of.setdefault(s, []).append(str(i))

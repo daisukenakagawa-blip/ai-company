@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>受付名簿を五十音順に並べて窓口ごとに分ける｜案内札・チェック欄つき受付表・会費の集計（総会・新年会・同窓会）｜GENHAYL</title>
+<meta name="description" content="参加者の名簿（氏名・ふりがな）を貼り付けるだけで、五十音順に並べ、人数がそろうように受付の窓口（「あ・か行」「あ〜し」など）に分けます。窓口の案内札、受付と会費受領のチェック欄つきの受付表、集計表、どの窓口かを引く全員の一覧を A4 で印刷。来賓は別の窓口に。500円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "受付名簿を五十音で窓口に分ける（案内札・受付表・集計）", "description": "参加者の名簿（氏名・ふりがな）を貼り付けるだけで、五十音順に並べ、人数がそろうように受付の窓口（「あ・か行」「あ〜し」など）に分けます。窓口の案内札、受付と会費受領のチェック欄つきの受付表、集計表、どの窓口かを引く全員の一覧を A4 で印刷。来賓は別の窓口に。500円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/uketsuke-meibo/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "500", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/uketsuke-meibo/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
+</head>
+<body>
+<main>
+<h1>受付名簿を五十音で窓口に分ける（案内札・受付表・集計）</h1>
+<p>総会・新年会・同窓会・説明会・式典の<b>受付</b>の準備をするツールです。参加者の名簿（氏名とふりがな）を貼り付けると、五十音順に並べ、<b>人数がそろうように受付の窓口を分け</b>、窓口の前に出す<b>案内札</b>、受付と会費受領のチェック欄がついた<b>受付表</b>、<b>集計表</b>を A4 でまとめて印刷します。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">500円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="https://buy.stripe.com/eVq00k4GA91V6vO3021gs1c">購入する（Stripe）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、作れるのは名簿の最初の10人分までです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=uketsuke-meibo">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="窓口ごとの受付表の例。五十音順で、受付と会費受領のチェック欄つき" width="640" loading="lazy"></p>
+<p><img src="screenshot-sign.png" alt="窓口の前に出す案内札の例" width="640" loading="lazy"></p>
+<p><img src="screenshot-sum.png" alt="集計表の例。窓口ごとの予定の人数と会費" width="640" loading="lazy"></p>
+<p class="note">見本のデータで作った例です。名前・品名・金額は説明のための架空のものです。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>参加者が多く、受付を2〜6か所に分けたいが、「あ〜か行」で分けると窓口の人数が偏ってしまう</li>
+<li>名簿を五十音順に並べ直し、窓口ごとに印刷する作業を毎回手でしている</li>
+<li>会費を受け取ったかどうかを、窓口ごとにチェックして最後に合計したい</li>
+<li>来賓だけ別の窓口にしたい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li><b>五十音順に並べる</b>：ふりがなの順（濁点・カタカナ・半角も同じに扱う）。ふりがなの無い人は最後の窓口の後ろへ</li>
+<li><b>窓口の分け方</b>：窓口の数（1〜6）に合わせて、いちばん人数の多い窓口ができるだけ少なくなるように分けます。「あ・か行」の行の単位、「あ〜し」の字の単位、人数がそろう方を自動で選ぶ設定。札の範囲は名簿にいない字も含めてつながるので、当日来た人も迷いません</li>
+<li><b>区分で別の窓口</b>：「来賓」など、指定した区分の人だけ別の窓口にできます</li>
+<li><b>案内札</b>：「受付 A」と「あ〜しの方」を大きく</li>
+<li><b>受付表</b>：番号・氏名・ふりがな・区分・会費と、受付・会費受領のチェック欄、メモ欄。最後に当日の飛び入り用の空いた行と、予定の人数・会費の合計</li>
+<li><b>集計表</b>と、<b>全員の一覧</b>（五十音順で、どの窓口かが分かる表。案内係用）</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>漢字の氏名から読み（ふりがな）を自動で付けることはできません。ふりがなの列がある名簿を使ってください（ふりがなが無い名簿は、名簿の順に人数で分けます）</li>
+<li>受付をその場でパソコン・スマートフォンに入力して集計する道具ではありません。紙の受付表を作る道具です</li>
+<li>QR コードでの受付・メールでの案内の送信はできません</li>
+<li>同じ人が名簿に2回入っているかどうかは調べません（<a href="../meibo-choufuku/">名簿の重複チェック</a> をお使いください）</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>「あ〜か行」で分けるのと何が違いますか？</th><td>名字の読みは「さ行」「た行」などに偏りがあるため、行で決めて分けると窓口の人数に差が出ます。このツールは名簿の実際の人数を数えて、窓口の人数がそろう区切りを選びます。</td></tr>
+<tr><th>ふりがながカタカナでも大丈夫ですか？</th><td>大丈夫です。カタカナ・ひらがな・半角カナのどれでも同じ順に並べます。</td></tr>
+<tr><th>スマートフォンだけで使えますか？</th><td>作成と確認はできます。印刷は、倍率 100% を選べるパソコンをおすすめします。</td></tr>
+<tr><th>入力した内容はどこかに送られますか？</th><td>送られません。作成・印刷は、すべてお使いのブラウザの中で行います。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（印刷はパソコンをおすすめします）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">名札・席札は <a href="../nafuda/">名札・席札の印刷</a>、席の割り当ては <a href="../zaseki-hyou/">座席表の作成</a>、会の案内と出欠は <a href="../oufuku-hagaki/">往復はがきの印刷</a>、名簿の重複は <a href="../meibo-choufuku/">名簿の重複チェック</a> があります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>

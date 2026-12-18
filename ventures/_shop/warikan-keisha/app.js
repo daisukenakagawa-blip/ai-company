@@ -64,6 +64,11 @@
 
   $("groups").value = load() || W.DEFAULT_GROUPS;
   ["groups", "people"].forEach(function (id) { $(id).addEventListener("input", refreshAdjust); });
+  // 名簿のファイルを読む（UTF-8 か Shift_JIS。ファイルは送信しない）
+  $("pfile").addEventListener("change", function (e) {
+    var f = e.target.files[0]; if (!f) return;
+    f.arrayBuffer().then(function (b) { var s; try { s = new TextDecoder("utf-8", { fatal: true }).decode(b); } catch (x) { try { s = new TextDecoder("shift_jis").decode(b); } catch (y) { s = new TextDecoder().decode(b); } } $("people").value = s.replace(/^\ufeff/, ""); refreshAdjust(); });
+  });
   $("sampleBtn").addEventListener("click", function () {
     $("title").value = "新年会"; $("total").value = "52,000"; $("unit").value = "100"; $("mode").value = "up";
     $("people").value = "山田,上司・先輩\n佐藤,上司・先輩\n鈴木\n高橋\n田中,お酒を飲まない\n伊藤\n渡辺,途中参加\n中村,幹事";
