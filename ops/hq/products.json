@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
- "updated": "2026-12-18",
- "count_selling": 72,
+ "updated": "2026-12-19",
+ "count_selling": 75,
  "products": [
   {
    "slug": "atena-hagaki",
@@ -16,10 +16,10 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 161,
-   "demo_views_14d": 43,
+   "views_14d": 0,
+   "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 5,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 4,
     "buyers": 2,
@@ -52,10 +52,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -87,10 +87,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -119,10 +119,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -151,10 +151,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -183,10 +183,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 4,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -215,10 +215,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -247,10 +247,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -279,10 +279,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -311,10 +311,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -346,7 +346,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -375,10 +375,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 4,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -408,10 +408,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -438,10 +438,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 4,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -470,10 +470,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 4,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -502,10 +502,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 4,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -538,10 +538,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -570,10 +570,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -602,10 +602,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -646,7 +646,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -681,7 +681,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -713,10 +713,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -752,7 +752,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -785,10 +785,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -820,7 +820,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -852,7 +852,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -881,10 +881,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -913,10 +913,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -945,10 +945,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -980,7 +980,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1009,10 +1009,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 4,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1048,7 +1048,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1080,10 +1080,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 4,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1115,7 +1115,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1144,10 +1144,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1179,7 +1179,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1210,10 +1210,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 4,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1246,10 +1246,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1278,10 +1278,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1313,7 +1313,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1342,10 +1342,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1377,7 +1377,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1413,7 +1413,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1442,10 +1442,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1474,10 +1474,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1511,10 +1511,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1549,7 +1549,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1586,7 +1586,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1618,7 +1618,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1641,6 +1641,78 @@
    "notes": "Ver.5.0（66点）。印刷済みのお名前シールに実在の有料需要"
   },
   {
+   "slug": "oshinagaki",
+   "name": "お品書き・メニューの短冊を印刷（縦書き・値段つき）",
+   "price_jpy": 500,
+   "payment_link": "plink_1Uo9OAKA1rNhuXonbqPNHaBR",
+   "status": "販売中",
+   "developed": "2026-12-19",
+   "published": "2026-12-19",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "2026-12-19"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "通年",
+    "10月"
+   ],
+   "sets": [
+    "お店"
+   ],
+   "inventory": "",
+   "notes": "Ver.5.0 試作（50点）。飲食店・模擬店。判断 2027-03-31"
+  },
+  {
+   "slug": "oudanmaku",
+   "name": "横断幕・垂れ幕・1文字1枚の掲示を A4 で印刷",
+   "price_jpy": 500,
+   "payment_link": "plink_1Uo9O9KA1rNhuXonModcG7s1",
+   "status": "販売中",
+   "developed": "2026-12-19",
+   "published": "2026-12-19",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "2026-12-19"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1月",
+    "2月",
+    "3月",
+    "4月"
+   ],
+   "sets": [
+    "イベント・行事"
+   ],
+   "inventory": "",
+   "notes": "Ver.5.0 試作（56点）。式次第の貼り合わせ部品を再利用。判断 2027-04-30"
+  },
+  {
    "slug": "oufuku-hagaki",
    "name": "往復はがきの印刷（案内状・出欠の返信・宛名）",
    "price_jpy": 980,
@@ -1655,7 +1727,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1692,10 +1764,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1727,7 +1799,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1758,10 +1830,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1793,7 +1865,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1829,10 +1901,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1861,10 +1933,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1896,7 +1968,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1933,10 +2005,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -1968,7 +2040,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -2006,7 +2078,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -2041,10 +2113,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -2076,7 +2148,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -2108,10 +2180,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -2141,10 +2213,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -2173,10 +2245,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -2207,10 +2279,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -2243,10 +2315,10 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -2275,10 +2347,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -2299,6 +2371,43 @@
    "notes": ""
   },
   {
+   "slug": "uketsuke-meibo",
+   "name": "受付名簿を五十音で窓口に分ける（案内札・受付表・集計）",
+   "price_jpy": 500,
+   "payment_link": "plink_1Uo9OBKA1rNhuXon2jyAEu1V",
+   "status": "販売中",
+   "developed": "2026-12-19",
+   "published": "2026-12-19",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "2026-12-19"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1月",
+    "2月",
+    "3月",
+    "4月"
+   ],
+   "sets": [
+    "イベント・行事"
+   ],
+   "inventory": "",
+   "notes": "Ver.5.0 試作（52点）。新年会・総会の受付。判断 2027-04-30"
+  },
+  {
    "slug": "warikan-keisha",
    "name": "傾斜つき割り勘と集金表",
    "price_jpy": 300,
@@ -2310,10 +2419,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 5,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -2333,7 +2442,7 @@
     "イベント運営"
    ],
    "inventory": "新商品（Ver.5.0）",
-   "notes": "Ver.5.0 3本目。忘年会・新年会（12〜1月）・歓送迎会（3〜4月）。無料の割り勘計算が多く点数 約45（低コスト試作）"
+   "notes": "Ver.5.0 3本目。忘年会・新年会（12〜1月）・歓送迎会（3〜4月）。無料の割り勘計算が多く点数 約45（低コスト試作） 12/19 名簿の CSV 読み込み（UTF-8・Shift_JIS）と見出し行の自動除外"
   },
   {
    "slug": "yoyaku-kasanari",
@@ -2350,7 +2459,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -2379,10 +2488,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -2411,10 +2520,10 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": "未取得（12/12 から計測）",
    "sales": {
     "orders": 0,
     "buyers": 0,

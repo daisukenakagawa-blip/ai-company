@@ -16,3 +16,6 @@
 {"id": "prod-sekiji-hyou", "date": "2026-12-18", "division": "d2", "name": "席次表の作成（980円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
 {"id": "prod-shiki-shidai", "date": "2026-12-18", "division": "d2", "name": "式次第の印刷（500円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
 {"id": "prod-hikkoshi-label", "date": "2026-12-18", "division": "d2", "name": "引っ越しの箱ラベルと荷物の一覧（300円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
+{"id": "prod-oudanmaku", "date": "2026-12-19", "division": "d2", "name": "横断幕・垂れ幕・1文字1枚の掲示を A4 で印刷（500円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
+{"id": "prod-oshinagaki", "date": "2026-12-19", "division": "d2", "name": "お品書き・メニューの短冊を印刷（縦書き・値段つき）（500円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}
+{"id": "prod-uketsuke-meibo", "date": "2026-12-19", "division": "d2", "name": "受付名簿を五十音で窓口に分ける（案内札・受付表・集計）（500円）", "status": "販売中", "dev_cost_jpy": 0, "ai_cost_jpy": 0, "channel": "自社ストア"}

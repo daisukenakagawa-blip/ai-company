@@ -45,3 +45,4 @@
 | 2026-12-16 | Gap Engine 上位（OSSInsight 77・OSS 代替の一斉起票） | 判定済みの題材の繰り返し | 新しい機会なし（2位以下は2リポジトリ以下） | `workspace/market-gaps/signals-2026-12-16.md` |
 | 2026-12-17 | Gap Engine 上位（OSSInsight 46・ほかは2リポジトリ以下） | 判定済みの題材の繰り返し | 新しい機会なし | `workspace/market-gaps/signals-2026-12-17.md` |
 | 2026-12-18 | Gap Engine 上位（Bluetooth 2・ほかは1リポジトリ） | 誤検出と個別の要望 | 新しい機会なし | `workspace/market-gaps/signals-2026-12-18.md` |
+| 2026-12-19 | Gap Engine 上位（Google の Content API for Shopping → Merchant API 13リポジトリ・ほかは2以下） | 既知の移行（Google の公式発表済み）の残り作業。当社の店の顧客（事務・行事の世話役）と無関係 | 新しい機会なし | `workspace/market-gaps/signals-2026-12-19.md` |
