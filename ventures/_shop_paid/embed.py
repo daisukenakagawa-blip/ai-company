@@ -23,8 +23,12 @@ print(f"{len(tools)} 件を {OUT.relative_to(ROOT)} に書き出しました（{
 links = json.loads((ROOT / "lib/shop_links.json").read_text(encoding="utf-8"))
 slugs = sorted({v["slug"] for v in links.values()})
 include = ["/", "/api/*"] + [f"/{s}/*" for s in slugs]
-assert len(include) <= 100, "routes の規則が 100 を超える"
-(ROOT / "ventures/_shop/_routes.json").write_text(json.dumps({"version": 1, "include": include, "exclude": []}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+# 画像・スクリプトなどの静的なファイルでは関数を呼ばない（2026-12-19）。12/18（UTC）にアカウントの無料枠（1日10万件）を使い切り、
+# 関数が止まった（購入後の解錠ができない状態）。商品ページ1回の表示で画像・JS の分も関数が呼ばれていたのを減らす。
+# 製品版は TOOLS の中だけにあり、静的な置き場所に無いので、ここで外しても製品版は配信されない
+exclude = [f"/*.{x}" for x in ("png", "jpg", "svg", "ico", "js", "css", "webmanifest", "txt", "xml")]
+assert len(include) + len(exclude) <= 100, "routes の規則が 100 を超える"
+(ROOT / "ventures/_shop/_routes.json").write_text(json.dumps({"version": 1, "include": include, "exclude": exclude}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(f"_routes.json：{len(include)} 規則")
 
 # 開き直しのページ（/restore.html）の商品の選択肢を、売っている全商品にそろえる（2026-12-14）
