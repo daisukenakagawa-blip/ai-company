@@ -158,5 +158,6 @@ tr{cursor:pointer}tr.cur td{background:#ecfeff}tr.off td{color:#9ca3af}td.w,.wtx
 function fitPv(){fitOne("pvw");fitOne("pvwb");}
 ["pv","pvb"].forEach(function(id){new MutationObserver(fitPv).observe(document.getElementById(id),{childList:true});});window.addEventListener("resize",fitPv);})();
 </script>
+<script src="/gs.js" defer></script>
 </body>
 </html>

@@ -28,7 +28,7 @@ td.chg{background:#fef3c7}.tw td.chg small{display:block;color:#6b7280;text-deco
 <p>名簿・受注データ・顧客リストなどの CSV の「表記のばらつき」を、ブラウザの中でまとめてそろえるツールです。</p>
 
 <div class="price">980円（税込・買い切り）</div>
-<p><a class="buy" id="buy" href="https://buy.stripe.com/3cI28s0qk0vpdYgasu1gs00">購入する（Stripe）</a></p>
+<p><a class="buy" id="buy" href="/api/buy?p=csv-seikei&amp;ref=direct&amp;to=https%3A%2F%2Fbuy.stripe.com%2F3cI28s0qk0vpdYgasu1gs00" rel="nofollow">購入する（Stripe）</a><a class="try" href="/restore.html?p=csv-seikei">購入済みの方（製品版を開く）</a></p>
 <p class="note">決済が終わると、そのままツールの画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=csv-seikei">購入時のメールアドレスで開き直せます</a>。</p>
 
 <h2>先頭10行まで、ここで無料で試せます</h2>
@@ -111,5 +111,6 @@ $("t_run").onclick=()=>run($("t_text").value,"");
 $("t_file").onchange=async ev=>{const f=ev.target.files[0];if(!f)return;const {text}=decode(await f.arrayBuffer());run(text,f.name);};
 })();
 </script>
+<script src="/gs.js" defer></script>
 </body>
 </html>

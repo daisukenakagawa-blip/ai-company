@@ -19,10 +19,12 @@ OUT.write_text(body, encoding="utf-8")
 print(f"{len(tools)} 件を {OUT.relative_to(ROOT)} に書き出しました（{len(body.encode())} バイト）")
 
 # 関数を呼ぶ道を商品・API・トップだけに絞る（脆弱性探しのボットなどが無料枠を食わないように）。
-# 上限は 100 規則。商品が 98 件を超えたら見直す
+# 上限は 100 規則（include＋exclude）。商品が 90 件を超えたら見直す（例：製品版の道を /app/<商品> にまとめる）
 links = json.loads((ROOT / "lib/shop_links.json").read_text(encoding="utf-8"))
 slugs = sorted({v["slug"] for v in links.values()})
-include = ["/", "/api/*"] + [f"/{s}/*" for s in slugs]
+# 2026-12-20：商品ページ・お試し版・トップも静的にした（ボットらしいアクセスが1日10万件を超え、2日続けて関数が止まったため）。
+# 関数が動くのは /api/*（購入・解錠・開き直し・計測）と製品版の道（/<商品>/tool.html）だけ。/<商品>/tool は _redirects で tool.html へ
+include = ["/api/*"] + [f"/{s}/tool.html" for s in slugs]
 # 画像・スクリプトなどの静的なファイルでは関数を呼ばない（2026-12-19）。12/18（UTC）にアカウントの無料枠（1日10万件）を使い切り、
 # 関数が止まった（購入後の解錠ができない状態）。商品ページ1回の表示で画像・JS の分も関数が呼ばれていたのを減らす。
 # 製品版は TOOLS の中だけにあり、静的な置き場所に無いので、ここで外しても製品版は配信されない
@@ -46,3 +48,29 @@ new = _re.sub(r'(<select id="p" name="p" required>\n)(?:<option[^\n]*\n)+', lamb
 assert new.count("<option") == len(slugs), "restore.html の選択肢を書き換えられない"
 rp.write_text(new, encoding="utf-8")
 print(f"restore.html：選択肢 {len(slugs)} 件")
+
+# 静的な商品ページの仕上げ（2026-12-20）：以前は関数（middleware）がその場で行っていたことを、公開前にページに焼き込む
+# ・購入ボタン（buy.stripe.com への直リンク）→ /api/buy?p=<商品>&ref=direct&to=…（来た経路は /gs.js が書き換える）
+# ・購入ボタンの横に「購入済みの方（製品版を開く）」 ・/gs.js（閲覧の数・購入済みの表示・製品版を開けなかったときの案内）
+from urllib.parse import quote as _q
+GS = '<script src="/gs.js" defer></script>'
+def _bake(fp, slug=None):
+    t = fp.read_text(encoding="utf-8"); o = t
+    if slug:
+        t = _re.sub(r'href="(https://buy\.stripe\.com/[A-Za-z0-9]{6,64})"', lambda m: f'href="/api/buy?p={slug}&amp;ref=direct&amp;to={_q(m.group(1), safe="")}" rel="nofollow"', t)
+        rl = f'<a class="try" href="/restore.html?p={slug}">購入済みの方（製品版を開く）</a>'
+        if rl not in t:
+            t, n = _re.subn(r'(<a [^>]*id="buy"[^>]*>.*?</a>)', lambda m: m.group(1) + rl, t, count=1, flags=_re.S)
+            assert n == 1, f"{fp}: 購入ボタンが見つからない"
+    if GS not in t: t = t.replace("</body>", GS + "\n</body>", 1)
+    assert GS in t, f"{fp}: </body> が無い"
+    if t != o: fp.write_text(t, encoding="utf-8")
+    return t != o
+nb = 0
+for s in slugs:
+    nb += _bake(ROOT / "ventures/_shop" / s / "index.html", s)
+    d = ROOT / "ventures/_shop" / s / "demo.html"
+    if d.exists(): nb += _bake(d)
+nb += _bake(ROOT / "ventures/_shop/index.html")
+(ROOT / "ventures/_shop/_redirects").write_text("# 製品版の道の別名（関数は tool.html だけで動く。2026-12-20）\n/:slug/tool /:slug/tool.html 302\n", encoding="utf-8")
+print(f"静的なページの仕上げ：{nb} ページを更新")

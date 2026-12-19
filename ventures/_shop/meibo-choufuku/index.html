@@ -29,7 +29,7 @@ table{border-collapse:collapse;font-size:14px;width:100%;background:#fff}th,td{b
 <p>顧客名簿・会員名簿の CSV から、同じ人や会社が二重に登録されている行を探すツールです。Excel の「重複の削除」では見つからない、書き方が少し違うだけの重複（「山田太郎」と「山田 太郎 様」、「(株)サンプル」と「株式会社サンプル」、「1丁目2番3号」と「1-2-3」など）も候補として一覧にします。</p>
 
 <div class="price">980円（税込・買い切り）</div>
-<p><a class="buy" id="buy" href="https://buy.stripe.com/9B69AUeha1zt8DW0RU1gs07">購入する（Stripe）</a></p>
+<p><a class="buy" id="buy" href="/api/buy?p=meibo-choufuku&amp;ref=direct&amp;to=https%3A%2F%2Fbuy.stripe.com%2F9B69AUeha1zt8DW0RU1gs07" rel="nofollow">購入する（Stripe）</a><a class="try" href="/restore.html?p=meibo-choufuku">購入済みの方（製品版を開く）</a></p>
 <p class="note">決済が終わると、そのままツールの画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=meibo-choufuku">購入時のメールアドレスで開き直せます</a>。</p>
 
 <h2>先頭30行まで、ここで無料で試せます</h2>
@@ -149,5 +149,6 @@ $("t_run").onclick=()=>run($("t_text").value,"");
 $("t_file").onchange=async ev=>{const f=ev.target.files[0];if(!f)return;run(decode(await f.arrayBuffer()),f.name);};
 })();
 </script>
+<script src="/gs.js" defer></script>
 </body>
 </html>

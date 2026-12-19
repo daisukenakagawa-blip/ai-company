@@ -123,5 +123,6 @@ function n(s){s=s.normalize?s.normalize("NFKC"):s;return s.toLowerCase().replace
 var tx=it.map(function(e){return n(e.textContent+" "+(e.getAttribute("data-w")||""))});
 function go(){var w=n(q.value).split(/\s+/).filter(Boolean),c=0;it.forEach(function(e,i){var ok=(!k||(" "+e.getAttribute("data-c")+" ").indexOf(" "+k+" ")>=0)&&w.every(function(x){return tx[i].indexOf(x)>=0});e.style.display=ok?"":"none";if(ok)c++});var a=w.length||k;if(se)se.style.display=a?"none":"";h.textContent=a?(c?c+" 点":"見つかりませんでした。別の言葉か、「すべて」でお探しください。"):""}
 q.addEventListener("input",go);[].forEach.call(bs,function(b){b.addEventListener("click",function(){k=b.getAttribute("data-k");[].forEach.call(bs,function(x){x.className=x===b?"on":""});go()})});f.hidden=false;if(q.value)go()})();</script>
+<script src="/gs.js" defer></script>
 </body>
 </html>

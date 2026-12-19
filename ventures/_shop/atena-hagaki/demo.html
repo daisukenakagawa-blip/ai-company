@@ -150,5 +150,6 @@ tr{cursor:pointer}tr.cur td{background:#ecfeff}tr.off td{color:#9ca3af}td.w,.wtx
 (function(){function fitPv(){var w=document.getElementById("pvw");var h=w.querySelector(".hagaki");if(!h)return;var mm=h.offsetWidth/100;h.style.transform="scale("+(w.clientWidth/(100*mm))+")";}
 new MutationObserver(fitPv).observe(document.getElementById("pv"),{childList:true});window.addEventListener("resize",fitPv);})();
 </script>
+<script src="/gs.js" defer></script>
 </body>
 </html>

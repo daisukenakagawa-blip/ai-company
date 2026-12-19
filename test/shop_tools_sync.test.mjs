@@ -11,5 +11,10 @@ if (bad) process.exit(1);
 const routes = JSON.parse(readFileSync("ventures/_shop/_routes.json", "utf8"));
 const LINKS = JSON.parse(readFileSync("lib/shop_links.json", "utf8"));
 const slugs = [...new Set(Object.values(LINKS).map(v => v.slug))];
-t("全商品の道で関数が動く（製品版の鍵）", slugs.every(s => routes.include.includes(`/${s}/*`)) && routes.include.includes("/api/*") && routes.include.length <= 100);
+t("全商品の製品版の道で関数が動く（製品版の鍵）", slugs.every(s => routes.include.includes(`/${s}/tool.html`)) && routes.include.includes("/api/*") && routes.include.length + (routes.exclude || []).length <= 100);
+// 2026-12-20：商品ページは静的（関数を呼ばない）。購入ボタンは /api/buy 経由・開き直しの案内・/gs.js が焼き込まれていること
+t("商品ページ・お試し版・トップの道では関数を呼ばない", !routes.include.some(r => r === "/" || (r !== "/api/*" && /^\/[a-z0-9-]+\/\*$/.test(r))));
+const unbaked = slugs.filter(s => { const h = readFileSync(`ventures/_shop/${s}/index.html`, "utf8"); return /href="https:\/\/buy\.stripe\.com\//.test(h) || !h.includes(`/api/buy?p=${s}&amp;ref=direct&amp;to=`) || !h.includes(`/restore.html?p=${s}`) || !h.includes('<script src="/gs.js" defer></script>'); });
+t(`商品ページの仕上げ（embed.py）${unbaked.length ? "：" + unbaked.join(",") : ""}`, unbaked.length === 0 && readFileSync("ventures/_shop/index.html", "utf8").includes("/gs.js") && existsSync("ventures/_shop/gs.js"));
+t("製品版の道の別名（_redirects）", readFileSync("ventures/_shop/_redirects", "utf8").includes("/:slug/tool /:slug/tool.html 302"));
 if (bad) process.exit(1);

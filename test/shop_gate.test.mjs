@@ -134,4 +134,15 @@ t("正規購入者：72時間以内は同じリンクで別端末も開ける", 
   t("購入済みの表示：製品版への案内と開き直しの案内", MW.ownedBanner("nafuda").includes("/nafuda/tool.html") && MW.restoreLink("nafuda").includes("/restore.html?p=nafuda")); }
 // 製品版以外は鍵の対象外
 t("商品ページ・お試しは鍵なしで見られる", (await (await mw("/nafuda/demo.html")).text()) === "TOOL" && (await (await mw("/nafuda/")).text()) === "TOOL");
+// 静的な商品ページからの問い合わせ（2026-12-20）：購入の印の有無だけを返し、製品版の中身は返さない
+{ const own = async (cookie) => { const r = await mw("/nafuda/tool.html?owned=1&p=%2Fnafuda%2F", ENV, cookie); return [r.status, (r.headers.get("Content-Type") || ""), await r.text()]; };
+  sessions[SID] = good(); const c = cookieOf(await un(`p=nafuda&session_id=${SID}`));
+  const [s1, ct1, b1] = await own(""), [s2, , b2] = await own(c);
+  t("印の問い合わせ：印なし→ owned false・中身を返さない", s1 === 200 && ct1.includes("json") && JSON.parse(b1).owned === false && !b1.includes("<"));
+  t("印の問い合わせ：印あり→ owned true・中身を返さない", s2 === 200 && JSON.parse(b2).owned === true && !b2.includes("<"));
+  const [, , b3] = await (async () => { const r = await mw("/nafuda/tool.html?owned=1", {}, c); return [r.status, "", await r.text()]; })();
+  t("印の問い合わせ：キーが無ければ owned false", JSON.parse(b3).owned === false);
+  const M = await import(path.join(tmp, "lib/shop_metrics.js"));
+  t("閲覧の道の正規化", M.viewPath("/nafuda/demo") === "/nafuda/demo.html" && M.viewPath("/nafuda/") === "/nafuda/" && M.viewPath("/api/x") === null && M.viewPath("/wp-admin/") === null);
+  t("流入元（ブラウザから）", M.clientSource("msstore", "", "x.dev") === "ref:msstore" && M.clientSource("", "", "x.dev") === "（直接・不明）" && M.clientSource("", "x.dev", "x.dev") === null && M.clientSource("", "www.bing.com", "x.dev") === "www.bing.com" && M.clientSource("", "<b>", "x.dev") === "（不明）"); }
 console.log(`\n${pass} PASS / ${failN} FAIL`); fs.rmSync(tmp, { recursive: true }); process.exit(failN ? 1 : 0);

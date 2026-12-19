@@ -1,7 +1,7 @@
 // 製品版（/<商品>/tool.html と /<商品>/tool）は、購入を確かめた印（Cookie）がある人だけに見せる
 // Fail Closed：キーが無い・印が無い・署名が合わない・確かめ直しに失敗した場合は開かない
 import { readToken, verifyPurchase, makeToken, getCookie, cookieHeader, isProduct, page, withStripeKey } from "../lib/shop_license.js";
-import { recordView, BEACON, wantsBeacon, buyHref, source } from "../lib/shop_metrics.js";
+import { recordView, recordViewFrom, BEACON, wantsBeacon, buyHref, source } from "../lib/shop_metrics.js";
 import { TOOLS } from "../lib/shop_tools.js";
 const TOOL = /^\/([a-z0-9-]+)\/tool(?:\.html)?$/;
 const PRODUCT = /^\/([a-z0-9-]+)\/$/;
@@ -47,12 +47,20 @@ export async function onRequest({ request, env, next, waitUntil }) {
   env = withStripeKey(env);
   const u = new URL(request.url);
   const sw = ownerSwitch(new URL(request.url)); if (sw) return sw;
-  try { const rec = recordView(request, env || {}); if (waitUntil) waitUntil(rec); else await rec; } catch (e) { }
+  if (u.searchParams.get("owned") !== "1") try { const rec = recordView(request, env || {}); if (waitUntil) waitUntil(rec); else await rec; } catch (e) { }
   const pm = u.pathname.match(PRODUCT);
   if (pm && u.searchParams.get("locked") === "1" && isProduct(pm[1])) return beacon(notice(await next()), request, await ownedOn(request, env, u));
   const m = u.pathname.match(TOOL);
   if (!m) { const res = await next(); return wantsBeacon(u) ? beacon(res, request, await ownedOn(request, env, u)) : res; }
   const slug = m[1];
+  // 静的な商品ページ（2026-12-20〜）からの問い合わせ：この端末に購入の印があるか（Cookie は Path=/<商品>/ なのでこの道で聞く）と、
+  // 商品ページの閲覧の記録。製品版の中身は返さない
+  if (u.searchParams.get("owned") === "1") {
+    const p = u.searchParams.get("p") || "";
+    if (p === `/${slug}/` || p === `/${slug}/index.html`) { try { const rec = recordViewFrom(request, env || {}, p, u.searchParams.get("ref"), u.searchParams.get("r")); if (waitUntil) waitUntil(rec); else await rec; } catch (e) { } }
+    const owned = await ownedOn(request, env, u);
+    return new Response(JSON.stringify({ owned }), { status: 200, headers: { "Content-Type": "application/json", "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex" } });
+  }
   if (!isProduct(slug) || !env.STRIPE_KEY) return locked(slug, request);
   const t = await readToken(env.STRIPE_KEY, slug, getCookie(request, `gs_${slug}`));
   if (!t.ok) return locked(slug, request);
