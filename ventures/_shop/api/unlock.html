@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ご購入ありがとうございます</title><meta name="robots" content="noindex">
+<style>body{font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:640px;margin:0 auto;padding:24px 16px;color:#1f2937;background:#fff;line-height:1.8}
+h1{font-size:22px}.box{border:1px solid #e5e7eb;border-radius:10px;padding:16px;margin:16px 0;background:#f9fafb}a{color:#0f766e;font-weight:700}.note{font-size:14px;color:#4b5563}</style></head>
+<body>
+<!-- 店の関数が止まっているとき（Cloudflare の無料枠の使い切りなど）だけ表示される。関数が動いているときは /api/unlock が先に応答する -->
+<h1>ご購入ありがとうございます</h1>
+<p>ただいま、製品版を開く仕組みが一時的に止まっています。申し訳ありません。</p>
+<div class="box">
+<p><strong>決済が完了していれば、購入は記録されています。</strong>二重に購入する必要はありません。</p>
+<p>日本時間の午前9時以降（多くの場合それより前に）、次のページで<strong>決済のときに入力したメールアドレス</strong>を入れると、製品版が開きます。</p>
+<p><a id="r" href="/restore.html">購入済みの製品版を開き直す</a></p>
+</div>
+<p class="note">開けない場合や、説明どおりに動かない場合は、購入から7日以内なら返金します（<a href="/tokushoho.html">特定商取引法に基づく表記</a>の連絡先へ）。</p>
+<p class="note"><a href="/">店のトップへ</a></p>
+<script>(function(){var p=new URLSearchParams(location.search).get("p");if(p&&/^[a-z0-9-]{2,40}$/.test(p))document.getElementById("r").href="/restore.html?p="+p;})();</script>
+</body></html>

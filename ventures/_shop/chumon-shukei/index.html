@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>クラスT・部活のユニフォームの注文をサイズ別に集計｜注文書・背番号の重複チェック・集金表・配布表｜GENHAYL</title>
+<meta name="description" content="氏名・所属・品目・サイズ・数・背番号・ネームの一覧（Excel の貼り付け・CSV）から、品目×サイズの数の注文書、背番号とネームの一覧、1人ずつの金額の集金表、クラス・チームごとの配布の確認表を A4 で作成。背番号の重複・サイズの抜けを知らせます。クラスT・部活のジャージ・チームのユニフォーム・おそろいのパーカーに。500円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "クラスT・ユニフォームの注文の集計と注文書", "description": "氏名・所属・品目・サイズ・数・背番号・ネームの一覧（Excel の貼り付け・CSV）から、品目×サイズの数の注文書、背番号とネームの一覧、1人ずつの金額の集金表、クラス・チームごとの配布の確認表を A4 で作成。背番号の重複・サイズの抜けを知らせます。クラスT・部活のジャージ・チームのユニフォーム・おそろいのパーカーに。500円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/chumon-shukei/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "500", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/chumon-shukei/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
+</head>
+<body>
+<main>
+<h1>クラスT・ユニフォームの注文の集計と注文書</h1>
+<p>クラスT・部活のジャージ・チームのユニフォームなど、<b>おそろいの注文の取りまとめ</b>のためのツールです。集めた注文の一覧から、業者に伝える<b>品目×サイズの数</b>と<b>背番号・ネームの一覧</b>、1人ずつの金額の<b>集金表</b>、届いた後の<b>配布の確認表</b>を一度に作ります。背番号の重複やサイズの抜けも知らせます。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">500円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="https://buy.stripe.com/3cI7sM5KE7XR3jC4461gs1e">購入する（Stripe）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、集計できるのは最初の10件までです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=chumon-shukei">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="注文書の例。品目とサイズ別の数の表、金額、背番号とネームの一覧" width="640" loading="lazy"></p>
+<p><img src="screenshot-money.png" alt="同じ一覧から作る集金表の例。1人ずつの内容・金額・受け取りの欄" width="640" loading="lazy"></p>
+<p class="note">見本のデータで作った例です。名前・品名・金額は説明のための架空のものです。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>Google フォームで集めたサイズの回答を、業者の注文書の形に数え直すのが大変</li>
+<li>背番号が重なっていないか、注文の前に確かめたい</li>
+<li>大きいサイズだけ値段が違い、1人ずつの集金額の計算が面倒</li>
+<li>届いたユニフォームを配るとき、誰に何を渡したか確かめたい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li><b>サイズ別の数</b>：品目ごとに、子ども（110〜160）→ S・M・L・LL・3L など大人 → フリー の順に数えます。CSV でも保存できます</li>
+<li><b>背番号・ネームの一覧</b>：品目と背番号の順に並べ、同じ所属・同じ品目で<b>背番号の重複</b>を知らせます</li>
+<li><b>集金表</b>：値段表（品目ごと、サイズで違う値段も）から1人ずつの金額と合計を出し、受け取りの欄つきで</li>
+<li><b>配布の確認表</b>：クラス・チームごとに、氏名・品目・サイズ・数・渡した の欄</li>
+<li><b>点検</b>：サイズの抜け、順番の分からないサイズ（書き方の違い）、長いネーム、値段表に無い品目を知らせます</li>
+<li>1人が複数の品目を頼んでも、集金表では1行にまとめます</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>業者への発注・送信はしません。印刷または CSV で業者に伝えてください（業者の決まった注文用紙がある場合は、その数を書き写す形になります）</li>
+<li>デザイン・プリントの見本は作りません</li>
+<li>サイズ表（身長と服の大きさの対応）は業者によって違うため、入っていません</li>
+<li>支払いの受け付け・入金の管理はできません（集金表を印刷して手で記入する形です）</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>Google フォームの回答を使えますか？</th><td>はい。回答のスプレッドシートから、氏名・サイズなどの列を選んでコピーし、貼り付けてください。1行目の見出しに「氏名」「サイズ」があれば、列の順は自由です。</td></tr>
+<tr><th>表計算ソフトのピボットテーブルとどう違いますか？</th><td>ピボットテーブルでもサイズ別の数は出せます。このツールは、サイズの並べ方（S・M・L の順）、背番号の重複の点検、集金表・配布表まで一度に作る手間を省くためのものです。</td></tr>
+<tr><th>O サイズ・LL・2XL などが混ざっていても大丈夫ですか？</th><td>そのままの表記で数えます。書き方が違うものは別のサイズとして数えるため、点検の知らせを見て、表記をそろえてください。</td></tr>
+<tr><th>入力した内容はどこかに送られますか？</th><td>送られません。作成・印刷は、すべてお使いのブラウザの中で行います。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（印刷はパソコンをおすすめします）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">会費・集金の管理は <a href="../kaihi-nounyu/">会費・月謝の納入状況の一覧</a>、チームの名札は <a href="../nafuda/">名札・席札の一括印刷</a>、大会の組み合わせは <a href="../taisen-hyou/">総当たりの対戦表</a> があります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>

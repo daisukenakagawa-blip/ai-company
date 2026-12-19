@@ -373,5 +373,15 @@
   "slug": "uketsuke-meibo",
   "amount": 500,
   "currency": "jpy"
+ },
+ "plink_1UoVe4KA1rNhuXonUbh9jdQX": {
+  "slug": "komei-daihon",
+  "amount": 500,
+  "currency": "jpy"
+ },
+ "plink_1UoVhpKA1rNhuXon7LqcrssN": {
+  "slug": "chumon-shukei",
+  "amount": 500,
+  "currency": "jpy"
  }
 }
