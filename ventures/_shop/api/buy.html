@@ -1,0 +1,6 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>決済画面へ移動しています</title>
+<!-- 店の関数が止まっているときだけ表示される（動いているときは /api/buy が先に応答して数えてから移す）。Stripe の決済画面へそのまま移す -->
+<script>(function(){try{var q=new URLSearchParams(location.search),to=q.get("to")||"",r=(q.get("ref")||"direct").replace(/[^A-Za-z0-9_.-]/g,"_").slice(0,40);if(/^https:\/\/buy\.stripe\.com\/[A-Za-z0-9]{6,64}$/.test(to))location.replace(to+"?client_reference_id=gs-"+r);}catch(e){}})();</script>
+<style>body{font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:640px;margin:0 auto;padding:24px 16px;line-height:1.8;color:#1f2937}a{color:#0f766e}</style></head>
+<body><p>決済画面（Stripe）へ移動しています。移らない場合は、<a href="/">店のトップ</a>から商品を選び直してください。</p></body></html>
