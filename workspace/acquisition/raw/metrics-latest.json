@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-19",
-   "pv": 7,
-   "entries": 7,
+   "pv": 10,
+   "entries": 9,
    "buy": 1,
    "demo_use": 0,
    "owner": 0,
@@ -542,16 +542,16 @@
   }
  ],
  "total": {
-  "pv": 488,
-  "entries": 322,
+  "pv": 491,
+  "entries": 324,
   "buy": 6,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 179,
+  "/atena-hagaki/": 181,
   "/": 121,
-  "/atena-hagaki/demo.html": 45,
+  "/atena-hagaki/demo.html": 46,
   "/atena-hagaki/tool.html": 9,
   "/warikan-keisha/": 5,
   "/kibou-kyuu/": 4,
@@ -611,8 +611,8 @@
   "/nenga-henshin/": 1
  },
  "sources": {
-  "（直接・不明）": 212,
-  "ref:msstore": 82,
+  "（直接・不明）": 213,
+  "ref:msstore": 83,
   "ref:x": 13,
   "www.google.com": 8,
   "buy.stripe.com": 3,
@@ -621,7 +621,7 @@
   "darsycertificationconsumer-wu2.azurewebsites.net": 1
  },
  "countries": {
-  "JP": 165,
+  "JP": 167,
   "US": 81,
   "PL": 16,
   "FI": 15,
@@ -644,7 +644,7 @@
   "SE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 170,
+  "/atena-hagaki/": 172,
   "/": 113,
   "/warikan-keisha/": 4,
   "/atena-hagaki/tool.html": 3,
@@ -678,8 +678,8 @@
   "/shiki-shidai/": 1
  },
  "source_country": {
-  "ref:msstore JP": 48,
-  "（直接・不明） JP": 44,
+  "ref:msstore JP": 49,
+  "（直接・不明） JP": 45,
   "（直接・不明） US": 21,
   "ref:x US": 7,
   "buy.stripe.com JP": 3,
@@ -702,6 +702,6 @@
   "msstore /atena-hagaki/": 6
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-19T00:52:24+00:00",
+ "saved_at": "2026-12-19T02:10:43+00:00",
  "trigger": "schedule"
 }
