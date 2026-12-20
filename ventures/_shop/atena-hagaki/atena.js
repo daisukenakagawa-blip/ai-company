@@ -277,8 +277,36 @@
     return { items: items, warn: warn };
   }
 
+  // ---------- 住所の変更を反映（2026-12-21）：届いた年賀状・転居のお知らせの新しい住所を住所録に書き込む ----------
+  // changes：1行に1人「氏名,郵便番号,住所,建物名」。氏名（空白・敬称は無視）が住所録の1人目の名前と一致する行を書き換える。
+  // 同じ名前が2件以上あるときは書き換えない（取り違えを防ぐ）。戻り値の rows は新しい配列（元の rows は変えない）
+  function nzName(s) { s = clean(s).replace(/(様|殿|さま|さん|先生)$/, ""); return s.replace(/[\s　]+/g, ""); }
+  function applyChanges(rows, map, changesText) {
+    var out = rows.map(function (r) { return r.slice(); }), done = [], miss = [], dup = [], bad = [];
+    var keys = out.map(function (row) { var r = buildRecord(row, map, {}); var n = r.names[0]; return n ? nzName((n.sei || "") + (n.mei || "")) : (r.company ? nzName(r.company) : ""); });
+    parseCSV(String(changesText || "").replace(/，/g, ",")).forEach(function (c) {
+      var name = clean(c[0]), zip = clean(c[1]), a1 = clean(c[2]), a2 = clean(c[3]);
+      if (/^(氏名|名前|宛名)$/.test(name)) return;
+      if (!name || !a1) { if (name || a1) bad.push(c.join(",")); return; }
+      var k = nzName(name), hit = [];
+      keys.forEach(function (x, i) { if (x && x === k) hit.push(i); });
+      if (!hit.length) { miss.push(name); return; }
+      if (hit.length > 1) { dup.push(name + "（" + hit.length + "件）"); return; }
+      var row = out[hit[0]], set = function (ci, v) { if (ci == null || ci < 0) return; while (row.length <= ci) row.push(""); row[ci] = v; };
+      set(map.zip, zip); set(map.pref, ""); set(map.city, "");
+      if (map.addr2 != null && map.addr2 >= 0) { set(map.addr1, a1); set(map.addr2, a2); }
+      else set(map.addr1, a2 ? a1 + " " + a2 : a1);
+      done.push({ i: hit[0], name: name });
+    });
+    return { rows: out, done: done, miss: miss, dup: dup, bad: bad };
+  }
+  // 住所録を CSV（UTF-8・BOM つき、Excel で開ける）にする
+  function toCSV(rows) {
+    return "\uFEFF" + rows.map(function (r) { return r.map(function (c) { c = String(c == null ? "" : c); return /[",\r\n]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c; }).join(","); }).join("\r\n") + "\r\n";
+  }
+
   var api = { decodeBytes: decodeBytes, parseCSV: parseCSV, guessColumns: guessColumns, normalizeZip: normalizeZip,
     verticalText: verticalText, splitBuilding: splitBuilding, splitName: splitName, buildRecord: buildRecord,
-    layout: layout, breakAddress: breakAddress, CARD: CARD, ZIP_X: ZIP_X, ZIP_Y: ZIP_Y, ZIP_W: ZIP_W, ZIP_H: ZIP_H };
+    layout: layout, applyChanges: applyChanges, toCSV: toCSV, breakAddress: breakAddress, CARD: CARD, ZIP_X: ZIP_X, ZIP_Y: ZIP_Y, ZIP_W: ZIP_W, ZIP_H: ZIP_H };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.Atena = api;
 })(this);

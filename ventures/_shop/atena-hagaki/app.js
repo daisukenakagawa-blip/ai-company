@@ -238,6 +238,29 @@
       drawList();
       $("mochuMsg").textContent = "外した：" + hit.length + " 件" + (hit.length ? "（" + hit.join("、") + "）" : "") + (miss.length ? "　住所録に見つからない：" + miss.join("、") : "");
     };
+    // 引っ越した方の住所を書き換える・住所録を保存する（2026-12-21）。書き換えはこの画面の中だけ（送信しない）
+    if ($("chgBtn")) $("chgBtn").onclick = function () {
+      if (!state.rows.length) { alert("先に住所録を読み込んでください。"); return; }
+      if (state.map.zip == null || state.map.addr1 == null) { alert("「2. 列の割り当て」で郵便番号と住所の列を選んでください。"); return; }
+      var R = A.applyChanges(state.rows, state.map, $("chgList").value);
+      if (!R.done.length && !R.miss.length && !R.dup.length && !R.bad.length) { alert("新しい住所を「氏名,郵便番号,住所,建物名」の順で書いてください。"); return; }
+      state.rows = R.rows; if (state.raw) state.raw = ($("hasHead").checked ? [state.raw[0]] : []).concat(state.rows);
+      rebuild();
+      if (R.done.length) { state.cur = R.done[0].i; drawList(); preview(); }
+      $("chgMsg").textContent = "書き換えた：" + R.done.length + " 件" + (R.done.length ? "（" + R.done.map(function (d) { return d.name; }).join("、") + "）" : "") +
+        (R.miss.length ? "　住所録に見つからない：" + R.miss.join("、") : "") + (R.dup.length ? "　同じ名前が複数あるため書き換えていない：" + R.dup.join("、") : "") + (R.bad.length ? "　読めない行：" + R.bad.length + " 行" : "") +
+        (R.done.length ? "　※ 住所録のファイルは書き換わっていません。「住所録を CSV で保存」で保存してください。" : "");
+    };
+    if ($("saveAllBtn")) $("saveAllBtn").onclick = function () {
+      if (!state.rows.length) { alert("先に住所録を読み込んでください。"); return; }
+      var head = $("hasHead").checked ? state.headers.slice() : state.headers.map(function (_, i) { return "列" + (i + 1); });
+      // 今回の印刷のチェックは「今回の印刷」の列に記録だけする（喪中で外した人を来年まで外さないよう、読み込みの「印刷する／しない」には使わない名前）
+      var ci = head.indexOf("今回の印刷"), rows;
+      if (ci < 0) { ci = head.length; head.push("今回の印刷"); }
+      rows = state.rows.map(function (r, i) { var x = r.slice(); while (x.length < head.length) x.push(""); x[ci] = state.recs[i] && state.recs[i].on ? "印刷した" : "外した"; return x; });
+      var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([A.toCSV([head].concat(rows))], { type: "text/csv" })); a.download = "住所録.csv"; document.body.appendChild(a); a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+    };
   }
   document.addEventListener("DOMContentLoaded", init);
   window.AtenaApp = { state: state, rebuild: rebuild };

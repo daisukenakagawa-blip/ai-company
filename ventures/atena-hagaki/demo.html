@@ -20,7 +20,7 @@ textarea{width:100%;font-size:13px}input[type=text],input[type=number],select{fo
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:14px;margin:8px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 14px}
 .mf{display:flex;flex-direction:column;font-size:13px}.mf span{color:var(--sub)}
-.two{display:grid;grid-template-columns:1fr 380px;gap:16px}
+.two{display:grid;grid-template-columns:1fr 380px;gap:16px}.two>*{min-width:0}
 @media (max-width:820px){.two{grid-template-columns:1fr}}
 .tbl{overflow:auto;max-height:460px;border:1px solid var(--line);border-radius:8px}
 table{border-collapse:collapse;font-size:13px;min-width:100%}
@@ -49,6 +49,7 @@ tr{cursor:pointer}tr.cur td{background:#ecfeff}tr.off td{color:#9ca3af}td.w,.wtx
   #printArea .hagaki.test{outline:0.2mm solid #9ca3af}
 }
 </style>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0f766e"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){});</script>
 </head>
 <body>
 <main>
@@ -58,12 +59,25 @@ tr{cursor:pointer}tr.cur td{background:#ecfeff}tr.off td{color:#9ca3af}td.w,.wtx
 
 <section class="box">
 <h2>1. 住所録を読み込む</h2>
+<p style="margin:4px 0 10px;font-size:14px"><b>下に、見本の住所録で作った宛名を表示しています。</b><a href="#step4">宛名の見本を見る ↓</a></p>
+<p class="note" style="margin-top:0">自分の住所録で試すときは、下にファイルを置くか、1件ずつ入力してください。 <button class="sub" id="sampleBtn" style="padding:4px 10px;font-size:12px">見本に戻す</button></p>
 <div class="drop" id="drop">CSV または Excel（.xlsx）のファイルをここに置くか、選んでください<br><input type="file" id="file" accept=".csv,.txt,.tsv,.xlsx,.xlsm,.xls"></div>
-<div class="row"><label><input type="checkbox" id="hasHead" checked> 1行目は見出し（「氏名」「住所」など）</label>
-<button class="sub" id="sampleBtn">見本のデータで試す</button></div>
+<div class="row"><label><input type="checkbox" id="hasHead" checked> 1行目は見出し（「氏名」「住所」など）</label></div>
 <details><summary class="note">Excel の表をコピーして貼り付ける</summary>
 <textarea id="paste" rows="5" placeholder="Excel で見出しごと範囲を選んでコピーし、ここに貼り付け"></textarea>
 <button class="sub" id="pasteBtn">貼り付けたデータを読み込む</button></details>
+<details id="manualBox" style="margin-top:6px"><summary style="font-size:14px;cursor:pointer;color:#0f766e"><b>住所録のファイルが無いときは、ここに1件ずつ入力</b></summary>
+<div class="grid" style="margin-top:6px">
+<label>氏名<br><input id="mName" placeholder="例：山田 太郎" style="width:100%"></label>
+<label>郵便番号<br><input id="mZip" inputmode="numeric" placeholder="例：100-0001" style="width:100%"></label>
+<label>住所<br><input id="mAddr1" placeholder="例：東京都千代田区千代田1-1" style="width:100%"></label>
+<label>建物名・部屋番号<br><input id="mAddr2" placeholder="任意" style="width:100%"></label>
+<label>会社名<br><input id="mComp" placeholder="任意。会社だけの宛名は「御中」" style="width:100%"></label>
+<label>連名（家族の名前）<br><input id="mRenmei" placeholder="任意。例：花子、一郎" style="width:100%"></label>
+</div>
+<p class="row"><button id="mAdd">この宛先を足す</button><button class="sub" id="mSave">入力した宛先を CSV で保存</button><span class="note" id="mInfo"></span></p>
+<p class="note">足した宛先はすぐ下の一覧と見本の画面に入ります。入力した宛先は保存されないため、ページを閉じる前に「CSV で保存」で残せば、次回はそのファイルを読み込めます（Excel でも開けます）。</p>
+</details>
 <p id="loadMsg" class="note"></p>
 </section>
 
@@ -98,6 +112,14 @@ tr{cursor:pointer}tr.cur td{background:#ecfeff}tr.off td{color:#9ca3af}td.w,.wtx
 <div class="two">
 <div>
 <div class="row"><span id="count"></span><button class="sub" id="allOn">全部選ぶ</button><button class="sub" id="allOff">全部外す</button></div>
+<details style="margin:6px 0 10px"><summary style="cursor:pointer;color:#0f766e;font-size:14px">喪中はがきをいただいた方を外す</summary>
+<p class="note" style="margin:6px 0">喪中はがきの差出人の名前を、1行に1人書いてください（「山田 太郎」、または姓だけの「山田」「山田家」）。名前が一致する人の印刷のチェックを外します。姓だけのときは同じ姓の人を全員外すので、結果の一覧で確かめてください。</p>
+<textarea id="mochuList" rows="3" style="width:100%" placeholder="例）山田 太郎&#10;例）佐藤家"></textarea>
+<p style="margin:4px 0"><button class="sub" id="mochuBtn">一致する人を外す</button> <span id="mochuMsg" class="note"></span></p></details>
+<details style="margin:6px 0 10px"><summary style="cursor:pointer;color:#0f766e;font-size:14px">引っ越した方の住所を書き換えて、住所録を保存する</summary>
+<p class="note" style="margin:6px 0">届いた年賀状や転居のお知らせの新しい住所を、1行に1人「氏名,郵便番号,住所,建物名」の順で書いてください（建物名は無くてもかまいません）。住所録の名前（1人目）が一致する行の郵便番号・住所を書き換えます。同じ名前が2件以上ある人は書き換えません。書き換えた住所録は「住所録を CSV で保存」で保存でき、来年もそのまま読み込めます。</p>
+<textarea id="chgList" rows="3" style="width:100%" placeholder="例）山田 太郎,150-0001,東京都渋谷区神宮前1-2-3,サンプルハイツ201"></textarea>
+<p style="margin:4px 0"><button class="sub" id="chgBtn">住所を書き換える</button> <button class="sub" id="saveAllBtn">住所録を CSV で保存</button> <span id="chgMsg" class="note"></span></p></details>
 <div class="tbl"><table><thead><tr><th>印刷</th><th>#</th><th>宛名</th><th>〒</th><th>住所</th><th>確認</th></tr></thead><tbody id="list"></tbody></table></div>
 <p class="note">行を押すと右に表示します。チェックを外した行は印刷しません。</p>
 </div>
@@ -132,5 +154,6 @@ tr{cursor:pointer}tr.cur td{background:#ecfeff}tr.off td{color:#9ca3af}td.w,.wtx
 (function(){function fitPv(){var w=document.getElementById("pvw");var h=w.querySelector(".hagaki");if(!h)return;var mm=h.offsetWidth/100;h.style.transform="scale("+(w.clientWidth/(100*mm))+")";}
 new MutationObserver(fitPv).observe(document.getElementById("pv"),{childList:true});window.addEventListener("resize",fitPv);})();
 </script>
+<script src="/gs.js" defer></script>
 </body>
 </html>

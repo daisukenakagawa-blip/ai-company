@@ -1,0 +1,25 @@
+const S=require("../_shop/tokubetsuhi/core.js");
+let pass=0,fail=0;function eq(n,a,b){const ok=JSON.stringify(a)===JSON.stringify(b);ok?pass++:fail++;console.log((ok?"PASS ":"FAIL ")+n+(ok?"":" → "+JSON.stringify(a)+" ≠ "+JSON.stringify(b)));}
+eq("時期：1か月",S.parseWhen("5月"),{kind:"months",months:[5]});
+eq("時期：複数",S.parseWhen("3月・９月"),{kind:"months",months:[3,9]});
+eq("時期：数字だけ・毎年",[S.parseWhen("12").months,S.parseWhen("毎年4月上旬").months],[[12],[4]]);
+eq("時期：毎月",S.parseWhen("毎月"),{kind:"monthly"});
+eq("時期：2年ごと",S.parseWhen("2年ごと 2028年3月"),{kind:"every",n:2,y:2028,m:3});
+eq("時期：隔年・年なし",S.parseWhen("隔年 11月"),{kind:"every",n:2,y:null,m:11});
+eq("時期：1年おき＝2年ごと",S.parseWhen("1年おき 2027/6").n,2);
+eq("時期：読めない",[S.parseWhen("年2回"),S.parseWhen("4〜6月"),S.parseWhen("夏"),S.parseWhen("13月")],[null,null,null,null]);
+let r=S.parse("項目,金額,時期,メモ\n自動車税,36000,5月,\n車検,120000,2年ごと 2028年3月,\n火災保険,30000,10月\n固定資産税,80000,4月・7月・12月・2月\n町内会費,6000,隔年\n,,\nふるさと,abc,5月");
+eq("読み取り",r.items.map(i=>[i.name,i.amount,i.whenText]),[["自動車税",36000,"毎年 5月"],["車検",120000,"2年ごと 2028年3月"],["火災保険",30000,"毎年 10月"],["固定資産税",80000,"2月・4月・7月・12月"]]);
+eq("読めない行",r.bad.length,2);
+let P=S.plan(r.items,{year:2027,start:1,round:100,initial:0});
+eq("1年あたり",P.rows.map(x=>x.perYear),[36000,60000,30000,320000]);
+eq("毎月の積立（100円単位で切り上げ）",P.save,Math.ceil(446000/12/100)*100);
+eq("車検は2028年なので2027年は0",P.rows[1].inWindow,0);
+eq("4月始まりなら2028年3月に車検",S.plan(r.items,{year:2027,start:4,round:1}).rows[1].pay[11],120000);
+eq("12か月の支払い",P.payM,[0,80000,0,80000,36000,0,80000,0,0,30000,0,80000]);
+let Q=S.plan([{name:"a",amount:120000,when:{kind:"months",months:[1]}}],{year:2027,start:1,round:1,initial:0});
+eq("1月に払うと最初に必要な残高",[Q.save,Q.needInitial,Q.balance[0],Q.balance[11]],[10000,110000,-110000,0]);
+eq("初めの残高を入れる",S.plan([{name:"a",amount:120000,when:{kind:"months",months:[1]}}],{year:2027,start:1,round:1,initial:110000}).balance[0],0);
+eq("円",[S.yen(1234567),S.yen(-500),S.yen(0)],["1,234,567円","−500円","0円"]);
+eq("CSV",S.csv(P).split("\r\n")[0].startsWith("\uFEFF項目,金額,時期,1年あたり,毎月の積立の目安,2027年1月"),true);
+console.log(pass+" PASS / "+fail+" FAIL");if(fail)process.exit(1);

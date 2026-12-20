@@ -383,5 +383,15 @@
   "slug": "chumon-shukei",
   "amount": 500,
   "currency": "jpy"
+ },
+ "plink_1Uos8NKA1rNhuXonrS7pf155": {
+  "slug": "tokubetsuhi",
+  "amount": 300,
+  "currency": "jpy"
+ },
+ "plink_1UosD2KA1rNhuXontlEYZuA9": {
+  "slug": "gomi-calendar",
+  "amount": 300,
+  "currency": "jpy"
  }
 }

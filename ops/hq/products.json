@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
- "updated": "2026-12-20",
- "count_selling": 77,
+ "updated": "2026-12-21",
+ "count_selling": 79,
  "products": [
   {
    "slug": "atena-hagaki",
@@ -16,17 +16,17 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 202,
-   "demo_views_14d": 49,
+   "views_14d": 218,
+   "demo_views_14d": 60,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 7,
+   "buy_clicks_14d": 12,
    "sales": {
-    "orders": 6,
-    "buyers": 4,
-    "revenue_jpy": 5880,
-    "fees_jpy": 234,
+    "orders": 8,
+    "buyers": 6,
+    "revenue_jpy": 7840,
+    "fees_jpy": 312,
     "refunds_jpy": 0,
-    "as_of": "2026-12-20"
+    "as_of": "2026-12-21"
    },
    "grade": "初期成功",
    "seasons": [
@@ -38,7 +38,7 @@
     "宛名・印刷"
    ],
    "inventory": "他の販売経路へ展開可（Microsoft Store 公開中（12/2〜））",
-   "notes": "12/11・12/13 に第三者の購入（2人、どちらも2回ずつ）。購入者Bは12/12 の鍵の修正の後で、購入→30分後に再び購入ボタン。アプリ（Microsoft Store）の起動画面が商品ページで購入済みが分からないことが原因の疑い→12/14 に購入済みの端末では「製品版を開く」に替え、印の無い人には「購入済みの方」の案内を追加。12/14 喪中の方を外す機能 12/16 お試し版を見本つきで開く実験 12/17 1件入力に会社名、文面・往復はがきへの導線 12/19 に新しい購入者2人（09:23・19:01 JST、どちらも Microsoft Store 経由・1回ずつ）。独立した購入者4人で初期成功"
+   "notes": "12/11・12/13 に第三者の購入（2人、どちらも2回ずつ）。購入者Bは12/12 の鍵の修正の後で、購入→30分後に再び購入ボタン。アプリ（Microsoft Store）の起動画面が商品ページで購入済みが分からないことが原因の疑い→12/14 に購入済みの端末では「製品版を開く」に替え、印の無い人には「購入済みの方」の案内を追加。12/14 喪中の方を外す機能 12/16 お試し版を見本つきで開く実験 12/17 1件入力に会社名、文面・往復はがきへの導線 12/19 に新しい購入者2人（09:23・19:01 JST、どちらも Microsoft Store 経由・1回ずつ）。独立した購入者4人で初期成功 12/20 に新しい購入者2人（16:43・21:38 JST、どちらもアプリ経由 gs-app-direct・1回ずつ）。独立した購入者6人。12/21 引っ越した方の住所の書き換えと住所録の CSV 保存を追加"
   },
   {
    "slug": "atena-label",
@@ -52,7 +52,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 2,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -87,7 +87,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 3,
+   "views_14d": 2,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -119,7 +119,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -189,7 +189,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -221,7 +221,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 5,
+   "views_14d": 3,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -253,7 +253,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -285,7 +285,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 1,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -317,7 +317,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 0,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -413,7 +413,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 5,
+   "views_14d": 3,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -446,7 +446,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 4,
+   "views_14d": 3,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -476,7 +476,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 5,
+   "views_14d": 3,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -508,7 +508,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 5,
+   "views_14d": 3,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -540,7 +540,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 5,
+   "views_14d": 3,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -576,7 +576,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 4,
+   "views_14d": 2,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -595,6 +595,43 @@
    ],
    "inventory": "そのまま販売可",
    "notes": ""
+  },
+  {
+   "slug": "gomi-calendar",
+   "name": "ごみ出しカレンダーの印刷",
+   "price_jpy": 300,
+   "payment_link": "plink_1UosD2KA1rNhuXontlEYZuA9",
+   "status": "販売中",
+   "developed": "2026-12-21",
+   "published": "2026-12-21",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "2026-12-21"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1月",
+    "3月",
+    "4月"
+   ],
+   "sets": [
+    "暮らし",
+    "町内会・団体"
+   ],
+   "inventory": "",
+   "notes": "Ver.5.0 試作（47点）。新年・引っ越し（3〜4月）の先回り。自治体の無料の表・アプリが競合。判断 2027-04-30"
   },
   {
    "slug": "hacchu-sho",
@@ -751,7 +788,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -823,7 +860,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 0,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -919,7 +956,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 4,
+   "views_14d": 3,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -951,7 +988,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -983,7 +1020,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 3,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1083,7 +1120,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 0,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1118,7 +1155,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 4,
+   "views_14d": 2,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1182,7 +1219,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1214,7 +1251,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 0,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1285,7 +1322,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 4,
+   "views_14d": 2,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1321,7 +1358,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 4,
+   "views_14d": 2,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1353,7 +1390,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1385,7 +1422,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 0,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1417,7 +1454,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 3,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1485,7 +1522,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 0,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1517,7 +1554,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1621,7 +1658,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 0,
+   "views_14d": 2,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1905,7 +1942,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1937,7 +1974,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 0,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1976,7 +2013,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 2,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2008,7 +2045,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 3,
+   "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2080,7 +2117,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2220,7 +2257,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 3,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2255,7 +2292,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 2,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2288,7 +2325,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2320,7 +2357,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 0,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2354,7 +2391,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2390,7 +2427,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 4,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2411,6 +2448,41 @@
    "notes": ""
   },
   {
+   "slug": "tokubetsuhi",
+   "name": "特別費の年間積立表",
+   "price_jpy": 300,
+   "payment_link": "plink_1Uos8NKA1rNhuXonrS7pf155",
+   "status": "販売中",
+   "developed": "2026-12-21",
+   "published": "2026-12-21",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "2026-12-21"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1月",
+    "4月"
+   ],
+   "sets": [
+    "暮らし・家計"
+   ],
+   "inventory": "",
+   "notes": "Ver.5.0 試作（46点）。1月の家計・年間計画の先回り。道具への支払いは未確認。判断 2027-02-28"
+  },
+  {
    "slug": "touban",
    "name": "当番表の自動作成",
    "price_jpy": 500,
@@ -2422,7 +2494,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2457,7 +2529,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 0,
+   "views_14d": 2,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2531,7 +2603,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 0,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2563,7 +2635,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 4,
+   "views_14d": 2,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2595,7 +2667,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 1,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,

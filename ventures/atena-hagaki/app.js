@@ -180,6 +180,26 @@
     ",060-0001,北海道札幌市中央区北一条西2-1,見本ビル5F,,株式会社サンプル\n" +
     "試田 健一,9000015,沖縄県那覇市久茂地1-2-3,,,\n";
 
+
+  // ---------- 1件ずつ入力（住所録のファイルが無い人向け。保存も送信もしない） ----------
+  var manual = [];
+  var MHEAD = ["氏名", "郵便番号", "住所", "建物名", "連名", "会社名"];
+  function manualAdd() {
+    var v = ["mName", "mZip", "mAddr1", "mAddr2", "mRenmei", "mComp"].map(function (k) { return $(k).value.trim(); });
+    if ((!v[0] && !v[5]) || !v[2]) { alert("氏名（または会社名）と住所を入れてください"); return; }
+    manual.push(v);
+    $("hasHead").checked = true;
+    loadRows([MHEAD].concat(manual), "入力した宛先。");
+    ["mName", "mZip", "mAddr1", "mAddr2", "mRenmei", "mComp"].forEach(function (k) { $(k).value = ""; });
+    $("mInfo").textContent = manual.length + " 件を入力しました";
+    state.cur = manual.length - 1; drawList(); preview(); $("mName").focus();
+  }
+  function manualSave() {
+    if (!manual.length) { alert("まだ宛先を入力していません"); return; }
+    var csv = "\uFEFF" + [MHEAD].concat(manual).map(function (r) { return r.map(function (c) { return /[",\n]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c; }).join(","); }).join("\r\n") + "\r\n";
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" })); a.download = "住所録.csv"; document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
   function init() {
     loadSettings();
     $("hasHead").onchange = function () { if (state.raw) loadRows(state.raw, state.note); };
@@ -189,7 +209,10 @@
     dz.ondragleave = function () { dz.classList.remove("over"); };
     dz.ondrop = function (e) { e.preventDefault(); dz.classList.remove("over"); if (e.dataTransfer.files[0]) readFile(e.dataTransfer.files[0]); };
     $("pasteBtn").onclick = function () { var t = $("paste").value; if (t.trim()) loadRows(A.parseCSV(t), "貼り付け。"); };
+    if ($("mAdd")) { $("mAdd").onclick = manualAdd; $("mSave").onclick = manualSave; }
     $("sampleBtn").onclick = function () { $("hasHead").checked = true; loadRows(A.parseCSV(SAMPLE), "見本のデータ（架空）。"); };
+    // お試し版は、見本を読み込んだ状態で開く（2026-12-16 の実験）。自分の住所録を読み込むか入力すると入れ替わる
+    if (LIMIT !== Infinity) { $("hasHead").checked = true; loadRows(A.parseCSV(SAMPLE), "いまは見本のデータ（架空）を表示しています。自分の住所録を読み込むか入力すると、入れ替わります。"); }
     ["sZip", "sAddr1", "sAddr2", "sName", "sRenmei", "useSender", "numStyle", "font", "offX", "offY", "keisho"].forEach(function (k) {
       $(k).addEventListener("input", function () { saveSettings(); if (state.rows.length) rebuild(); });
       $(k).addEventListener("change", function () { saveSettings(); if (state.rows.length) rebuild(); });
@@ -200,6 +223,44 @@
     $("testBtn").onclick = function () { doPrint(true); };
     $("allOn").onclick = function () { state.recs.forEach(function (r) { r.on = true; }); drawList(); };
     $("allOff").onclick = function () { state.recs.forEach(function (r) { r.on = false; }); drawList(); };
+    // 喪中はがきの差出人を外す（2026-12-14）：名前が一致する人のチェックを外す。姓だけ・「○○家」は同じ姓の人を全員
+    if ($("mochuBtn")) $("mochuBtn").onclick = function () {
+      var nz = function (s) { s = String(s || ""); s = s.normalize ? s.normalize("NFKC") : s; return s.replace(/[\s　]+/g, "").replace(/(様|殿|さん)$/, ""); };
+      var want = $("mochuList").value.split(/\r?\n/).map(nz).filter(Boolean), hit = [], miss = [];
+      want.forEach(function (w) {
+        var fam = /家$/.test(w) ? w.slice(0, -1) : null, found = false;
+        state.recs.forEach(function (r) {
+          var m = (r.names || []).some(function (n) { var sei = nz(n.sei), full = sei + nz(n.mei); return w === full || (fam !== null ? fam === sei : w === sei); });
+          if (m) { if (r.on) { r.on = false; hit.push((r.names[0].sei || "") + " " + (r.names[0].mei || "")); } found = true; }
+        });
+        if (!found) miss.push(w);
+      });
+      drawList();
+      $("mochuMsg").textContent = "外した：" + hit.length + " 件" + (hit.length ? "（" + hit.join("、") + "）" : "") + (miss.length ? "　住所録に見つからない：" + miss.join("、") : "");
+    };
+    // 引っ越した方の住所を書き換える・住所録を保存する（2026-12-21）。書き換えはこの画面の中だけ（送信しない）
+    if ($("chgBtn")) $("chgBtn").onclick = function () {
+      if (!state.rows.length) { alert("先に住所録を読み込んでください。"); return; }
+      if (state.map.zip == null || state.map.addr1 == null) { alert("「2. 列の割り当て」で郵便番号と住所の列を選んでください。"); return; }
+      var R = A.applyChanges(state.rows, state.map, $("chgList").value);
+      if (!R.done.length && !R.miss.length && !R.dup.length && !R.bad.length) { alert("新しい住所を「氏名,郵便番号,住所,建物名」の順で書いてください。"); return; }
+      state.rows = R.rows; if (state.raw) state.raw = ($("hasHead").checked ? [state.raw[0]] : []).concat(state.rows);
+      rebuild();
+      if (R.done.length) { state.cur = R.done[0].i; drawList(); preview(); }
+      $("chgMsg").textContent = "書き換えた：" + R.done.length + " 件" + (R.done.length ? "（" + R.done.map(function (d) { return d.name; }).join("、") + "）" : "") +
+        (R.miss.length ? "　住所録に見つからない：" + R.miss.join("、") : "") + (R.dup.length ? "　同じ名前が複数あるため書き換えていない：" + R.dup.join("、") : "") + (R.bad.length ? "　読めない行：" + R.bad.length + " 行" : "") +
+        (R.done.length ? "　※ 住所録のファイルは書き換わっていません。「住所録を CSV で保存」で保存してください。" : "");
+    };
+    if ($("saveAllBtn")) $("saveAllBtn").onclick = function () {
+      if (!state.rows.length) { alert("先に住所録を読み込んでください。"); return; }
+      var head = $("hasHead").checked ? state.headers.slice() : state.headers.map(function (_, i) { return "列" + (i + 1); });
+      // 今回の印刷のチェックは「今回の印刷」の列に記録だけする（喪中で外した人を来年まで外さないよう、読み込みの「印刷する／しない」には使わない名前）
+      var ci = head.indexOf("今回の印刷"), rows;
+      if (ci < 0) { ci = head.length; head.push("今回の印刷"); }
+      rows = state.rows.map(function (r, i) { var x = r.slice(); while (x.length < head.length) x.push(""); x[ci] = state.recs[i] && state.recs[i].on ? "印刷した" : "外した"; return x; });
+      var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([A.toCSV([head].concat(rows))], { type: "text/csv" })); a.download = "住所録.csv"; document.body.appendChild(a); a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+    };
   }
   document.addEventListener("DOMContentLoaded", init);
   window.AtenaApp = { state: state, rebuild: rebuild };

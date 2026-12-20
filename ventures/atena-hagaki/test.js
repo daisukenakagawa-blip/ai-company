@@ -80,4 +80,21 @@ ok("配置：郵便番号枠の位置と、はがきからはみ出さない", (
   const addr = L.items.filter(i => i.cls === "addr");
   for (const a of name) for (const b of addr) assert.ok(a.x + a.w <= b.x + 0.01, "住所と重なり " + a.s);
 });
-console.log(n + " 件 ok");
+ok("住所の変更を反映（2026-12-21）", () => {
+  const rows = A.parseCSV("氏名,郵便番号,住所,建物名\n山田 太郎,100-0001,東京都千代田区千代田1-1,旧ハイツ101\n佐藤 花子,530-0001,大阪府大阪市北区梅田1-1,\n鈴木 一,060-0001,北海道札幌市中央区北一条西2-1,\n鈴木 一,900-0015,沖縄県那覇市久茂地1-2-3,");
+  const map = A.guessColumns(rows[0]);
+  const R = A.applyChanges(rows.slice(1), map, "山田太郎様,150-0001,東京都渋谷区神宮前1-2-3\n佐藤　花子,５３０－０００２,大阪府大阪市北区曽根崎2-2,新ビル3F\n鈴木 一,111-1111,東京都\n田中 次郎,222-2222,東京都");
+  assert.deepStrictEqual(R.done.map(d => d.i), [0, 1]);
+  assert.deepStrictEqual(R.rows[0], ["山田 太郎", "150-0001", "東京都渋谷区神宮前1-2-3", ""]);  // 引っ越したので旧建物名は消える
+  assert.deepStrictEqual(R.rows[1].slice(1), ["５３０－０００２", "大阪府大阪市北区曽根崎2-2", "新ビル3F"]);
+  assert.deepStrictEqual(R.dup, ["鈴木 一（2件）"]); assert.deepStrictEqual(R.miss, ["田中 次郎"]);
+  assert.strictEqual(rows[1][1], "100-0001");  // 元の配列は変えない
+  // 建物名の列が無い住所録は、住所の後ろに空白で足す（読み込み時に建物名として分かれる）
+  const r2 = A.parseCSV("名前,〒,住所\n山田 太郎,100-0001,東京都千代田区千代田1-1");
+  const m2 = A.guessColumns(r2[0]);
+  const R2 = A.applyChanges(r2.slice(1), m2, "氏名,郵便番号,住所,建物名\n山田 太郎,150-0001,東京都渋谷区神宮前1-2-3,サンプル201");
+  assert.strictEqual(R2.rows[0][2], "東京都渋谷区神宮前1-2-3 サンプル201");
+  assert.strictEqual(A.buildRecord(R2.rows[0], m2, {}).addr2, "サンプル201");
+  assert.strictEqual(A.toCSV([["a", "b,c"], ['x"y', ""]]), '\uFEFFa,"b,c"\r\n"x""y",\r\n');
+});
+console.log(n + " 件 ok（住所の変更を含む）");
