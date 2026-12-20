@@ -101,7 +101,7 @@ t("差し込み先：商品ページとお試し版", M.wantsBeacon(new URL("htt
   // 直後の閲覧（決済の後の製品版など）が日ごとのキーを書き直しても、購入ボタンは消えない
   await M.recordView(req("/atena-hagaki/tool"), e5);
   const st = await M.readStats(e5, 1);
-  t("購入ボタン2件（ボットは除く）・経路別", rb.status === 302 && st.total.buy === 2 && st.buy_sources["msstore /atena-hagaki/"] === 1 && st.buy_sources["app-site /atena-hagaki/"] === 1);
+  t("購入ボタン2件（ボットは決済画面へ移さず数えない）・経路別", rb.status === 200 && st.total.buy === 2 && st.buy_sources["msstore /atena-hagaki/"] === 1 && st.buy_sources["app-site /atena-hagaki/"] === 1);
   t("list が無い KV でも集計は落ちない", (await M.readStats({ UNLOCKS: { get: async () => null } }, 1)).total.buy === 0);
 }
 console.log(`${pass} PASS / ${fail} FAIL`);
