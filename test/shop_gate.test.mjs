@@ -11,6 +11,7 @@ fs.copyFileSync(path.join(root, "lib/shop_tools.js"), path.join(tmp, "lib/shop_t
 fs.copyFileSync(path.join(root, "functions/_middleware.js"), path.join(tmp, "functions/_middleware.js"));
 fs.copyFileSync(path.join(root, "functions/api/unlock.js"), path.join(tmp, "functions/api/unlock.js"));
 fs.copyFileSync(path.join(root, "functions/api/restore.js"), path.join(tmp, "functions/api/restore.js"));
+fs.copyFileSync(path.join(root, "functions/api/buy.js"), path.join(tmp, "functions/api/buy.js"));
 const L = await import(path.join(tmp, "lib/shop_license.js"));
 const MW = await import(path.join(tmp, "functions/_middleware.js"));
 const UN = await import(path.join(tmp, "functions/api/unlock.js"));
@@ -145,4 +146,11 @@ t("商品ページ・お試しは鍵なしで見られる", (await (await mw("/n
   const M = await import(path.join(tmp, "lib/shop_metrics.js"));
   t("閲覧の道の正規化", M.viewPath("/nafuda/demo") === "/nafuda/demo.html" && M.viewPath("/nafuda/") === "/nafuda/" && M.viewPath("/api/x") === null && M.viewPath("/wp-admin/") === null);
   t("流入元（ブラウザから）", M.clientSource("msstore", "", "x.dev") === "ref:msstore" && M.clientSource("", "", "x.dev") === "（直接・不明）" && M.clientSource("", "x.dev", "x.dev") === null && M.clientSource("", "www.bing.com", "x.dev") === "www.bing.com" && M.clientSource("", "<b>", "x.dev") === "（不明）"); }
+// 購入ボタンの入口：人は決済画面へ、ボットは移さない（2026-12-20）
+{ const BY = await import(path.join(tmp, "functions/api/buy.js")), to = "https://buy.stripe.com/abcdef123456";
+  const go = ua => BY.onRequestGet({ request: new Request(`https://x.dev/api/buy?p=nafuda&ref=msstore&to=${encodeURIComponent(to)}`, { headers: ua ? { "User-Agent": ua } : {} }), env: {} });
+  const h = await go("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 Edg/131.0");
+  t("購入の入口：人は決済画面へ（経路つき）", h.status === 302 && h.headers.get("Location") === to + "?client_reference_id=gs-msstore");
+  const b1 = await go("Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)"), b2 = await go("");
+  t("購入の入口：ボット・UA なしは移さない", b1.status === 200 && !b1.headers.get("Location") && b2.status === 200 && (await b1.text()).includes("noindex")); }
 console.log(`\n${pass} PASS / ${failN} FAIL`); fs.rmSync(tmp, { recursive: true }); process.exit(failN ? 1 : 0);
