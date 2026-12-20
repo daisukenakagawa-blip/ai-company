@@ -1,0 +1,2092 @@
+[
+ {
+  "cluster": "hash/encode/utils",
+  "actors": 3351,
+  "active_u30ge5": 636,
+  "u30_total": 258113,
+  "top1": "apify/instagram-scraper",
+  "top1_u30": 74722,
+  "top1_share": 0.29,
+  "top3_share": 0.58,
+  "u30_per_active": 406,
+  "median_primary_price_usd_top15": 0.0027,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "apify/instagram-scraper",
+    74722,
+    613,
+    4.7,
+    "PAY_PER_EVENT",
+    0.0027
+   ],
+   [
+    "clockworks/tiktok-scraper",
+    40680,
+    373,
+    4.8,
+    "PAY_PER_EVENT",
+    0.0037
+   ],
+   [
+    "apify/instagram-reel-scraper",
+    35197,
+    104,
+    4.6,
+    "PAY_PER_EVENT",
+    0.0026
+   ],
+   [
+    "apify/instagram-hashtag-scraper",
+    28122,
+    92,
+    3.4,
+    "PAY_PER_EVENT",
+    0.0026
+   ],
+   [
+    "apify/instagram-search-scraper",
+    10371,
+    33,
+    4.9,
+    "PAY_PER_EVENT",
+    0.0027
+   ],
+   [
+    "clockworks/tiktok-comments-scraper",
+    7786,
+    97,
+    4.8,
+    "PAY_PER_EVENT",
+    0.00125
+   ],
+   [
+    "clockworks/free-tiktok-scraper",
+    3111,
+    74,
+    4.8,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "apidojo/tiktok-scraper",
+    3054,
+    30,
+    4.4,
+    "PAY_PER_EVENT",
+    0.0003
+   ],
+   [
+    "xmolodtsov/tiktok-search-scraper",
+    2446,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.0003
+   ],
+   [
+    "clockworks/tiktok-hashtag-scraper",
+    2378,
+    31,
+    5.0,
+    "PAY_PER_EVENT",
+    0.003
+   ]
+  ]
+ },
+ {
+  "cluster": "email-verify(MX/SMTP)",
+  "actors": 624,
+  "active_u30ge5": 80,
+  "u30_total": 9207,
+  "top1": "bounceverify/bounceverify-email-verifier",
+  "top1_u30": 3870,
+  "top1_share": 0.42,
+  "top3_share": 0.53,
+  "u30_per_active": 115,
+  "median_primary_price_usd_top15": 0.0025,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "bounceverify/bounceverify-email-verifier",
+    3870,
+    5,
+    4.8,
+    "PAY_PER_EVENT",
+    0.00089
+   ],
+   [
+    "data-slayer/instagram-user-info-scraper-cookieless",
+    564,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0045
+   ],
+   [
+    "blessiticus/email-verifier-pro",
+    477,
+    25,
+    5,
+    "PAY_PER_EVENT",
+    0.00085
+   ],
+   [
+    "pnda/email-verifier",
+    351,
+    5,
+    4.5,
+    "PAY_PER_EVENT",
+    0.00095
+   ],
+   [
+    "curious_coder/similarweb-scraper",
+    343,
+    6,
+    4.5,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "michael.g/email-verifier-validator",
+    342,
+    37,
+    4.7,
+    "PAY_PER_EVENT",
+    0.1
+   ],
+   [
+    "cold_email_master/bulk-email-verifier-validator",
+    289,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0007
+   ],
+   [
+    "automation-lab/website-contact-finder",
+    256,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0009
+   ],
+   [
+    "memo23/similarweb-scraper",
+    240,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.00149
+   ],
+   [
+    "radeance/similarweb-scraper",
+    205,
+    10,
+    3.4,
+    "PAY_PER_EVENT",
+    0.008
+   ]
+  ]
+ },
+ {
+  "cluster": "rss/feed",
+  "actors": 1836,
+  "active_u30ge5": 52,
+  "u30_total": 9115,
+  "top1": "harshmaur/reddit-scraper",
+  "top1_u30": 5244,
+  "top1_share": 0.58,
+  "top3_share": 0.7,
+  "u30_per_active": 175,
+  "median_primary_price_usd_top15": 0.0023,
+  "free_in_top10": 1,
+  "top10": [
+   [
+    "harshmaur/reddit-scraper",
+    5244,
+    43,
+    4.7,
+    "PAY_PER_EVENT",
+    0.002
+   ],
+   [
+    "apify/instagram-api-scraper",
+    689,
+    34,
+    3.0,
+    "PAY_PER_EVENT",
+    0.0023
+   ],
+   [
+    "memo23/video-audio-transcriber",
+    430,
+    1,
+    4,
+    "PAY_PER_EVENT",
+    0.0008
+   ],
+   [
+    "tidytools/audio-transcriber",
+    391,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.006
+   ],
+   [
+    "tidydata/audio-video-transcription",
+    209,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "radeance/similarweb-scraper",
+    205,
+    10,
+    3.4,
+    "PAY_PER_EVENT",
+    0.008
+   ],
+   [
+    "lukaskrivka/article-extractor-smart",
+    96,
+    11,
+    4.8,
+    "FREE",
+    null
+   ],
+   [
+    "santamaria-automations/rss-feed-reader",
+    79,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.002
+   ],
+   [
+    "spokentext/spotify-podcast-transcript",
+    59,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "automation-lab/rss-feed-reader",
+    38,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.00115
+   ]
+  ]
+ },
+ {
+  "cluster": "text-utils(lang detect/sentiment/keywords offline)",
+  "actors": 1831,
+  "active_u30ge5": 154,
+  "u30_total": 9075,
+  "top1": "fatihtahta/reddit-scraper-search-fast",
+  "top1_u30": 2595,
+  "top1_share": 0.29,
+  "top3_share": 0.43,
+  "u30_per_active": 59,
+  "median_primary_price_usd_top15": 0.00149,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "fatihtahta/reddit-scraper-search-fast",
+    2595,
+    26,
+    4.4,
+    "PAY_PER_EVENT",
+    0.00149
+   ],
+   [
+    "thewolves/google-play-reviews-scraper",
+    671,
+    8,
+    4.0,
+    "PAY_PER_EVENT",
+    0.0001
+   ],
+   [
+    "thewolves/appstore-reviews-scraper",
+    619,
+    10,
+    5.0,
+    "PAY_PER_EVENT",
+    0.0001
+   ],
+   [
+    "practicaltools/apify-reddit-api",
+    378,
+    5,
+    5,
+    "PAY_PER_EVENT",
+    0.004
+   ],
+   [
+    "scraper_one/x-post-replies-scraper",
+    222,
+    9,
+    3.3,
+    "PAY_PER_EVENT",
+    0.00025
+   ],
+   [
+    "harshmaur/reddit-comments-scraper",
+    190,
+    5,
+    5,
+    "PAY_PER_EVENT",
+    0.0015
+   ],
+   [
+    "apidojo/twitter-replies-scraper",
+    178,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0004
+   ],
+   [
+    "zen-studio/g2-reviews-scraper",
+    170,
+    4,
+    2.7,
+    "PAY_PER_EVENT",
+    0.00649
+   ],
+   [
+    "memo23/expedia-scraper",
+    157,
+    9,
+    5,
+    "PAY_PER_EVENT",
+    0.0025
+   ],
+   [
+    "s_actors/threads-replies-scraper",
+    146,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.000252
+   ]
+  ]
+ },
+ {
+  "cluster": "data-validation(iban/vat/json schema)",
+  "actors": 1645,
+  "active_u30ge5": 55,
+  "u30_total": 8280,
+  "top1": "bounceverify/bounceverify-email-verifier",
+  "top1_u30": 3870,
+  "top1_share": 0.47,
+  "top3_share": 0.59,
+  "u30_per_active": 151,
+  "median_primary_price_usd_top15": 0.001,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "bounceverify/bounceverify-email-verifier",
+    3870,
+    5,
+    4.8,
+    "PAY_PER_EVENT",
+    0.00089
+   ],
+   [
+    "devscrapper/whatsapp-number-validator",
+    559,
+    6,
+    5,
+    "PAY_PER_EVENT",
+    0.007
+   ],
+   [
+    "blessiticus/email-verifier-pro",
+    477,
+    25,
+    5,
+    "PAY_PER_EVENT",
+    0.00085
+   ],
+   [
+    "michael.g/email-verifier-validator",
+    342,
+    37,
+    4.7,
+    "PAY_PER_EVENT",
+    0.1
+   ],
+   [
+    "cold_email_master/bulk-email-verifier-validator",
+    289,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0007
+   ],
+   [
+    "vero-api/whatsapp-number-checker",
+    228,
+    2,
+    5,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "checkthatphone/phone-validator",
+    175,
+    3,
+    5,
+    "PAY_PER_EVENT",
+    0.01
+   ],
+   [
+    "mu0i/email-verifier",
+    156,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "api_factory/whatsapp-number-validator-single-and-bulk",
+    148,
+    3,
+    3.3,
+    "PAY_PER_EVENT",
+    0.00015
+   ],
+   [
+    "apivault_labs/whatsapp-number-validator",
+    130,
+    4,
+    2.1,
+    "PAY_PER_EVENT",
+    0.008
+   ]
+  ]
+ },
+ {
+  "cluster": "screenshot",
+  "actors": 1129,
+  "active_u30ge5": 40,
+  "u30_total": 6762,
+  "top1": "apify/screenshot-url",
+  "top1_u30": 4092,
+  "top1_share": 0.61,
+  "top3_share": 0.71,
+  "u30_per_active": 169,
+  "median_primary_price_usd_top15": 0.00349,
+  "free_in_top10": 1,
+  "top10": [
+   [
+    "apify/screenshot-url",
+    4092,
+    20,
+    3.9,
+    "FREE",
+    null
+   ],
+   [
+    "cheapapi/website-screenshot-api",
+    420,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.00089
+   ],
+   [
+    "steadydata/image-ocr-text",
+    269,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "zenomastro/image-ocr-text-extractor",
+    197,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "solidcode/google-play-apps-scraper",
+    191,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0006
+   ],
+   [
+    "moonweil/url-screenshot-api",
+    142,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.004
+   ],
+   [
+    "get_anything/web-unblocker",
+    111,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "gochujang/image-ocr-extractor",
+    67,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "i-scraper/website-screenshot",
+    61,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.006
+   ],
+   [
+    "epctex/google-play-scraper",
+    54,
+    11,
+    5.0,
+    "PAY_PER_EVENT",
+    0.0001
+   ]
+  ]
+ },
+ {
+  "cluster": "dataset-merge/dedup/transform",
+  "actors": 2183,
+  "active_u30ge5": 130,
+  "u30_total": 6008,
+  "top1": "lukaskrivka/dedup-datasets-limited-permissions",
+  "top1_u30": 627,
+  "top1_share": 0.1,
+  "top3_share": 0.21,
+  "u30_per_active": 46,
+  "median_primary_price_usd_top15": 0.001,
+  "free_in_top10": 1,
+  "top10": [
+   [
+    "lukaskrivka/dedup-datasets-limited-permissions",
+    627,
+    0,
+    0,
+    "FREE",
+    null
+   ],
+   [
+    "b2bsearch/company-employees",
+    364,
+    3,
+    5,
+    "PAY_PER_EVENT",
+    0.00225
+   ],
+   [
+    "memo23/instagram-hashtag-scraper",
+    298,
+    1,
+    4,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "memo23/wellfound-jobs-scraper",
+    281,
+    3,
+    5,
+    "PAY_PER_EVENT",
+    0.00099
+   ],
+   [
+    "memo23/remote-jobs-aggregator",
+    208,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.00199
+   ],
+   [
+    "jobspipe/jobspipe-job-search",
+    166,
+    2,
+    4.4,
+    "PAY_PER_EVENT",
+    0.00196
+   ],
+   [
+    "epctex/instagram-video-downloader",
+    133,
+    10,
+    4.9,
+    "PAY_PER_EVENT",
+    0.02
+   ],
+   [
+    "memo23/linkedin-jobs-scraper",
+    122,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.00069
+   ],
+   [
+    "humble-echidna/dataset-transform",
+    118,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "meka.im/linkedin-jobs-scraper",
+    115,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0003
+   ]
+  ]
+ },
+ {
+  "cluster": "ocr(local)",
+  "actors": 1043,
+  "active_u30ge5": 43,
+  "u30_total": 3648,
+  "top1": "apify/facebook-photos-scraper",
+  "top1_u30": 716,
+  "top1_share": 0.2,
+  "top3_share": 0.39,
+  "u30_per_active": 85,
+  "median_primary_price_usd_top15": 0.00499,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "apify/facebook-photos-scraper",
+    716,
+    10,
+    4.7,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "afanasenko/instagram-reel-script-extractor",
+    437,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.075
+   ],
+   [
+    "steadydata/image-ocr-text",
+    269,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "borderline/google-lens",
+    263,
+    4,
+    3.9,
+    "PAY_PER_EVENT",
+    0.0065
+   ],
+   [
+    "zenomastro/image-ocr-text-extractor",
+    197,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "apify/facebook-hashtag-scraper",
+    130,
+    6,
+    4.2,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "memo23/pdf-text-extractor",
+    118,
+    2,
+    5.0,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "domestic_buffalograss/google-ads-transparency-scraper",
+    106,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "rainminer/instagram-post-text-extractor",
+    79,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "gochujang/image-ocr-extractor",
+    67,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.003
+   ]
+  ]
+ },
+ {
+  "cluster": "tech-stack detect",
+  "actors": 2000,
+  "active_u30ge5": 64,
+  "u30_total": 3606,
+  "top1": "trakk/similarweb-scraper",
+  "top1_u30": 495,
+  "top1_share": 0.14,
+  "top3_share": 0.27,
+  "u30_per_active": 56,
+  "median_primary_price_usd_top15": 0.002,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "trakk/similarweb-scraper",
+    495,
+    2,
+    5,
+    "PAY_PER_EVENT",
+    0.0005
+   ],
+   [
+    "pnda/shopify-woocommerce-stores",
+    270,
+    4,
+    5.0,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "insanedev/shopify-store-list",
+    222,
+    3,
+    3.9,
+    "PAY_PER_EVENT",
+    0.0055
+   ],
+   [
+    "omkar-cloud/crunchbase-scraper",
+    191,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.002
+   ],
+   [
+    "builtwith/builtwith-official-technology-scraper",
+    150,
+    5,
+    5,
+    "PAY_PER_EVENT",
+    0.002
+   ],
+   [
+    "magicfingers/techstack-detector",
+    113,
+    2,
+    4.3,
+    "PAY_PER_EVENT",
+    0.002
+   ],
+   [
+    "zaver.api/shopify-store-finder",
+    70,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.00099
+   ],
+   [
+    "parsebird/hiring-cafe-scraper",
+    66,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "atomus/linkedin-company-scraper",
+    49,
+    3,
+    5,
+    "PAY_PER_EVENT",
+    0.0035
+   ],
+   [
+    "automation-lab/wappalyzer-technology-lookup",
+    48,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0002405
+   ]
+  ]
+ },
+ {
+  "cluster": "qr/barcode",
+  "actors": 857,
+  "active_u30ge5": 61,
+  "u30_total": 3055,
+  "top1": "silentflow/jd-products-scraper",
+  "top1_u30": 791,
+  "top1_share": 0.26,
+  "top3_share": 0.38,
+  "u30_per_active": 50,
+  "median_primary_price_usd_top15": 0.003,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "silentflow/jd-products-scraper",
+    791,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.00219
+   ],
+   [
+    "trovevault/shopify-products-scraper",
+    193,
+    8,
+    5,
+    "PAY_PER_EVENT",
+    0.0009
+   ],
+   [
+    "autofacts/shopify",
+    183,
+    7,
+    4.2,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "memo23/amazon-search",
+    152,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "piotrv1001/jd-shop-products-scraper",
+    128,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.002
+   ],
+   [
+    "memo23/google-shopping-scraper",
+    105,
+    1,
+    5.0,
+    "PAY_PER_EVENT",
+    0.0025
+   ],
+   [
+    "muhammetakkurtt/whatsapp-number-checker",
+    100,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.008
+   ],
+   [
+    "apimy/idealo-scraper",
+    77,
+    4,
+    5.0,
+    "PAY_PER_EVENT",
+    0.0039
+   ],
+   [
+    "gochujang/image-ocr-extractor",
+    67,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "cocomoon/oliveyoung-scraper",
+    57,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.004
+   ]
+  ]
+ },
+ {
+  "cluster": "url-utils(redirect/broken links/status)",
+  "actors": 1304,
+  "active_u30ge5": 40,
+  "u30_total": 3040,
+  "top1": "trakk/ahrefs-seo-scraper",
+  "top1_u30": 696,
+  "top1_share": 0.23,
+  "top3_share": 0.41,
+  "u30_per_active": 76,
+  "median_primary_price_usd_top15": 0.0045,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "trakk/ahrefs-seo-scraper",
+    696,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0036
+   ],
+   [
+    "pnda/semrush-keyword",
+    444,
+    9,
+    4.9,
+    "PAY_PER_EVENT",
+    0.0072
+   ],
+   [
+    "automation-lab/bulk-url-status-checker",
+    121,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.00085
+   ],
+   [
+    "s-r/backlinks-checker",
+    93,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.01
+   ],
+   [
+    "santhej/backlink-checker",
+    93,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "meridianlabs/backlink-checker",
+    69,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.03
+   ],
+   [
+    "smart-digital/complete-seo-audit-tool",
+    67,
+    4,
+    5,
+    "PAY_PER_EVENT",
+    0.04
+   ],
+   [
+    "cheapapi/backlink-checker",
+    59,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.035
+   ],
+   [
+    "memo23/ahrefs-scraper",
+    47,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.01
+   ],
+   [
+    "khadinakbar/broken-link-checker",
+    45,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ]
+  ]
+ },
+ {
+  "cluster": "sitemap/robots",
+  "actors": 2683,
+  "active_u30ge5": 33,
+  "u30_total": 2655,
+  "top1": "pequod-labs/company-decision-maker-finder",
+  "top1_u30": 170,
+  "top1_share": 0.06,
+  "top3_share": 0.14,
+  "u30_per_active": 80,
+  "median_primary_price_usd_top15": 0.00325,
+  "free_in_top10": 1,
+  "top10": [
+   [
+    "pequod-labs/company-decision-maker-finder",
+    170,
+    2,
+    5,
+    "PAY_PER_EVENT",
+    0.06
+   ],
+   [
+    "automation-lab/bulk-url-status-checker",
+    121,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.00085
+   ],
+   [
+    "topapi/website-content-crawler",
+    68,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0012
+   ],
+   [
+    "rod_analytics/lighthouse-audit",
+    60,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0015
+   ],
+   [
+    "apify/sitemap-extractor",
+    56,
+    8,
+    3.2,
+    "PAY_PER_EVENT",
+    0.0005
+   ],
+   [
+    "khadinakbar/broken-link-checker",
+    45,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "boxbox10/sitemap-extractor",
+    45,
+    0,
+    0,
+    "FREE",
+    null
+   ],
+   [
+    "fayoussef/seo-geo-aeo-audit",
+    35,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0045
+   ],
+   [
+    "memo23/pitchbook-scraper",
+    33,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.012
+   ],
+   [
+    "neverempty/pagespeed-lighthouse-audit",
+    33,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.03
+   ]
+  ]
+ },
+ {
+  "cluster": "image-convert/compress/resize",
+  "actors": 1017,
+  "active_u30ge5": 35,
+  "u30_total": 2013,
+  "top1": "cheapapi/website-screenshot-api",
+  "top1_u30": 420,
+  "top1_share": 0.21,
+  "top3_share": 0.37,
+  "u30_per_active": 58,
+  "median_primary_price_usd_top15": 0.0017000000000000001,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "cheapapi/website-screenshot-api",
+    420,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.00089
+   ],
+   [
+    "dev00/bing-mobile-Friendliness-checker",
+    176,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.004
+   ],
+   [
+    "marielise.dev/image-converter",
+    144,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.002
+   ],
+   [
+    "moonweil/url-screenshot-api",
+    142,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.004
+   ],
+   [
+    "gazidev/base64-file-converter",
+    107,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0008
+   ],
+   [
+    "gochujang/image-ocr-extractor",
+    67,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "andok/wayback-machine-scraper",
+    35,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "getascraper/bulk-image-downloader",
+    28,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.00089
+   ],
+   [
+    "automation-lab/video-thumbnail-frame-extractor",
+    26,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0014
+   ],
+   [
+    "lergassy/ocr-text-extractor",
+    22,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.001
+   ]
+  ]
+ },
+ {
+  "cluster": "accessibility/lighthouse audit",
+  "actors": 1294,
+  "active_u30ge5": 32,
+  "u30_total": 1821,
+  "top1": "josh99smith/pagespeed-insights-audit",
+  "top1_u30": 259,
+  "top1_share": 0.14,
+  "top3_share": 0.23,
+  "u30_per_active": 57,
+  "median_primary_price_usd_top15": 0.005,
+  "free_in_top10": 2,
+  "top10": [
+   [
+    "josh99smith/pagespeed-insights-audit",
+    259,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.004
+   ],
+   [
+    "s-r/backlinks-checker",
+    93,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.01
+   ],
+   [
+    "smart-digital/complete-seo-audit-tool",
+    67,
+    4,
+    5,
+    "PAY_PER_EVENT",
+    0.04
+   ],
+   [
+    "rod_analytics/lighthouse-audit",
+    60,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0015
+   ],
+   [
+    "constant_quadruped/lighthouse-auditor",
+    52,
+    0,
+    0,
+    "FREE",
+    null
+   ],
+   [
+    "boxbox10/sitemap-extractor",
+    45,
+    0,
+    0,
+    "FREE",
+    null
+   ],
+   [
+    "logiover/website-seo-audit-crawler",
+    35,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.01
+   ],
+   [
+    "autofacts/metadata-scraper",
+    35,
+    2,
+    5,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "fayoussef/seo-geo-aeo-audit",
+    35,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0045
+   ],
+   [
+    "neverempty/pagespeed-lighthouse-audit",
+    33,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.03
+   ]
+  ]
+ },
+ {
+  "cluster": "domain-availability/whois/rdap/dns",
+  "actors": 1445,
+  "active_u30ge5": 32,
+  "u30_total": 1607,
+  "top1": "vortex_data/similarweb-scraper",
+  "top1_u30": 113,
+  "top1_share": 0.07,
+  "top3_share": 0.16,
+  "u30_per_active": 50,
+  "median_primary_price_usd_top15": 0.0022500000000000003,
+  "free_in_top10": 1,
+  "top10": [
+   [
+    "vortex_data/similarweb-scraper",
+    113,
+    2,
+    5.0,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "automation-lab/domain-availability-checker",
+    90,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.002
+   ],
+   [
+    "ryanclinton/bulk-email-verifier",
+    55,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "bridgeworks/domain-checker",
+    43,
+    1,
+    1,
+    "FREE",
+    null
+   ],
+   [
+    "ucchiii/domain-availability-checker",
+    38,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0005
+   ],
+   [
+    "sourabhbgp/similarweb-scraper",
+    36,
+    1,
+    5.0,
+    "PAY_PER_EVENT",
+    0.002
+   ],
+   [
+    "santamaria-automations/domain-whois-dns",
+    30,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "pvalyou/website-liveness-check",
+    29,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "ntriqpro/osint-recon-suite",
+    25,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.2
+   ],
+   [
+    "agenscrape/whois-domain-lookup",
+    24,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0025
+   ]
+  ]
+ },
+ {
+  "cluster": "favicon/meta/og tags",
+  "actors": 714,
+  "active_u30ge5": 20,
+  "u30_total": 1110,
+  "top1": "moonweil/url-screenshot-api",
+  "top1_u30": 142,
+  "top1_share": 0.13,
+  "top3_share": 0.3,
+  "u30_per_active": 56,
+  "median_primary_price_usd_top15": 0.003,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "moonweil/url-screenshot-api",
+    142,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.004
+   ],
+   [
+    "premiumscraper/facebook-pages-profile-scraper",
+    124,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "smart-digital/complete-seo-audit-tool",
+    67,
+    4,
+    5,
+    "PAY_PER_EVENT",
+    0.04
+   ],
+   [
+    "benthepythondev/favicon-extractor",
+    40,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0018
+   ],
+   [
+    "haketa/bulk-company-domain",
+    35,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.0009
+   ],
+   [
+    "autofacts/metadata-scraper",
+    35,
+    2,
+    5,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "s-r/free-google-search-results-serp---only-0-25-per-1-000-results",
+    33,
+    4,
+    4.5,
+    "PAY_PER_EVENT",
+    0.00035
+   ],
+   [
+    "scrape.badger/google-lens-scraper",
+    21,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.006
+   ],
+   [
+    "parseforge/website-content-crawler",
+    20,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.025
+   ],
+   [
+    "gazidev/website-brand-extractor",
+    20,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0015
+   ]
+  ]
+ },
+ {
+  "cluster": "pdf-tools(merge/split/convert)",
+  "actors": 819,
+  "active_u30ge5": 10,
+  "u30_total": 872,
+  "top1": "automation-lab/pdf-text-extractor",
+  "top1_u30": 170,
+  "top1_share": 0.19,
+  "top3_share": 0.35,
+  "u30_per_active": 87,
+  "median_primary_price_usd_top15": 0.005,
+  "free_in_top10": 1,
+  "top10": [
+   [
+    "automation-lab/pdf-text-extractor",
+    170,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "gazidev/base64-file-converter",
+    107,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0008
+   ],
+   [
+    "gochujang/pdf-text-extractor",
+    31,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "lergassy/pdf-text-extractor",
+    18,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "automation-lab/html-to-pdf-converter",
+    17,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.00575
+   ],
+   [
+    "power_on/screenshot-url-pdf",
+    11,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.01
+   ],
+   [
+    "autofacts/website-screenshot-api",
+    8,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.004
+   ],
+   [
+    "marielise.dev/pdf-to-mp3",
+    8,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.04
+   ],
+   [
+    "nerolabs/bulk-ocr-image-pdf-to-text",
+    7,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "apify/html-to-pdf-converter",
+    7,
+    3,
+    4.3,
+    "FREE",
+    null
+   ]
+  ]
+ },
+ {
+  "cluster": "html-to-markdown/text",
+  "actors": 952,
+  "active_u30ge5": 15,
+  "u30_total": 831,
+  "top1": "fastcrawler/x-twitter-article-to-markdown",
+  "top1_u30": 56,
+  "top1_share": 0.07,
+  "top3_share": 0.15,
+  "u30_per_active": 55,
+  "median_primary_price_usd_top15": 0.001562536477,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "fastcrawler/x-twitter-article-to-markdown",
+    56,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.01
+   ],
+   [
+    "shelvick/smart-page-fetcher",
+    34,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0005
+   ],
+   [
+    "gochujang/pdf-text-extractor",
+    31,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "epctex/web-fetch",
+    30,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0004
+   ],
+   [
+    "epctex/web-fetch-api",
+    15,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0004
+   ],
+   [
+    "lentic_clockss/stealth-web-scraper",
+    9,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "parsebird/x-twitter-article-markdown",
+    7,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.00599
+   ],
+   [
+    "extremescrapes/webpage-to-markdown",
+    6,
+    4,
+    5,
+    "PAY_PER_EVENT",
+    0.05
+   ],
+   [
+    "xtech/news-source-crawler",
+    5,
+    3,
+    4.8,
+    "PAY_PER_EVENT",
+    0.001562536477
+   ],
+   [
+    "webdatatools/website-to-markdown",
+    5,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ]
+  ]
+ },
+ {
+  "cluster": "phone-validate(offline)",
+  "actors": 378,
+  "active_u30ge5": 22,
+  "u30_total": 735,
+  "top1": "checkthatphone/phone-validator",
+  "top1_u30": 175,
+  "top1_share": 0.24,
+  "top3_share": 0.43,
+  "u30_per_active": 33,
+  "median_primary_price_usd_top15": 0.003,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "checkthatphone/phone-validator",
+    175,
+    3,
+    5,
+    "PAY_PER_EVENT",
+    0.01
+   ],
+   [
+    "memo23/phone-enrichment",
+    91,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "logical_vivacity/phone-number-enrichment",
+    53,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.06
+   ],
+   [
+    "clearpath/telegram-phone-number-validator",
+    24,
+    2,
+    5,
+    "PAY_PER_EVENT",
+    0.00499
+   ],
+   [
+    "enrich-crm/whatsapp-number-checker",
+    18,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0072
+   ],
+   [
+    "socialscrapers/contact-details-scraper",
+    17,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.00127
+   ],
+   [
+    "scrapersdelight/phone-number-validator-scraper",
+    14,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "unrivaled_fortress/phone-lookup",
+    13,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.004
+   ],
+   [
+    "lergassy/email-phone-verifier",
+    12,
+    5,
+    5,
+    "PAY_PER_EVENT",
+    0.0007
+   ],
+   [
+    "apifry/website-contact-extractor",
+    11,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.003
+   ]
+  ]
+ },
+ {
+  "cluster": "file/format convert(xlsx/xml/yaml)",
+  "actors": 491,
+  "active_u30ge5": 11,
+  "u30_total": 565,
+  "top1": "humble-echidna/dataset-transform",
+  "top1_u30": 118,
+  "top1_share": 0.21,
+  "top3_share": 0.36,
+  "u30_per_active": 51,
+  "median_primary_price_usd_top15": 0.002,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "humble-echidna/dataset-transform",
+    118,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "gazidev/dataset-filter-transform",
+    54,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0002
+   ],
+   [
+    "igolaizola/x-twitter-scraper-ppe",
+    31,
+    6,
+    5,
+    "PAY_PER_EVENT",
+    0.0003
+   ],
+   [
+    "eliai/excel-to-json",
+    21,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.03
+   ],
+   [
+    "radeance/kununu-reviews-scraper",
+    16,
+    3,
+    5.0,
+    "PAY_PER_EVENT",
+    0.018
+   ],
+   [
+    "igolaizola/x-twitter-scraper",
+    9,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0003
+   ],
+   [
+    "tinplatelabs/dataset-toolkit",
+    9,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.002
+   ],
+   [
+    "123webdata/buyee-scraper",
+    8,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "web.harvester/excel-to-csv",
+    7,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.0001
+   ],
+   [
+    "clearpath/whatsapp-profile-avatar-age-gender-api",
+    6,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.009
+   ]
+  ]
+ },
+ {
+  "cluster": "ssl/security-headers check",
+  "actors": 643,
+  "active_u30ge5": 3,
+  "u30_total": 409,
+  "top1": "lergassy/domain-intelligence-scraper",
+  "top1_u30": 11,
+  "top1_share": 0.03,
+  "top3_share": 0.06,
+  "u30_per_active": 136,
+  "median_primary_price_usd_top15": 0.003,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "lergassy/domain-intelligence-scraper",
+    11,
+    2,
+    5,
+    "PAY_PER_EVENT",
+    0.004
+   ],
+   [
+    "automation-lab/website-health-report",
+    7,
+    1,
+    5.0,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "power_on/tech-stack-audit",
+    6,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.05
+   ],
+   [
+    "automation-lab/ssl-certificate-checker",
+    4,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.00115
+   ],
+   [
+    "inexhaustible_glass/domain-health-audit",
+    3,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.03
+   ],
+   [
+    "visita/domain-inspector",
+    3,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.004
+   ],
+   [
+    "santamaria-automations/ssl-certificate-inspector",
+    3,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "pnda/website-load-test",
+    3,
+    2,
+    5.0,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "chrisp1211/certificate-search-scraper-max",
+    2,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "s-r/free-domain-technology-stack-scanner",
+    2,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.005
+   ]
+  ]
+ },
+ {
+  "cluster": "address-parse/normalize",
+  "actors": 266,
+  "active_u30ge5": 7,
+  "u30_total": 275,
+  "top1": "kaix/google-geocoding-scraper",
+  "top1_u30": 42,
+  "top1_share": 0.15,
+  "top3_share": 0.23,
+  "u30_per_active": 39,
+  "median_primary_price_usd_top15": 0.001,
+  "free_in_top10": 0,
+  "top10": [
+   [
+    "kaix/google-geocoding-scraper",
+    42,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.0001
+   ],
+   [
+    "topapi/google-geocoding-scraper",
+    12,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    9.5e-05
+   ],
+   [
+    "davidar/openstreetmap-directions-api",
+    8,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.003
+   ],
+   [
+    "datascoutapi/email-address-validator",
+    7,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.00049
+   ],
+   [
+    "perryay/image-metadata-analyzer",
+    5,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "yadroo/osm-geocode",
+    5,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.002
+   ],
+   [
+    "ryanclinton/nominatim-geocoder",
+    5,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ],
+   [
+    "nibble/address-validation-normalizer",
+    4,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.002
+   ],
+   [
+    "sian.agency/exif-gps-metadata-extractor",
+    3,
+    1,
+    5,
+    "PAY_PER_EVENT",
+    0.005
+   ],
+   [
+    "scrapemint/us-address-checker",
+    3,
+    0,
+    0,
+    "PAY_PER_EVENT",
+    0.001
+   ]
+  ]
+ }
+]
