@@ -1,9 +1,9 @@
-# AgentMint Factory ダッシュボード（2026-12-20）
+# AgentMint Factory ダッシュボード（2026-12-21）
 
 ## 費用0円の見張り
 
-- 判定：**OK**（2026-12-20T06:34:30+00:00）
-- Apify：プラン FREE、今月の利用 $0.029271190834166835 / 上限 $5（0.0059）
+- 判定：**OK**（2026-12-21T01:18:02+00:00）
+- Apify：プラン FREE、今月の利用 $0.02934757798380186 / 上限 $5（0.0059）
 - GitHub：公開リポジトリ=True
 - 外部への支払い：0円
 
@@ -29,13 +29,13 @@
 
 | Actor | 30日利用者 | 30日実行 | 失敗率 |
 |---|---|---|---|
-| lukaskrivka/dedup-datasets-limited-permissions | 627 | 1621 | 0.618 |
-| humble-echidna/dataset-transform | 114 | 739 | 0.004 |
-| rl1987/jq-helper | 182 | 364 | 0.0 |
+| lukaskrivka/dedup-datasets-limited-permissions | 601 | 1634 | 0.621 |
+| humble-echidna/dataset-transform | 102 | 750 | 0.004 |
+| rl1987/jq-helper | 179 | 367 | 0.0 |
 | nerolabs/dataset-filter-transform | 29 | 281 | 0.043 |
 | saliga/dataset-merge-dedupe | 60 | 326 | 0.006 |
-| tidydata/merge-dedupe-datasets | 85 | 881 | 0.006 |
-| marielise.dev/image-converter | 144 | 1843 | 0.084 |
-| gazidev/base64-file-converter | 107 | 474 | 0.002 |
-| memo23/pdf-text-extractor | 118 | 4275 | 0.002 |
-| automation-lab/pdf-text-extractor | 170 | 2141 | 0.008 |
+| tidydata/merge-dedupe-datasets | 81 | 885 | 0.006 |
+| marielise.dev/image-converter | 145 | 1888 | 0.084 |
+| gazidev/base64-file-converter | 113 | 482 | 0.002 |
+| memo23/pdf-text-extractor | 120 | 4289 | 0.002 |
+| automation-lab/pdf-text-extractor | 168 | 2174 | 0.008 |
