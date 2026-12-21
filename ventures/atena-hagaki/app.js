@@ -107,9 +107,10 @@
     drawList(); preview();
   }
   function drawList() {
-    var o = opt(), on = 0, warn = 0, h = "";
+    var o = opt(), on = 0, warn = 0, h = "", dup = A.duplicates(state.recs), dupOn = 0;
     state.recs.forEach(function (r, i) {
       var L = A.layout(r, o), w = r.warn.concat(L.warn);
+      if (dup[i] != null) { w = w.concat(["" + (dup[i] + 1) + "番と同じ宛名・住所です（2枚目）"]); if (r.on && state.recs[dup[i]].on) dupOn++; }
       if (r.on) on++; if (w.length && r.on) warn++;
       var nm = r.companyOnly ? r.company + " 御中" : r.names.map(function (n) { return (n.sei ? n.sei + " " : "") + n.mei; }).join("・");
       h += '<tr class="' + (i === state.cur ? "cur " : "") + (r.on ? "" : "off") + '" data-i="' + i + '"><td><input type="checkbox" data-c="' + i + '"' + (r.on ? " checked" : "") + "></td><td>" + (i + 1) +
@@ -118,6 +119,7 @@
     });
     $("list").innerHTML = h;
     $("count").innerHTML = "印刷する：<b>" + on + "</b> 枚" + (warn ? "　<span class='wtxt'>要確認：" + warn + " 件</span>" : "") +
+      (dupOn ? "　<span class='wtxt'>同じ宛名・住所が2枚：" + dupOn + " 件（チェックを外すと1枚になります）</span>" : "") +
       (LIMIT < Infinity ? "　<span class='wtxt'>お試し版は先頭 " + LIMIT + " 枚まで印刷できます</span>" : "");
     Array.prototype.forEach.call($("list").querySelectorAll("tr"), function (tr) {
       tr.onclick = function (e) {

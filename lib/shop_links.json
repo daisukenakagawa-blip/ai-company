@@ -393,5 +393,15 @@
   "slug": "gomi-calendar",
   "amount": 300,
   "currency": "jpy"
+ },
+ "plink_1UpEeKKA1rNhuXon34XG6i7g": {
+  "slug": "furusato-onestop",
+  "amount": 300,
+  "currency": "jpy"
+ },
+ "plink_1UpEeLKA1rNhuXonlAbxTjwn": {
+  "slug": "bingo-card",
+  "amount": 300,
+  "currency": "jpy"
  }
 }

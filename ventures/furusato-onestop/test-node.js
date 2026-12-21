@@ -1,0 +1,23 @@
+const F=require("../_shop/furusato-onestop/core.js");
+let pass=0,fail=0;function eq(n,a,b){const ok=JSON.stringify(a)===JSON.stringify(b);ok?pass++:fail++;console.log((ok?"PASS ":"FAIL ")+n+(ok?"":" → "+JSON.stringify(a)+" ≠ "+JSON.stringify(b)));}
+eq("日付",[F.parseDate("2026/12/20"),F.parseDate("２０２６年１２月２日"),F.parseDate("12/5"),F.parseDate("20261201"),F.parseDate("2026-13-01"),F.parseDate("きのう")],[{y:2026,m:12,d:20},{y:2026,m:12,d:2},{y:null,m:12,d:5},{y:2026,m:12,d:1},null,null]);
+eq("申請の状態",["済","提出済み","オンライン済","○","","未","まだ","不要","確定申告","よく分からない"].map(F.parseStatus),["done","done","done","done","todo","todo","todo","none","none","todo"]);
+eq("証明書",["あり","届いた","","未着","なし","○"].map(F.parseCert),["yes","yes","","no","no","yes"]);
+let r=F.parse("寄附日,自治体,金額,申請,受領証明書,メモ\n2026/6/14,北海道 みなみ町,10000,済,あり,米\n2026/10/21,北海道　みなみ町,\"10,000\",まだ,,\n2026/11/30,かわべ村,12000円,,,\n2025/12/31,あおば町,5000,済,,\n,,,\n2026/12/1,,5000\n2026/12/2,うみべ市,abc\nきのう,やま市,3000,済");
+eq("読み取り",r.items.map(i=>[i.place,i.amount,i.status]),[["北海道 みなみ町",10000,"done"],["北海道 みなみ町",10000,"todo"],["かわべ村",12000,"todo"],["あおば町",5000,"done"],["やま市",3000,"done"]]);
+eq("読めない行（自治体なし・金額・日付）",r.bad.length,3);
+let S=F.summarize(r.items,2026,{y:2026,m:12,d:22});
+eq("同じ自治体は1団体・前の年は数えない",[S.nPlaces,S.items.length,S.other.length,S.total],[3,4,1,35000]);
+eq("申請がまだ",S.todo.map(i=>i.place),["北海道 みなみ町","かわべ村"]);
+eq("期限と残りの日数",[S.deadline,S.daysLeft],[{y:2027,m:1,d:10},19]);
+eq("日付なしは最後",S.items.map(i=>i.place),["北海道 みなみ町","北海道 みなみ町","かわべ村","やま市"]);
+eq("申請した自治体",S.appliedPlaces.map(g=>g.name),["北海道 みなみ町","やま市"]);
+let six=F.parse(["a市","b市","c市","d市","e市","f市","a市"].map((p,i)=>"2026/1/"+(i+1)+","+p+",1000,済").join("\n"));
+let S6=F.summarize(six.items,2026,null);
+eq("5団体を超える",[S6.nPlaces,S6.over,F.summarize(six.items.slice(0,5),2026,null).over],[6,true,false]);
+eq("見出しなし（既定の列の順）",F.parse("2026/1/1,x町,1000,済").items[0].status,"done");
+eq("見出しの順が違う",F.parse("金額,自治体,ワンストップ\n1000,x町,済").items.map(i=>[i.place,i.amount,i.status]),[["x町",1000,"done"]]);
+eq("期限を過ぎた",F.summarize(r.items,2026,{y:2027,m:1,d:12}).daysLeft,-2);
+eq("CSV",F.csv(S).split("\r\n")[0],"\uFEFF寄附日,自治体,金額,ワンストップ特例の申請,受領証明書,メモ");
+eq("円",[F.yen(1234567),F.yen(0)],["1,234,567円","0円"]);
+console.log(pass+" PASS / "+fail+" FAIL");if(fail)process.exit(1);

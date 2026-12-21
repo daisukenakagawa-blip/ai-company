@@ -1,0 +1,23 @@
+const B=require("../_shop/bingo-card/core.js");
+let pass=0,fail=0;function eq(n,a,b){const ok=JSON.stringify(a)===JSON.stringify(b);ok?pass++:fail++;console.log((ok?"PASS ":"FAIL ")+n+(ok?"":" → "+JSON.stringify(a)+" ≠ "+JSON.stringify(b)));}
+eq("列の範囲 5×5 1〜75",B.bands(5,75).map(b=>[b[0],b[b.length-1]]),[[1,15],[16,30],[31,45],[46,60],[61,75]]);
+let O={mode:"num",size:5,max:75,free:true,count:40,seed:"x"};
+let cs=B.make(O);
+eq("40枚・すべて違う",[cs.length,new Set(cs.map(c=>c.join("|"))).size],[40,40]);
+eq("真ん中は FREE",cs.every(c=>c[12]===null),true);
+eq("列の範囲に入る",cs.every(c=>c.every((v,i)=>v===null||(v>=(i%5)*15+1&&v<=(i%5)*15+15))),true);
+eq("1枚の中に重複なし",cs.every(c=>new Set(c.filter(v=>v!==null)).size===24),true);
+eq("同じ合言葉なら同じ",B.make(O)[7].join(),cs[7].join());
+eq("違う合言葉なら違う",B.make({...O,seed:"y"})[0].join()!==cs[0].join(),true);
+eq("FREE なし",B.make({...O,free:false,count:2})[0].includes(null),false);
+eq("4×4 は真ん中なし",B.make({...O,size:4,count:1})[0].includes(null),false);
+let W=B.words("apple\nApple\nりんご、みかん, ぶどう\n\n もも \nなし,かき,くり");
+eq("言葉の読み取り（重複・空を除く）",[W.list,W.dup],[["apple","りんご","みかん","ぶどう","もも","なし","かき","くり"],["Apple"]]);
+let WO={mode:"word",size:3,words:W.list,free:true,count:5,seed:"s"};
+eq("3×3 FREE は8語でよい",B.check(WO),"");
+eq("言葉が足りない",B.check({...WO,free:false}).startsWith("言葉が 8 個"),true);
+let wc=B.make(WO);eq("言葉のカード",[wc.length,wc.every(c=>c[4]===null&&new Set(c.filter(Boolean)).size===8)],[5,true]);
+eq("並びの数が足りないときは作れる分だけ",B.make({mode:"word",size:3,words:["a","b","c","d","e","f","g","h","i"],free:false,count:400000,seed:"q"}).length<=362880,true);
+eq("数字の範囲が狭い",B.check({mode:"num",size:5,max:20,free:true}).startsWith("数字の範囲"),true);
+eq("読み上げる順番は全部を1回ずつ",B.callOrder(O).slice().sort((a,b)=>a-b).join(),Array.from({length:75},(_, i)=>i+1).join());
+console.log(pass+" PASS / "+fail+" FAIL");if(fail)process.exit(1);

@@ -97,4 +97,10 @@ ok("住所の変更を反映（2026-12-21）", () => {
   assert.strictEqual(A.buildRecord(R2.rows[0], m2, {}).addr2, "サンプル201");
   assert.strictEqual(A.toCSV([["a", "b,c"], ['x"y', ""]]), '\uFEFFa,"b,c"\r\n"x""y",\r\n');
 });
+ok("同じ宛名・住所の2枚目を知らせる", function () {
+  var map = { name: 0, zip: 1, addr1: 2 };
+  var rows = [["山田 太郎", "1000001", "東京都千代田区1丁目2番3号"], ["山田　太郎様", "100-0001", "東京都千代田区１－２－３"], ["山田 太郎", "1000001", "東京都千代田区9-9"], ["佐藤 花子", "1000001", "東京都千代田区1-2-3"], ["山田 太郎", "1000001", "東京都千代田区1-2-3"]];
+  var recs = rows.map(function (r) { return A.buildRecord(r, map, {}); });
+  assert.deepStrictEqual(A.duplicates(recs), { 1: 0, 4: 0 });
+});
 console.log(n + " 件 ok（住所の変更を含む）");

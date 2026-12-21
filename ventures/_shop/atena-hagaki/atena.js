@@ -301,12 +301,24 @@
     return { rows: out, done: done, miss: miss, dup: dup, bad: bad };
   }
   // 住所録を CSV（UTF-8・BOM つき、Excel で開ける）にする
+  // 同じ宛名・同じ住所の2枚目以降：{行の番号: 最初の行の番号}。名前は空白・敬称を、住所は空白と全角半角を無視
+  function duplicates(recs) {
+    var seen = {}, out = {};
+    recs.forEach(function (r, i) {
+      var nm = r.companyOnly ? "c:" + nzName(r.company) : r.names.map(function (n) { return nzName((n.sei || "") + (n.mei || "")); }).join("・");
+      if (!nm) return;
+      var ad = toHalf((r.addr1 || "") + (r.addr2 || "")).replace(/[\s　\-－ー―‐の丁目番地号]/g, "");
+      var k = nm + "|" + (r.zip || "") + "|" + ad;
+      if (seen[k] != null) out[i] = seen[k]; else seen[k] = i;
+    });
+    return out;
+  }
   function toCSV(rows) {
     return "\uFEFF" + rows.map(function (r) { return r.map(function (c) { c = String(c == null ? "" : c); return /[",\r\n]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c; }).join(","); }).join("\r\n") + "\r\n";
   }
 
   var api = { decodeBytes: decodeBytes, parseCSV: parseCSV, guessColumns: guessColumns, normalizeZip: normalizeZip,
     verticalText: verticalText, splitBuilding: splitBuilding, splitName: splitName, buildRecord: buildRecord,
-    layout: layout, applyChanges: applyChanges, toCSV: toCSV, breakAddress: breakAddress, CARD: CARD, ZIP_X: ZIP_X, ZIP_Y: ZIP_Y, ZIP_W: ZIP_W, ZIP_H: ZIP_H };
+    layout: layout, applyChanges: applyChanges, duplicates: duplicates, toCSV: toCSV, breakAddress: breakAddress, CARD: CARD, ZIP_X: ZIP_X, ZIP_Y: ZIP_Y, ZIP_W: ZIP_W, ZIP_H: ZIP_H };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.Atena = api;
 })(this);
