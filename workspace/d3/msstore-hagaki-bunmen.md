@@ -23,3 +23,4 @@
 - PWABuilder の Windows のパッケージ作成が「Failed to fetch / We couldn't package your PWA for the store」で失敗（Chrome・シークレット・Edge のどれでも）。当店の manifest・アイコン・sw.js は 200 で取得でき、合格済みの atena-hagaki と同じ形のため、PWABuilder のパッケージ作成サーバー側の不調と判断（推定）
 - 残り：ステップ3（PWABuilder でパッケージ作成）から再開 → ステップ4（提出）。1月5日まで
 - 2026-12-22 15:35 JST ごろ：オーナーが PWABuilder で再実行し、Windows のパッケージ（zip）の作成に成功（レポートはエラー0・警告3）。残り：ステップ4（Partner Center で提出）
+- 2026-12-23 0:52 JST ごろ：Partner Center へのパッケージのアップロードで「マニフェスト（Package/Properties/DisplayName）では予約していない表示名が使用されています：はがき文面」のエラー。PWABuilder の App name が manifest の short_name（はがき文面）になっていたため。PWABuilder の Windows の設定で App name を予約名「はがきの文面印刷（寒中見舞い・挨拶状）」にして作り直す（次の商品でも同じ点に注意）
