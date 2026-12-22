@@ -22,3 +22,4 @@
 - 2026-12-21 21:20〜21:35 JST：オーナーが Partner Center で名前「はがきの文面印刷（寒中見舞い・挨拶状）」を予約（Store ID 9MTPPKS3DZQF、下書き段階）。製品の ID：Package/Identity/Name genhayl.2413836F4E7F1、Publisher CN=C7E5E72C-841A-45C0-B07E-4DD6C83A9CB1、PublisherDisplayName genhayl（Publisher は はがき宛名と同じアカウント）
 - PWABuilder の Windows のパッケージ作成が「Failed to fetch / We couldn't package your PWA for the store」で失敗（Chrome・シークレット・Edge のどれでも）。当店の manifest・アイコン・sw.js は 200 で取得でき、合格済みの atena-hagaki と同じ形のため、PWABuilder のパッケージ作成サーバー側の不調と判断（推定）
 - 残り：ステップ3（PWABuilder でパッケージ作成）から再開 → ステップ4（提出）。1月5日まで
+- 2026-12-22 15:35 JST ごろ：オーナーが PWABuilder で再実行し、Windows のパッケージ（zip）の作成に成功（レポートはエラー0・警告3）。残り：ステップ4（Partner Center で提出）
