@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
- "updated": "2026-12-22",
- "count_selling": 81,
+ "updated": "2026-12-23",
+ "count_selling": 82,
  "products": [
   {
    "slug": "atena-hagaki",
@@ -16,19 +16,19 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 318,
-   "demo_views_14d": 91,
+   "views_14d": 379,
+   "demo_views_14d": 105,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 13,
+   "buy_clicks_14d": 17,
    "sales": {
-    "orders": 10,
-    "buyers": 8,
-    "revenue_jpy": 9800,
-    "fees_jpy": 390,
+    "orders": 12,
+    "buyers": 10,
+    "revenue_jpy": 11760,
+    "fees_jpy": 468,
     "refunds_jpy": 0,
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-23"
    },
-   "grade": "初期成功",
+   "grade": "成長候補",
    "seasons": [
     "11月",
     "12月",
@@ -38,7 +38,7 @@
     "宛名・印刷"
    ],
    "inventory": "他の販売経路へ展開可（Microsoft Store 公開中（12/2〜））",
-   "notes": "12/11・12/13 に第三者の購入（2人、どちらも2回ずつ）。購入者Bは12/12 の鍵の修正の後で、購入→30分後に再び購入ボタン。アプリ（Microsoft Store）の起動画面が商品ページで購入済みが分からないことが原因の疑い→12/14 に購入済みの端末では「製品版を開く」に替え、印の無い人には「購入済みの方」の案内を追加。12/14 喪中の方を外す機能 12/16 お試し版を見本つきで開く実験 12/17 1件入力に会社名、文面・往復はがきへの導線 12/19 に新しい購入者2人（09:23・19:01 JST、どちらも Microsoft Store 経由・1回ずつ）。独立した購入者4人で初期成功 12/20 に新しい購入者2人（16:43・21:38 JST、どちらもアプリ経由 gs-app-direct・1回ずつ）。独立した購入者6人。12/21 引っ越した方の住所の書き換えと住所録の CSV 保存を追加 12/21 に新しい購入者2人（09:23 JST msstore・21:49 JST app-direct、どちらも1回ずつ）。独立した購入者8人（成長候補の10人まであと2人）"
+   "notes": "12/11・12/13 に第三者の購入（2人、どちらも2回ずつ）。購入者Bは12/12 の鍵の修正の後で、購入→30分後に再び購入ボタン。アプリ（Microsoft Store）の起動画面が商品ページで購入済みが分からないことが原因の疑い→12/14 に購入済みの端末では「製品版を開く」に替え、印の無い人には「購入済みの方」の案内を追加。12/14 喪中の方を外す機能 12/16 お試し版を見本つきで開く実験 12/17 1件入力に会社名、文面・往復はがきへの導線 12/19 に新しい購入者2人（09:23・19:01 JST、どちらも Microsoft Store 経由・1回ずつ）。独立した購入者4人で初期成功 12/20 に新しい購入者2人（16:43・21:38 JST、どちらもアプリ経由 gs-app-direct・1回ずつ）。独立した購入者6人。12/21 引っ越した方の住所の書き換えと住所録の CSV 保存を追加 12/21 に新しい購入者2人（09:23 JST msstore・21:49 JST app-direct、どちらも1回ずつ）。独立した購入者8人（成長候補の10人まであと2人） 12/22 に新しい購入者2人（10:51 JST msstore・20:15 JST app-site、どちらも1回ずつ）。独立した購入者10人で成長候補。12/23 封筒・宛名ラベルへの住所録の受け渡し（同じ CSV を読み込めることを試験で確認、案内を追加）"
   },
   {
    "slug": "atena-label",
@@ -52,7 +52,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 4,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -122,7 +122,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": 1,
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -580,7 +580,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": 1,
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -749,7 +749,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 5,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -776,7 +776,7 @@
     "宛名・印刷"
    ],
    "inventory": "他の販売経路へ展開可（Microsoft Store 提出の承認待ち、提出物は準備済み）",
-   "notes": "Ver.5.0 売れた はがき宛名の横展開（68点）。判断 2027-02-28"
+   "notes": "Ver.5.0 売れた はがき宛名の横展開（68点）。判断 2027-02-28 12/23 年賀状じまいの文例2種（最後の年賀状・寒中見舞い）を追加"
   },
   {
    "slug": "haifu-busuu",
@@ -1754,6 +1754,44 @@
    ],
    "inventory": "新商品（Ver.5.0）",
    "notes": "Ver.5.0 4本目。年間計画（1月）・新年度の準備（3〜4月）。無料の Excel のひな形が多く点数 約47（低コスト試作）。祝日の計算は eigyo-calendar の eigyo.js の固定コピー"
+  },
+  {
+   "slug": "noshi-gami",
+   "name": "のし紙の名入れ印刷（表書き・名前・連名）",
+   "price_jpy": 300,
+   "payment_link": "plink_1UpbAIKA1rNhuXonWYa28PZs",
+   "status": "販売中",
+   "developed": "2026-12-23",
+   "published": "2026-12-23",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "12月",
+    "1月",
+    "3月",
+    "通年"
+   ],
+   "sets": [
+    "宛名・印刷",
+    "イベント・行事"
+   ],
+   "inventory": "",
+   "notes": "12/23 公開（Ver.5.0、48点）。お歳暮・お年賀・内祝・法事のお返し。はがき宛名の購入者（家庭の印刷）への横展開。判断 2027-03-31"
   },
   {
    "slug": "nyuka-kenpin",

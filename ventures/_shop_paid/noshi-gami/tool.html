@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>のし紙の名入れ印刷（表書き・名前・連名）</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+.ns{position:absolute;overflow:hidden;background:#fff}.ns.cut{outline:.25mm dashed #aaa;outline-offset:-.2mm}
+.ns svg.mz{position:absolute;left:0;top:0}
+.ch{position:absolute;writing-mode:vertical-rl;text-orientation:upright;line-height:1;display:flex;align-items:center;justify-content:center;white-space:nowrap;color:#111}
+.ch.fu{color:#333}
+.wm{position:absolute;left:0;right:0;top:42%;text-align:center;color:rgba(200,16,46,.28);font-weight:700;transform:rotate(-24deg);font-family:sans-serif;letter-spacing:.1em;pointer-events:none}
+</style>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>のし紙の名入れ印刷（表書き・名前・連名）</h1>
+<p class="lead"><b>のし紙</b>に、<b>表書き</b>と<b>名前</b>を縦書きで入れて印刷します。表書きを選ぶと、<b>水引</b>の結び方・色と<b>のし</b>の有無を合わせます。入力はこのブラウザの中だけで処理し、送信しません。</p>
+
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 表書き</h2>
+<div class="row"><label class="mf"><span>一覧から選ぶ</span><select id="omoteSel"></select></label>
+<label class="mf"><span>表書き（直接入力もできます）</span><input id="omote" value="御礼" style="width:12em"></label></div>
+<p class="note" id="presetNote">お祝い・お礼（紅白・蝶結び・のし付き）</p>
+<h2>2. 名前</h2>
+<div class="row"><label class="mf" style="flex:1;min-width:14em"><span>名前（連名は1行に1人、右から書く順。4人以上は代表者と「外一同」）</span><textarea id="names" rows="3" placeholder="例）山田 太郎"></textarea></label></div>
+<div class="row"><label class="mf"><span>会社名・肩書き（名前の右に小さく。無ければ空欄）</span><input id="company" style="width:16em"></label>
+<label class="mf"><span>ふりがな（出産内祝など。名前が1人のときだけ）</span><input id="furi" style="width:10em"></label></div>
+<h2>3. 水引・用紙</h2>
+<div class="row"><label class="mf"><span>水引の結び方</span><select id="musubi"><option value="cho">蝶結び（何度あってもよいこと）</option><option value="kiri">結び切り（一度きりにしたいこと）</option></select></label>
+<label class="mf"><span>水引の色</span><select id="color"><option value="kohaku">紅白</option><option value="kokubyaku">黒白（弔事）</option><option value="kibyaku">黄白（弔事・主に関西）</option></select></label>
+<label><input type="checkbox" id="noshi" checked> 右上に「のし」を付ける</label></div>
+<div class="row"><label class="mf"><span>用紙</span><select id="kind"></select></label>
+<label class="mf"><span>枚数（1種類あたり）</span><input id="copies" value="1" style="width:4em" inputmode="numeric"></label>
+<label class="mf"><span>書体（端末に入っているもの）</span><select id="font"><option value="mincho">明朝体</option><option value="kyokasho">教科書体（Windows など）</option><option value="kaisho">楷書体（Office の入った Windows など）</option></select></label></div>
+<details><summary>一覧から何種類も一度に作る（任意）</summary>
+<p class="note">1行に1枚「表書き,名前,会社名」。連名は名前の中を「／」で区切ります。Excel からの貼り付け（タブ区切り）もできます。ここに入れると、上の表書き・名前は使いません。水引とのしは表書きに合わせます。</p>
+<textarea id="list" rows="5" placeholder="御年賀,山田 太郎,株式会社例&#10;内祝,山田 陽翔&#10;寸志,山田／佐藤"></textarea>
+<div class="row"><label class="mf"><span>ファイル（CSV・テキスト）から</span><input type="file" id="file" accept=".csv,.txt,.tsv,text/csv,text/plain"></label></div></details>
+<p class="note">設定だけ、このブラウザに保存されます。表書き・名前は保存しません。</p>
+<p><button id="runBtn" class="big">のし紙を作る</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="print1Btn" class="sub">1枚目だけ試し印刷</button><button id="printBtn">全部を印刷する</button><span class="note" id="count"></span></div>
+<p class="note noprint">印刷の設定は「用紙 A4・縦」「倍率 100%（実際のサイズ）」「余白 なし」、「背景のグラフィック」をオンに。A4 横ののし紙は、縦の紙に横向きに印刷されます（印刷した紙を横にして使います）。まず1枚目を普通紙に印刷して、位置を確かめてください。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=0;</script>
+<script src="common.js"></script>
+<script src="tate.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

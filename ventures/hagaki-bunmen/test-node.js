@@ -19,6 +19,8 @@ for(const t of B.TEMPLATES)for(const pic of B.PICS)for(const size of ["S","M","L
 }
 eq(`全部の文例×絵柄×大きさ（${n}通り）で、はみ出し・重なりなし`,[out,ov],[0,0]);
 console.log("  入りきらない組み合わせ（画面で知らせる）",ng,"／文字が小さい",[...new Set(small)].length);
+const jn=B.TEMPLATES.find(t=>t.id==="jimai-nenga");
+eq("年賀状じまい：12月に作ると翌年の元旦",[B.dateText(jn,new Date(2026,11,23)),B.dateText(jn,new Date(2027,0,2))],["令和9年　元旦","令和9年　元旦"]);
 const d={title:k.title,body:k.body,date:"",size:"M",num:"kanji",name:"見本 太郎"};
 const c=B.cards(d,[{name:"a",msg:"短い。"},{name:"b",msg:"とても長い一言。".repeat(12)}]);
 eq("全員の文字の大きさがそろう",Math.abs(c[0].fs-c[1].fs)<.051,true);

@@ -403,5 +403,10 @@
   "slug": "bingo-card",
   "amount": 300,
   "currency": "jpy"
+ },
+ "plink_1UpbAIKA1rNhuXonWYa28PZs": {
+  "slug": "noshi-gami",
+  "amount": 300,
+  "currency": "jpy"
  }
 }

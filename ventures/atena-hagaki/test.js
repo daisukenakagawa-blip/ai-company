@@ -103,4 +103,8 @@ ok("同じ宛名・住所の2枚目を知らせる", function () {
   var recs = rows.map(function (r) { return A.buildRecord(r, map, {}); });
   assert.deepStrictEqual(A.duplicates(recs), { 1: 0, 4: 0 });
 });
+ok("保存した住所録は封筒・宛名ラベルでも同じ列に読み込まれる", function () {
+  var H = ["氏名", "郵便番号", "住所", "建物名", "連名", "会社名"], want = JSON.stringify(A.guessColumns(H));
+  ["../_shop/fuutou-atena/fuutou.js", "../_shop/atena-label/atena.js"].forEach(function (f) { assert.strictEqual(JSON.stringify(require(f).guessColumns(H)), want); });
+});
 console.log(n + " 件 ok（住所の変更を含む）");
