@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-22",
-   "pv": 17,
-   "entries": 12,
+   "pv": 41,
+   "entries": 34,
    "buy": 3,
    "demo_use": 0,
    "owner": 0,
@@ -542,16 +542,16 @@
   }
  ],
  "total": {
-  "pv": 771,
-  "entries": 513,
+  "pv": 795,
+  "entries": 535,
   "buy": 19,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 347,
-  "/": 131,
-  "/atena-hagaki/demo.html": 97,
+  "/atena-hagaki/": 367,
+  "/": 133,
+  "/atena-hagaki/demo.html": 99,
   "/atena-hagaki/tool.html": 26,
   "/warikan-keisha/": 6,
   "/furikae-nokori/": 5,
@@ -611,19 +611,20 @@
   "/config/": 1
  },
  "sources": {
-  "（直接・不明）": 298,
-  "ref:msstore": 178,
+  "（直接・不明）": 312,
+  "ref:msstore": 185,
   "ref:x": 15,
   "buy.stripe.com": 9,
   "www.google.com": 8,
   "www.google.co.jp": 2,
   "www.baidu.com": 1,
   "darsycertificationconsumer-wu2.azurewebsites.net": 1,
-  "platform": 1
+  "platform": 1,
+  "bing.com": 1
  },
  "countries": {
-  "JP": 339,
-  "US": 93,
+  "JP": 359,
+  "US": 95,
   "FI": 16,
   "PL": 16,
   "NL": 13,
@@ -646,8 +647,8 @@
   "AE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 337,
-  "/": 123,
+  "/atena-hagaki/": 357,
+  "/": 125,
   "/atena-hagaki/tool.html": 9,
   "/warikan-keisha/": 4,
   "/kaikei-houkoku/": 3,
@@ -685,9 +686,9 @@
   "/gomi-calendar/tool.html": 1
  },
  "source_country": {
-  "ref:msstore JP": 144,
-  "（直接・不明） JP": 115,
-  "（直接・不明） US": 33,
+  "ref:msstore JP": 151,
+  "（直接・不明） JP": 128,
+  "（直接・不明） US": 34,
   "buy.stripe.com JP": 9,
   "ref:x US": 7,
   "（直接・不明） NL": 3,
@@ -702,7 +703,8 @@
   "（直接・不明） TH": 1,
   "（直接・不明） SI": 1,
   "（直接・不明） AE": 1,
-  "platform JP": 1
+  "platform JP": 1,
+  "bing.com US": 1
  },
  "events": {
   "buy /atena-hagaki/": 16,
@@ -719,6 +721,6 @@
   "owner-check /furusato-onestop/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-22T03:56:45+00:00",
+ "saved_at": "2026-12-22T09:35:42+00:00",
  "trigger": "schedule"
 }
