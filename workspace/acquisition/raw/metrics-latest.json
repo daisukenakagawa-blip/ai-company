@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-23",
-   "pv": 0,
-   "entries": 0,
+   "pv": 1,
+   "entries": 1,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,15 +542,15 @@
   }
  ],
  "total": {
-  "pv": 816,
-  "entries": 546,
+  "pv": 817,
+  "entries": 547,
   "buy": 20,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
   "/atena-hagaki/": 379,
-  "/": 133,
+  "/": 134,
   "/atena-hagaki/demo.html": 105,
   "/atena-hagaki/tool.html": 27,
   "/warikan-keisha/": 6,
@@ -611,7 +611,7 @@
   "/config/": 1
  },
  "sources": {
-  "（直接・不明）": 318,
+  "（直接・不明）": 319,
   "ref:msstore": 189,
   "ref:x": 15,
   "buy.stripe.com": 10,
@@ -623,7 +623,7 @@
   "bing.com": 1
  },
  "countries": {
-  "JP": 370,
+  "JP": 371,
   "US": 95,
   "FI": 16,
   "PL": 16,
@@ -648,7 +648,7 @@
  },
  "entry_pages": {
   "/atena-hagaki/": 366,
-  "/": 125,
+  "/": 126,
   "/atena-hagaki/tool.html": 10,
   "/warikan-keisha/": 4,
   "/atena-hagaki/demo.html": 3,
@@ -687,7 +687,7 @@
  },
  "source_country": {
   "ref:msstore JP": 155,
-  "（直接・不明） JP": 134,
+  "（直接・不明） JP": 135,
   "（直接・不明） US": 34,
   "buy.stripe.com JP": 10,
   "ref:x US": 7,
@@ -722,6 +722,6 @@
   "owner-check /furusato-onestop/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-22T15:59:54+00:00",
+ "saved_at": "2026-12-22T22:10:25+00:00",
  "trigger": "push"
 }
