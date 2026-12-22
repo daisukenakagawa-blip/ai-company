@@ -1,15 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-24",
-   "pv": 0,
-   "entries": 0,
-   "buy": 0,
-   "demo_use": 0,
-   "owner": 0,
-   "capped": false
-  },
-  {
    "date": "2026-10-25",
    "pv": 0,
    "entries": 0,
@@ -533,48 +524,57 @@
   },
   {
    "date": "2026-12-22",
-   "pv": 41,
-   "entries": 34,
-   "buy": 3,
+   "pv": 62,
+   "entries": 45,
+   "buy": 4,
+   "demo_use": 0,
+   "owner": 0,
+   "capped": false
+  },
+  {
+   "date": "2026-12-23",
+   "pv": 0,
+   "entries": 0,
+   "buy": 0,
    "demo_use": 0,
    "owner": 0,
    "capped": false
   }
  ],
  "total": {
-  "pv": 795,
-  "entries": 535,
-  "buy": 19,
+  "pv": 816,
+  "entries": 546,
+  "buy": 20,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 367,
+  "/atena-hagaki/": 379,
   "/": 133,
-  "/atena-hagaki/demo.html": 99,
-  "/atena-hagaki/tool.html": 26,
+  "/atena-hagaki/demo.html": 105,
+  "/atena-hagaki/tool.html": 27,
   "/warikan-keisha/": 6,
   "/furikae-nokori/": 5,
   "/fukusu-sentaku/": 5,
   "/fuutou-atena/": 5,
   "/csv-bunkatsu/": 5,
   "/eigyo-calendar/": 5,
+  "/hagaki-bunmen/": 5,
   "/kibou-kyuu/": 4,
   "/zaiseki-suii/": 4,
   "/lesson-jikanwari/": 4,
   "/koushu-nittei/": 4,
   "/gessha-seikyu/": 4,
+  "/atena-label/": 4,
   "/tate-yoko/": 4,
   "/eigyoubi/": 4,
   "/json-csv/": 4,
   "/kaikei-houkoku/": 4,
-  "/hagaki-bunmen/": 4,
   "/lesson-kaisu/": 3,
   "/happyokai-program/": 3,
   "/kiroku-best/": 3,
   "/shusseki-ritsu/": 3,
   "/tanaoroshi/": 3,
-  "/atena-label/": 3,
   "/jusho-bunkatsu/": 3,
   "/retsu-soroe/": 3,
   "/meibo-choufuku/": 3,
@@ -611,10 +611,10 @@
   "/config/": 1
  },
  "sources": {
-  "（直接・不明）": 312,
-  "ref:msstore": 185,
+  "（直接・不明）": 318,
+  "ref:msstore": 189,
   "ref:x": 15,
-  "buy.stripe.com": 9,
+  "buy.stripe.com": 10,
   "www.google.com": 8,
   "www.google.co.jp": 2,
   "www.baidu.com": 1,
@@ -623,7 +623,7 @@
   "bing.com": 1
  },
  "countries": {
-  "JP": 359,
+  "JP": 370,
   "US": 95,
   "FI": 16,
   "PL": 16,
@@ -647,14 +647,14 @@
   "AE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 357,
+  "/atena-hagaki/": 366,
   "/": 125,
-  "/atena-hagaki/tool.html": 9,
+  "/atena-hagaki/tool.html": 10,
   "/warikan-keisha/": 4,
+  "/atena-hagaki/demo.html": 3,
   "/kaikei-houkoku/": 3,
   "/shoujou/": 3,
   "/hagaki-bunmen/": 3,
-  "/atena-hagaki/demo.html": 2,
   "/admin/backup/": 1,
   "/v1/kv/": 1,
   "/v2/keys/": 1,
@@ -686,10 +686,10 @@
   "/gomi-calendar/tool.html": 1
  },
  "source_country": {
-  "ref:msstore JP": 151,
-  "（直接・不明） JP": 128,
+  "ref:msstore JP": 155,
+  "（直接・不明） JP": 134,
   "（直接・不明） US": 34,
-  "buy.stripe.com JP": 9,
+  "buy.stripe.com JP": 10,
   "ref:x US": 7,
   "（直接・不明） NL": 3,
   "ref:x GB": 3,
@@ -707,7 +707,7 @@
   "bing.com US": 1
  },
  "events": {
-  "buy /atena-hagaki/": 16,
+  "buy /atena-hagaki/": 17,
   "buy /gomi-calendar/": 1,
   "buy /bingo-card/": 1,
   "buy /furusato-onestop/": 1
@@ -717,10 +717,11 @@
   "app-direct /atena-hagaki/": 5,
   "direct /atena-hagaki/": 1,
   "direct /gomi-calendar/": 1,
+  "app-site /atena-hagaki/": 1,
   "owner-check /bingo-card/": 1,
   "owner-check /furusato-onestop/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-22T09:35:42+00:00",
- "trigger": "schedule"
+ "saved_at": "2026-12-22T15:59:54+00:00",
+ "trigger": "push"
 }
