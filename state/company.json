@@ -308,9 +308,9 @@
       "action": "workspace/d3/msstore-hagaki-bunmen.md のとおり、Partner Center で名前を予約し、PWABuilder で https://genhayl-shop.pages.dev/hagaki-bunmen/ のパッケージを作って提出する。終わったら inbox に『#18 やった』と書く。見送るなら『#18 却下』",
       "reason": "経路が分かる購入はすべて Microsoft Store 経由の はがき宛名。寒中見舞いの時期（1月8日ごろ〜2月3日）に間に合わせるため",
       "est_cost_jpy": 0,
-      "status": "pending",
+      "status": "done",
       "review": "ok: 費用0円。既存の開発者登録のまま。説明は商品の機能と一致、誇張・実績の表記なし。ウェブアプリはドメインの管理者（当社）が出す条件を満たし、同じ形の1本目は審査に合格済み",
-      "owner_note": ""
+      "owner_note": "2026-12-23 オーナーがチャットで「全部おわってるはず」と連絡。提出済みとして記録（Store ID 9MTPPKS3DZQF、審査結果は未確認）"
     },
     {
       "id": 19,
