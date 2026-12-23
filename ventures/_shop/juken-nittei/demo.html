@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>受験の日程表（試験日の重なり・入学金の締切の確かめ） お試し版</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+.pg{position:absolute;inset:0;padding:14mm 13mm;font-size:3.5mm;line-height:1.45}
+.hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:.5mm solid #111;padding-bottom:1.5mm;margin-bottom:3mm}.hd b{font-size:6mm}.hd span{font-size:3.6mm;color:#444}
+.ck{border:.3mm solid #999;border-radius:1.5mm;padding:2mm 3mm;margin-bottom:3mm;font-size:3.3mm}.ck ul{margin:1mm 0 0;padding-left:5mm}.ck li.red{color:#b91c1c;font-weight:700}.ck li.warn{color:#92400e}
+table.lt{width:100%;border-collapse:collapse;font-size:3.4mm}table.lt th,table.lt td{border:.2mm solid #bbb;padding:1mm 1.6mm;text-align:left;vertical-align:top}table.lt th{background:#f1f1f1}td.dt{white-space:nowrap;width:24mm}
+table.cal{width:100%;border-collapse:collapse;table-layout:fixed}table.cal th{border:.2mm solid #999;background:#f1f1f1;font-size:3.4mm;padding:.8mm}table.cal td{border:.2mm solid #999;height:36mm;vertical-align:top;padding:.8mm;overflow:hidden}table.cal td.em{background:#fafafa}
+.dn{font-weight:700;font-size:3.6mm}.su{color:#b91c1c}.sa{color:#1d4ed8}.ev{font-size:2.7mm;line-height:1.25;border-left:.8mm solid;padding-left:.8mm;margin-top:.6mm;word-break:break-all}.ev span{font-weight:700}
+.lg{font-size:3mm;margin-top:2mm}
+.wm{position:absolute;left:0;right:0;top:40%;text-align:center;color:rgba(200,16,46,.22);font-size:24mm;font-weight:700;transform:rotate(-24deg);pointer-events:none}
+</style>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>受験の日程表（試験日の重なり・入学金の締切の確かめ） お試し版</h1>
+<p class="lead">併願する学校の<b>出願・試験・合格発表・入学手続</b>の日付の表から、<b>日付順の予定表</b>と<b>月のカレンダー</b>を作り、<b>同じ日の試験</b>や<b>発表より前に来る入学金の締切</b>を知らせます。入力はこのブラウザの中だけで処理し、送信しません。</p>
+<p class="notice"><b>お試し版</b>：すべての機能を使えて、作れるのは3校まで、紙の上に「お試し版」の文字が入ります。 全部を作るには <a href="./">製品版（500円・買い切り）</a> をご購入ください。</p>
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 学校と日程の表</h2>
+<p class="note">1行に1校。見出しの行に「学校名・志望順位・出願開始・出願締切・試験日・合格発表・入学手続締切・入学金・メモ」（ある列だけで大丈夫です）。日付は「1/15」「1月15日(金)」「2027/1/15」「令和9年1月15日」、2日間の試験は「2/4・5」。Excel から貼り付けるか、CSV を読み込みます。</p>
+<textarea id="table" rows="7" placeholder="学校名,志望順位,出願締切,試験日,合格発表,入学手続締切,入学金&#10;○○中学校,1,1/20,2/1,2/3,2/6,250000&#10;△△中学校,2,1/20,2/1,2/2,2/3,200000"></textarea>
+<div class="row"><label class="mf"><span>ファイル（CSV・テキスト）から</span><input type="file" id="file" accept=".csv,.txt,.tsv,text/csv,text/plain"></label></div>
+<h2>2. 年と題名</h2>
+<div class="row"><label class="mf"><span>年の書いていない日付の年（9〜12月は前の年として読みます）</span><select id="year"></select></label>
+<label class="mf"><span>題名（空欄なら「受験の日程表」）</span><input id="title" style="width:16em" placeholder="例）はるとの受験の日程表"></label></div>
+<p class="note">年の設定だけ、このブラウザに保存されます。学校と日程は保存しません。</p>
+<p><button id="runBtn" class="big">日程表を作る</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="printBtn">印刷する</button><button id="csvBtn" class="sub">日付順の予定を CSV で保存</button><span class="note" id="count"></span></div>
+<p class="note noprint">印刷の設定は「用紙 A4・縦」「倍率 100%（実際のサイズ）」「余白 なし」、色を付けるときは「背景のグラフィック」をオンに。日付は必ず各校の募集要項でお確かめください。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=3;</script>
+<script src="common.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+<script src="/gs.js" defer></script>
+</body>
+</html>

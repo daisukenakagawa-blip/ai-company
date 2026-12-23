@@ -413,5 +413,10 @@
   "slug": "pochi-bukuro",
   "amount": 300,
   "currency": "jpy"
+ },
+ "plink_1UpxjpKA1rNhuXonjHKijTTU": {
+  "slug": "juken-nittei",
+  "amount": 500,
+  "currency": "jpy"
  }
 }
