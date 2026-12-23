@@ -408,5 +408,10 @@
   "slug": "noshi-gami",
   "amount": 300,
   "currency": "jpy"
+ },
+ "plink_1UpxddKA1rNhuXonwrNF9RQF": {
+  "slug": "pochi-bukuro",
+  "amount": 300,
+  "currency": "jpy"
  }
 }
