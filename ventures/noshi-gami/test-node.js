@@ -2,11 +2,12 @@ const N=require("../_shop/noshi-gami/core.js");
 let pass=0,fail=0;function eq(n,a,b){const ok=JSON.stringify(a)===JSON.stringify(b);ok?pass++:fail++;console.log((ok?"PASS ":"FAIL ")+n+(ok?"":" → "+JSON.stringify(a)+" ≠ "+JSON.stringify(b)));}
 eq("表書きから水引を選ぶ",["御歳暮","内祝","寿","快気祝","御見舞","志","満中陰志","ご自由に"].map(w=>{const p=N.preset(w);return p?[p.musubi,p.color,p.noshi]:null}),
  [["cho","kohaku",true],["cho","kohaku",true],["kiri","kohaku",true],["kiri","kohaku",true],["kiri","kohaku",false],["kiri","kokubyaku",false],["kiri","kibyaku",false],null]);
+eq("年始の表書き",["御年始","寒中御見舞"].map(w=>{const p=N.preset(w);return p?[p.musubi,p.color,p.noshi]:null}),[["cho","kohaku",true],["cho","kohaku",true]]);
 eq("全角・空白の混じった表書き",N.preset(" 御 歳暮 ").musubi,"cho");
 eq("一覧の読み取り",N.parseList("表書き,名前,会社名\n御年賀,山田／佐藤,株式会社例\n内祝,例田 陽翔\n\n志"),[{omote:"御年賀",names:["山田","佐藤"],company:"株式会社例",furi:""},{omote:"内祝",names:["例田 陽翔"],company:"",furi:""},{omote:"志",names:[],company:"",furi:""}]);
 eq("外一同",[N.isGaiichido("外一同"),N.isGaiichido("他社員一同"),N.isGaiichido("山田")],[true,true,false]);
 // 総当たり：紙の形×水引×表書き×名前で、はみ出し・重なり・水引との重なりがないこと
-const OM=["寿","内祝","御歳暮","御結婚御祝","祝御卒業","満中陰志","御年賀御挨拶"],NM=[[],["山田"],["例田 陽翔"],["山田太郎","花子"],["山田 太郎","佐藤 花子","鈴木 一郎"],["代表 山田太郎","外一同"],["長い名前の会社の代表取締役社長 山田太郎"]];
+const OM=["寒中御見舞","寿","内祝","御歳暮","御結婚御祝","祝御卒業","満中陰志","御年賀御挨拶"],NM=[[],["山田"],["例田 陽翔"],["山田太郎","花子"],["山田 太郎","佐藤 花子","鈴木 一郎"],["代表 山田太郎","外一同"],["長い名前の会社の代表取締役社長 山田太郎"]];
 let n=0,out=0,ov=0,hit=0,warn=0,small=[];
 for(const kind of Object.keys(N.KINDS))for(const musubi of ["cho","kiri"])for(const omote of OM)for(const names of NM)for(const company of ["","株式会社例示商事 営業部"])for(const furi of ["","はると"]){
  n++;const L=N.layout({omote,names,company,furi},{kind,musubi,noshi:true});if(L.warn.length)warn++;
