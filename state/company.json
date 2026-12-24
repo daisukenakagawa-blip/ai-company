@@ -320,9 +320,9 @@
       "action": "Cloudflare のダッシュボードの Workers & Pages の概要で、12/18・12/19 のリクエストが多いのが genhayl-shop か keyrelay かを見て inbox に一言。keyrelay なら公開 URL の停止（0円）を AI が行う。genhayl-shop なら有料プラン（月5ドル）の要否を判断",
       "reason": "2日続けて無料枠を使い切り、止まっている間の購入者が製品版を開けない。12/19 の購入2件は動いていた時間だった",
       "est_cost_jpy": 0,
-      "status": "pending",
+      "status": "done",
       "review": "ok: 確認だけなら費用・外部への行動なし。有料プランへの変更は費用が発生するため、別にオーナーの判断が必要",
-      "owner_note": ""
+      "owner_note": "オーナーがチャットで対応済みと確認（2026-12-24）。12/20 の静的化の後、関数は止まっていない"
     }
   ],
   "decisions": [
