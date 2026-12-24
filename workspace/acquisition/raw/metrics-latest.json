@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-24",
-   "pv": 26,
-   "entries": 19,
+   "pv": 50,
+   "entries": 36,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,21 +542,21 @@
   }
  ],
  "total": {
-  "pv": 897,
-  "entries": 602,
+  "pv": 921,
+  "entries": 619,
   "buy": 23,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 432,
+  "/atena-hagaki/": 448,
   "/": 136,
-  "/atena-hagaki/demo.html": 127,
-  "/atena-hagaki/tool.html": 30,
+  "/atena-hagaki/demo.html": 133,
+  "/atena-hagaki/tool.html": 31,
+  "/fuutou-atena/": 6,
   "/warikan-keisha/": 6,
   "/furikae-nokori/": 5,
   "/fukusu-sentaku/": 5,
-  "/fuutou-atena/": 5,
   "/csv-bunkatsu/": 5,
   "/eigyo-calendar/": 5,
   "/hagaki-bunmen/": 5,
@@ -611,19 +611,19 @@
   "/config/": 1
  },
  "sources": {
-  "（直接・不明）": 349,
-  "ref:msstore": 213,
+  "（直接・不明）": 355,
+  "ref:msstore": 223,
   "ref:x": 15,
   "buy.stripe.com": 10,
   "www.google.com": 8,
+  "platform": 3,
   "www.google.co.jp": 2,
-  "platform": 2,
   "www.baidu.com": 1,
   "darsycertificationconsumer-wu2.azurewebsites.net": 1,
   "bing.com": 1
  },
  "countries": {
-  "JP": 425,
+  "JP": 442,
   "US": 95,
   "FI": 16,
   "PL": 16,
@@ -647,7 +647,7 @@
   "AE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 419,
+  "/atena-hagaki/": 435,
   "/": 128,
   "/atena-hagaki/tool.html": 10,
   "/warikan-keisha/": 4,
@@ -683,11 +683,12 @@
   "/nenkan-gyouji/": 1,
   "/komei-daihon/tool.html": 1,
   "/tokubetsuhi/tool.html": 1,
-  "/gomi-calendar/tool.html": 1
+  "/gomi-calendar/tool.html": 1,
+  "/fuutou-atena/": 1
  },
  "source_country": {
-  "ref:msstore JP": 179,
-  "（直接・不明） JP": 164,
+  "ref:msstore JP": 189,
+  "（直接・不明） JP": 170,
   "（直接・不明） US": 34,
   "buy.stripe.com JP": 10,
   "ref:x US": 7,
@@ -695,11 +696,11 @@
   "ref:x GB": 3,
   "（直接・不明） DE": 3,
   "（直接・不明） PL": 3,
+  "platform JP": 3,
   "（直接・不明） GB": 2,
   "ref:x FI": 2,
   "（直接・不明） CA": 2,
   "（直接・不明） CL": 2,
-  "platform JP": 2,
   "（直接・不明） SE": 1,
   "（直接・不明） TH": 1,
   "（直接・不明） SI": 1,
@@ -722,6 +723,6 @@
   "owner-check /furusato-onestop/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-24T03:15:22+00:00",
+ "saved_at": "2026-12-24T09:25:14+00:00",
  "trigger": "schedule"
 }
