@@ -19,7 +19,7 @@ OUT.write_text(body, encoding="utf-8")
 print(f"{len(tools)} 件を {OUT.relative_to(ROOT)} に書き出しました（{len(body.encode())} バイト）")
 
 # 関数を呼ぶ道を商品・API・トップだけに絞る（脆弱性探しのボットなどが無料枠を食わないように）。
-# 上限は 100 規則（include＋exclude）。商品が 90 件を超えたら見直す（例：製品版の道を /app/<商品> にまとめる）
+# 上限は 100 規則（include＋exclude）。2026-12-25 に製品版の道を /*/tool.html の1規則にまとめ、商品数に関係なくなった
 links = json.loads((ROOT / "lib/shop_links.json").read_text(encoding="utf-8"))
 slugs = sorted({v["slug"] for v in links.values()})
 # 2026-12-20：商品ページ・お試し版・トップも静的にした（ボットらしいアクセスが1日10万件を超え、2日続けて関数が止まったため）。
@@ -27,7 +27,7 @@ slugs = sorted({v["slug"] for v in links.values()})
 # 2026-12-25：規則が 94/100 になったため、製品版の道をワイルドカード1つ（/*/tool.html）にまとめる。
 # 段階1（WILDCARD_ONLY=False）：個別の規則を残したままワイルドカードを足し、存在しない商品の道で関数が動く（302）ことを本番で確かめる
 # 段階2（True）：個別の規則を外す。関数は商品でない道を locked（Fail Closed）で返すので、ワイルドカードで開く物は増えない
-WILDCARD_ONLY = False
+WILDCARD_ONLY = True
 include = ["/api/*", "/*/tool.html"] + ([] if WILDCARD_ONLY else [f"/{s}/tool.html" for s in slugs])
 # 画像・スクリプトなどの静的なファイルでは関数を呼ばない（2026-12-19）。12/18（UTC）にアカウントの無料枠（1日10万件）を使い切り、
 # 関数が止まった（購入後の解錠ができない状態）。商品ページ1回の表示で画像・JS の分も関数が呼ばれていたのを減らす。
