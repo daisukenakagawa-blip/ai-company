@@ -13,6 +13,14 @@ class H(http.server.SimpleHTTPRequestHandler):
         m = re.fullmatch(r"/([a-z0-9-]+)/tool.html", p)
         return str(ROOT / "ventures/_shop_paid" / m[1] / "tool.html") if m else str(ROOT / "ventures/_shop") + p
     def log_message(self, *a): pass
+    # 本番の計測（/gs.js → /api/view など）は手元のサーバーに無いので、空の返事で受ける（2026-12-25）
+    def _api(self):
+        self.send_response(204); self.end_headers()
+    def do_POST(self):
+        return self._api() if self.path.startswith("/api/") else self.send_error(501)
+    def do_GET(self):
+        if self.path.startswith("/api/") or self.path.split("?")[0] == "/favicon.ico": return self._api()
+        return super().do_GET()
 srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), H); threading.Thread(target=srv.serve_forever, daemon=True).start()
 base = f"http://127.0.0.1:{srv.server_port}"; fail = 0
 OVER = """() => { const o=[]; document.querySelectorAll('#sheets .sheet > div, #sheets .sheet .stb, #sheets .sheet .bd').forEach(e=>{ if(e.scrollWidth>e.clientWidth+1||e.scrollHeight>e.clientHeight+1) o.push(e.className+':'+e.textContent.slice(0,24)+' '+e.scrollWidth+'/'+e.clientWidth+' '+e.scrollHeight+'/'+e.clientHeight) }); return o }"""

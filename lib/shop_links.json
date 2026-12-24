@@ -418,5 +418,10 @@
   "slug": "juken-nittei",
   "amount": 500,
   "currency": "jpy"
+ },
+ "plink_1UqK22KA1rNhuXonWKbtd6UC": {
+  "slug": "yakuin-point",
+  "amount": 500,
+  "currency": "jpy"
  }
 }

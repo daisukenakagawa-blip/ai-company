@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
  "updated": "2026-12-25",
- "count_selling": 84,
+ "count_selling": 85,
  "products": [
   {
    "slug": "atena-hagaki",
@@ -2774,6 +2774,43 @@
    ],
    "inventory": "新商品（Ver.5.0）",
    "notes": "Ver.5.0 3本目。忘年会・新年会（12〜1月）・歓送迎会（3〜4月）。無料の割り勘計算が多く点数 約45（低コスト試作） 12/19 名簿の CSV 読み込み（UTF-8・Shift_JIS）と見出し行の自動除外"
+  },
+  {
+   "slug": "yakuin-point",
+   "name": "PTA・子ども会の役員ポイントの集計と候補の一覧（くじつき）",
+   "price_jpy": 500,
+   "payment_link": "plink_1UqK22KA1rNhuXonWKbtd6UC",
+   "status": "販売中",
+   "developed": "2026-12-25",
+   "published": "2026-12-25",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1月",
+    "2月",
+    "3月"
+   ],
+   "sets": [
+    "学校・教室",
+    "町内会・団体"
+   ],
+   "inventory": "",
+   "notes": "12/25 公開（Ver.5.0、48点）。来年度の役員決め（1〜3月）の先回り。役職の履歴からポイント・残りの年数・候補の順・確かめられるくじ。判断 2027-03-31"
   },
   {
    "slug": "yoyaku-kasanari",

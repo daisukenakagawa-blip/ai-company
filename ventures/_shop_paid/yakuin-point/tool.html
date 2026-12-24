@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>PTA・子ども会の役員ポイントの集計と候補の一覧（くじつき）</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+.pg{position:absolute;inset:0;padding:13mm 12mm;font-size:3.4mm;line-height:1.4}
+.hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:.5mm solid #111;padding-bottom:1.5mm;margin-bottom:3mm}.hd b{font-size:6mm}.hd span{font-size:3.6mm;color:#444}
+.ck{border:.3mm solid #999;border-radius:1.5mm;padding:2mm 3mm;margin-bottom:3mm;font-size:3.4mm}.ck .sm{font-size:2.9mm;color:#444}.rd{color:#b91c1c}
+table.lt{width:100%;border-collapse:collapse;font-size:3.2mm;table-layout:fixed}table.lt th,table.lt td{border:.2mm solid #bbb;padding:.9mm 1.3mm;text-align:left;vertical-align:top;overflow:hidden;word-break:break-all}table.lt th{background:#f1f1f1}
+table.lt th:nth-child(1){width:9mm}table.lt th:nth-child(2){width:27mm}table.lt th:nth-child(3){width:13mm}table.lt th:nth-child(4){width:10mm}table.lt th:nth-child(5){width:15mm}table.lt th:nth-child(7){width:27mm}table.lt th:nth-child(8){width:24mm}
+td.c{text-align:center!important}td.hs{font-size:2.8mm}
+tr.red td{background:#fef2f2;color:#991b1b;font-weight:700}tr.red td.hs{font-weight:400}tr.ok td{color:#374151}tr.gr td{color:#9ca3af}
+.wm{position:absolute;left:0;right:0;top:40%;text-align:center;color:rgba(200,16,46,.22);font-size:24mm;font-weight:700;transform:rotate(-24deg);pointer-events:none}
+</style>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>PTA・子ども会の役員ポイントの集計と候補の一覧（くじつき）</h1>
+<p class="lead">家庭ごとの<b>経験した役職</b>の表から<b>ポイント</b>を数え、<b>卒業までの残りの年数</b>と合わせて、来年度の<b>役員の候補の順</b>に並べた一覧を作ります。<b>皆で確かめられるくじ</b>も引けます。入力はこのブラウザの中だけで処理し、送信しません。</p>
+
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 家庭と経験した役職の表</h2>
+<p class="note">1行に1家庭。見出しの行に「家庭（氏名）・学年・子の人数・経験した役職・免除・メモ」（ある列だけで大丈夫です）。役職は「2024 広報委員; 2025 学級委員長」のように区切って1つのセルに書くか、「2023年度」「2024年度」のような年度ごとの列に書きます。学年は「小5」「5年」「年中」など、複数のお子さんがいる家庭は一番下のお子さんの学年を。Excel から貼り付けるか、CSV を読み込みます。</p>
+<textarea id="table" rows="7" placeholder="家庭,学年,経験した役職,免除&#10;山田,小5,,&#10;佐藤,小2,2024 広報委員,&#10;鈴木,小3,2025 学級委員長,○"></textarea>
+<div class="row"><label class="mf"><span>ファイル（CSV・テキスト）から</span><input type="file" id="file" accept=".csv,.txt,.tsv,text/csv,text/plain"></label></div>
+<h2>2. 会の決まり</h2>
+<div class="row"><label class="mf"><span>学校</span><select id="kind"><option value="sho">小学校（6年）</option><option value="chu">中学校（3年）</option><option value="en">幼稚園・保育園（年少〜年長）</option></select></label>
+<label class="mf"><span>決める役員</span><select id="when"><option value="next">来年度の役員（今の学年で入力）</option><option value="this">今年度の役員</option></select></label>
+<label class="mf"><span>卒業までに必要なポイント</span><input id="req" type="number" min="0" step="1" value="3" style="width:6em"></label>
+<label class="mf"><span>表に無い役職の点</span><input id="def" type="number" min="0" step="1" value="1" style="width:6em"></label></div>
+<div class="row"><label><input type="checkbox" id="perKid"> 必要なポイントに子の人数を掛ける（「子の人数」の列を使う）</label></div>
+<label class="mf"><span>役職ごとのポイント（1行に「役職=点」。長い名前から当てるので「副委員長」と「委員長」を分けて書けます）</span><textarea id="points" rows="6"></textarea></label>
+<p><button id="resetPts" class="sub" type="button">ポイント表を初めの例に戻す</button></p>
+<div class="row"><label class="mf"><span>題名（空欄なら「役員ポイントの一覧」）</span><input id="title" style="width:18em" placeholder="例）〇〇小 PTA 令和9年度 役員ポイント"></label></div>
+<p class="note">会の決まり（学校・必要なポイント・ポイント表）だけ、このブラウザに保存されます。家庭の名前と履歴は保存しません。</p>
+<p><button id="runBtn" class="big">一覧を作る</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="printBtn">印刷する</button><button id="csvBtn" class="sub">一覧を CSV で保存</button><span class="note" id="count"></span></div>
+<div class="card noprint"><h2 style="margin-top:0">くじを引く（任意）</h2>
+<div class="row"><label class="mf"><span>くじの対象</span><select id="pool"><option value="todo">未達の家庭すべて</option><option value="last">最後の年で未達の家庭だけ</option><option value="never">未達で未経験の家庭だけ</option></select></label>
+<label class="mf"><span>選ぶ数</span><input id="cnt" type="number" min="1" step="1" value="1" style="width:5em"></label>
+<label class="mf"><span>くじの番号（空欄なら自動で決めます）</span><input id="seed" style="width:9em" placeholder="例）1225"></label>
+<button id="lotBtn" type="button">くじを引く</button></div>
+<p class="note">同じ表・同じ番号なら、誰が引いても同じ結果になります。その場で皆の前で番号を決めて引くと、あとから結果を確かめられます。</p>
+<p id="lotOut"></p></div>
+<p class="note noprint">印刷の設定は「用紙 A4・縦」「倍率 100%（実際のサイズ）」「余白 なし」、色を付けるときは「背景のグラフィック」をオンに。ポイントの数え方と候補の順は、会の決まり（規約・細則）に合っているかを必ずお確かめください。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=0;</script>
+<script src="common.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
