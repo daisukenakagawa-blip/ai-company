@@ -1,15 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-10-26",
-   "pv": 0,
-   "entries": 0,
-   "buy": 0,
-   "demo_use": 0,
-   "owner": 0,
-   "capped": false
-  },
-  {
    "date": "2026-10-27",
    "pv": 0,
    "entries": 0,
@@ -533,8 +524,17 @@
   },
   {
    "date": "2026-12-24",
-   "pv": 50,
-   "entries": 36,
+   "pv": 63,
+   "entries": 46,
+   "buy": 0,
+   "demo_use": 0,
+   "owner": 0,
+   "capped": false
+  },
+  {
+   "date": "2026-12-25",
+   "pv": 6,
+   "entries": 4,
    "buy": 0,
    "demo_use": 0,
    "owner": 0,
@@ -542,16 +542,16 @@
   }
  ],
  "total": {
-  "pv": 921,
-  "entries": 619,
+  "pv": 940,
+  "entries": 633,
   "buy": 23,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 448,
+  "/atena-hagaki/": 462,
+  "/atena-hagaki/demo.html": 138,
   "/": 136,
-  "/atena-hagaki/demo.html": 133,
   "/atena-hagaki/tool.html": 31,
   "/fuutou-atena/": 6,
   "/warikan-keisha/": 6,
@@ -611,8 +611,8 @@
   "/config/": 1
  },
  "sources": {
-  "（直接・不明）": 355,
-  "ref:msstore": 223,
+  "（直接・不明）": 365,
+  "ref:msstore": 227,
   "ref:x": 15,
   "buy.stripe.com": 10,
   "www.google.com": 8,
@@ -623,7 +623,7 @@
   "bing.com": 1
  },
  "countries": {
-  "JP": 442,
+  "JP": 456,
   "US": 95,
   "FI": 16,
   "PL": 16,
@@ -647,7 +647,7 @@
   "AE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 435,
+  "/atena-hagaki/": 449,
   "/": 128,
   "/atena-hagaki/tool.html": 10,
   "/warikan-keisha/": 4,
@@ -687,8 +687,8 @@
   "/fuutou-atena/": 1
  },
  "source_country": {
-  "ref:msstore JP": 189,
-  "（直接・不明） JP": 170,
+  "ref:msstore JP": 193,
+  "（直接・不明） JP": 180,
   "（直接・不明） US": 34,
   "buy.stripe.com JP": 10,
   "ref:x US": 7,
@@ -723,6 +723,6 @@
   "owner-check /furusato-onestop/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-24T09:25:14+00:00",
- "trigger": "schedule"
+ "saved_at": "2026-12-24T21:57:17+00:00",
+ "trigger": "push"
 }
