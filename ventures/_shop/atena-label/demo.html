@@ -116,12 +116,13 @@ tr.off td{color:#9ca3af}td.w,.wtxt,#sheetMsg{color:#b45309}
 <h3>文字と位置</h3>
 <div class="grid s">
 <label class="mf"><span>並べる順</span><select id="order"><option value="across">横へ（左→右、次の段）</option><option value="down">縦へ（上→下、次の列）</option></select></label>
+<label class="mf"><span>同じラベルを何枚ずつ（差出人のラベルは1件だけ選んで面の数に）</span><input id="copies" type="number" min="1" max="200" step="1" value="1" style="width:6em"></label><button type="button" id="fillBtn" class="sub" style="align-self:flex-end">1枚分にする</button>
 <label class="mf"><span>文字の大きさ（mm）</span><input type="number" id="fs" value="3.6" step="0.1" min="2" max="8"></label>
 <label class="mf"><span>ラベルの内側の余白（mm）</span><input type="number" id="pad" value="4" step="0.5" min="0" max="15"></label>
 <label class="mf"><span>縦の位置</span><select id="align"><option value="mid">中央</option><option value="top">上</option></select></label>
 <label class="mf"><span>書体</span><select id="font"><option value="gothic">ゴシック体</option><option value="mincho">明朝体</option></select></label>
 <label class="mf"><span>番地などの数字</span><select id="numStyle"><option value="keep">住所録のまま</option><option value="half">半角にそろえる</option><option value="full">全角にそろえる</option></select></label>
-<label class="mf"><span>敬称（敬称の列が空のとき）</span><select id="keisho"><option>様</option><option>殿</option><option>先生</option><option>さん</option></select></label>
+<label class="mf"><span>敬称（敬称の列が空のとき）</span><select id="keisho"><option>様</option><option>殿</option><option>先生</option><option>さん</option><option value="なし">なし（差出人のラベル）</option></select></label>
 <label class="mf"><span>ずれの補正：右へ（mm）</span><input type="number" id="offX" value="0" step="0.5" min="-10" max="10"></label>
 <label class="mf"><span>ずれの補正：下へ（mm）</span><input type="number" id="offY" value="0" step="0.5" min="-10" max="10"></label>
 </div>

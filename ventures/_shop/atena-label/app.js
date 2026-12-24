@@ -127,7 +127,9 @@
     });
     drawList(); preview();
   }
-  function selected() { return state.recs.filter(function (r) { return r.on; }); }
+  // 同じラベルを何枚ずつ（2026-12-25：差出人のラベル〔返信用封筒・小包に貼る自分の住所〕を1枚に並べるため。同じ行を何度も貼らなくてよい）
+  function copies() { var n = Math.round(num("copies")); return n >= 1 ? Math.min(n, 200) : 1; }
+  function selected() { var n = copies(), out = []; state.recs.forEach(function (r) { if (r.on) for (var i = 0; i < n; i++) out.push(r); }); return out; }
   function labelWarn(r) {
     var s = sheet(), pad = num("pad"), F = Lb.fitLines(Lb.labelLines(r, opt()), s.w - pad * 2, s.h - pad * 2, num("fs"));
     var w = r.warn.slice();
@@ -145,8 +147,8 @@
         '</td><td class="w">' + esc(w.join("／")) + "</td></tr>";
     });
     $("list").innerHTML = h;
-    var P = Lb.positions(on, sheet(), state.start, opt());
-    $("count").innerHTML = "印刷する：<b>" + on + "</b> 件（A4 <b>" + P.pages + "</b> 枚）" + (warn ? "　<span class='wtxt'>要確認：" + warn + " 件</span>" : "") +
+    var cp = copies(), P = Lb.positions(on * cp, sheet(), state.start, opt());
+    $("count").innerHTML = "印刷する：<b>" + on + "</b> 件" + (cp > 1 ? "×" + cp + " 枚ずつ＝<b>" + on * cp + "</b> 面" : "") + "（A4 <b>" + P.pages + "</b> 枚）" + (warn ? "　<span class='wtxt'>要確認：" + warn + " 件</span>" : "") +
       (LIMIT < Infinity ? "　<span class='wtxt'>お試し版は先頭 " + LIMIT + " 件まで印刷できます</span>" : "");
     Array.prototype.forEach.call($("list").querySelectorAll("input[data-c]"), function (cb) {
       cb.onchange = function () { state.recs[+cb.dataset.c].on = cb.checked; drawList(); preview(); };
@@ -238,6 +240,10 @@
     dz.ondrop = function (e) { e.preventDefault(); dz.classList.remove("over"); if (e.dataTransfer.files[0]) readFile(e.dataTransfer.files[0]); };
     $("pasteBtn").onclick = function () { var t = $("paste").value; if (t.trim()) loadRows(A.parseCSV(t), "貼り付け。"); };
     if ($("mAdd")) { $("mAdd").onclick = manualAdd; $("mSave").onclick = manualSave; }
+    if ($("copies")) {
+      $("copies").addEventListener("change", function () { if (state.recs.length) { drawList(); preview(); } });
+      $("fillBtn").onclick = function () { var on = state.recs.filter(function (r) { return r.on; }).length || 1, per = sheet().cols * sheet().rows - state.start; $("copies").value = Math.max(1, Math.floor(per / on)); if (state.recs.length) { drawList(); preview(); } };
+    }
     $("sampleBtn").onclick = function () { $("hasHead").checked = true; loadRows(A.parseCSV(SAMPLE), "見本のデータ（架空）。"); };
     $("preset").onchange = function () { if ($("preset").value !== "custom") applyPreset($("preset").value); onSheetChange(); };
     SHEET_KEYS.forEach(function (k) { $(k).addEventListener("input", function () { $("preset").value = "custom"; onSheetChange(); }); });

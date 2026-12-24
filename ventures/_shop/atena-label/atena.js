@@ -128,6 +128,7 @@
     r.company = cell(row, map.company);
     r.dept = [cell(row, map.dept), cell(row, map.position)].filter(Boolean).join(" ");
     var k = cell(row, map.keisho) || opt.keisho || "様";
+    if (k === "なし") k = "";   // 差出人のラベル（2026-12-25）
     var main;
     if (map.sei != null || map.mei != null) main = { sei: cell(row, map.sei), mei: cell(row, map.mei) };
     else main = splitName(cell(row, map.name));
