@@ -24,7 +24,11 @@ links = json.loads((ROOT / "lib/shop_links.json").read_text(encoding="utf-8"))
 slugs = sorted({v["slug"] for v in links.values()})
 # 2026-12-20：商品ページ・お試し版・トップも静的にした（ボットらしいアクセスが1日10万件を超え、2日続けて関数が止まったため）。
 # 関数が動くのは /api/*（購入・解錠・開き直し・計測）と製品版の道（/<商品>/tool.html）だけ。/<商品>/tool は _redirects で tool.html へ
-include = ["/api/*"] + [f"/{s}/tool.html" for s in slugs]
+# 2026-12-25：規則が 94/100 になったため、製品版の道をワイルドカード1つ（/*/tool.html）にまとめる。
+# 段階1（WILDCARD_ONLY=False）：個別の規則を残したままワイルドカードを足し、存在しない商品の道で関数が動く（302）ことを本番で確かめる
+# 段階2（True）：個別の規則を外す。関数は商品でない道を locked（Fail Closed）で返すので、ワイルドカードで開く物は増えない
+WILDCARD_ONLY = False
+include = ["/api/*", "/*/tool.html"] + ([] if WILDCARD_ONLY else [f"/{s}/tool.html" for s in slugs])
 # 画像・スクリプトなどの静的なファイルでは関数を呼ばない（2026-12-19）。12/18（UTC）にアカウントの無料枠（1日10万件）を使い切り、
 # 関数が止まった（購入後の解錠ができない状態）。商品ページ1回の表示で画像・JS の分も関数が呼ばれていたのを減らす。
 # 製品版は TOOLS の中だけにあり、静的な置き場所に無いので、ここで外しても製品版は配信されない

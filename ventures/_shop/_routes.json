@@ -2,6 +2,7 @@
  "version": 1,
  "include": [
   "/api/*",
+  "/*/tool.html",
   "/atena-hagaki/tool.html",
   "/atena-label/tool.html",
   "/bangou-fukugen/tool.html",

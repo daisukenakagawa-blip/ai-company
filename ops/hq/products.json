@@ -1,6 +1,6 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "count_selling": 84,
  "products": [
   {
@@ -16,8 +16,8 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 416,
-   "demo_views_14d": 121,
+   "views_14d": 448,
+   "demo_views_14d": 133,
    "demo_use_14d": 0,
    "buy_clicks_14d": 20,
    "sales": {
@@ -612,7 +612,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 5,
+   "views_14d": 6,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
