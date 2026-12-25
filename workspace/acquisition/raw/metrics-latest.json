@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-25",
-   "pv": 24,
-   "entries": 17,
+   "pv": 40,
+   "entries": 28,
    "buy": 1,
    "demo_use": 0,
    "owner": 0,
@@ -542,18 +542,18 @@
   }
  ],
  "total": {
-  "pv": 958,
-  "entries": 646,
+  "pv": 974,
+  "entries": 657,
   "buy": 24,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 475,
-  "/atena-hagaki/demo.html": 139,
+  "/atena-hagaki/": 485,
+  "/atena-hagaki/demo.html": 143,
   "/": 136,
   "/atena-hagaki/tool.html": 31,
-  "/fuutou-atena/": 9,
+  "/fuutou-atena/": 10,
   "/warikan-keisha/": 6,
   "/furikae-nokori/": 5,
   "/fukusu-sentaku/": 5,
@@ -602,28 +602,28 @@
   "/kigen-ichiran/": 2,
   "/shiki-shidai/": 2,
   "/uketsuke-meibo/": 2,
+  "/fuutou-atena/demo.html": 2,
   "/.git/": 1,
   "/admin/backup/": 1,
   "/v1/kv/": 1,
   "/v2/keys/": 1,
   "/_profiler/": 1,
-  "/wp-content/uploads/": 1,
-  "/config/": 1
+  "/wp-content/uploads/": 1
  },
  "sources": {
-  "（直接・不明）": 371,
-  "ref:msstore": 233,
+  "（直接・不明）": 377,
+  "ref:msstore": 237,
   "ref:x": 15,
   "buy.stripe.com": 10,
   "www.google.com": 8,
-  "platform": 4,
+  "platform": 5,
   "www.google.co.jp": 2,
   "www.baidu.com": 1,
   "darsycertificationconsumer-wu2.azurewebsites.net": 1,
   "bing.com": 1
  },
  "countries": {
-  "JP": 469,
+  "JP": 480,
   "US": 95,
   "FI": 16,
   "PL": 16,
@@ -647,7 +647,7 @@
   "AE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 461,
+  "/atena-hagaki/": 471,
   "/": 128,
   "/atena-hagaki/tool.html": 10,
   "/warikan-keisha/": 4,
@@ -655,7 +655,7 @@
   "/kaikei-houkoku/": 3,
   "/shoujou/": 3,
   "/hagaki-bunmen/": 3,
-  "/fuutou-atena/": 2,
+  "/fuutou-atena/": 3,
   "/admin/backup/": 1,
   "/v1/kv/": 1,
   "/v2/keys/": 1,
@@ -687,12 +687,12 @@
   "/gomi-calendar/tool.html": 1
  },
  "source_country": {
-  "ref:msstore JP": 199,
-  "（直接・不明） JP": 186,
+  "ref:msstore JP": 203,
+  "（直接・不明） JP": 192,
   "（直接・不明） US": 34,
   "buy.stripe.com JP": 10,
   "ref:x US": 7,
-  "platform JP": 4,
+  "platform JP": 5,
   "（直接・不明） NL": 3,
   "ref:x GB": 3,
   "（直接・不明） DE": 3,
@@ -725,6 +725,6 @@
   "owner-check /yakuin-point/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-25T01:44:04+00:00",
+ "saved_at": "2026-12-25T03:07:02+00:00",
  "trigger": "schedule"
 }
