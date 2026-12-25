@@ -1,6 +1,6 @@
 # GENHAYL Market Gap Engine — 第1段：市場の変化を GitHub の公開 Issue から見つける
 #
-# 使い方:  python3 ventures/_gap/scan.py [日数=14]
+# 使い方:  python3 ventures/_gap/scan.py [日数=14]   ※ 検索35回×7秒の待ちで約5分かかる（2026-12-26）。打ち切りは 400 秒以上にする
 # 出力:    workspace/market-gaps/signals-YYYY-MM-DD.json と .md（候補の一覧。評価は人／Claude が根拠を確かめて行う）
 #
 # 仕組み:

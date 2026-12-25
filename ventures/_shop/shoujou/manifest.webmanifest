@@ -1,0 +1,31 @@
+{
+ "name": "賞状・修了証の名前入れ一括印刷",
+ "short_name": "賞状・修了証の名前入れ一括印刷",
+ "description": "名簿から1人1枚の賞状・修了証・感謝状・卒業証書（教室・習い事）を縦書きで作り、市販の賞状用紙にまとめて印刷。種目・順位の差し込み、漢数字の日付にも対応。",
+ "lang": "ja",
+ "dir": "ltr",
+ "start_url": "/shoujou/?ref=msstore",
+ "scope": "/shoujou/",
+ "id": "/shoujou/",
+ "display": "standalone",
+ "background_color": "#f7f7f5",
+ "theme_color": "#9f1239",
+ "categories": [
+  "productivity",
+  "utilities"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

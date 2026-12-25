@@ -100,6 +100,7 @@ def page(limit):
 {CSS}
 </style>
 <style id="pageStyle">@page{{size:297mm 210mm;margin:0}}</style>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#9f1239"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js",{{scope:"./"}}).catch(function(){{}});</script>
 </head>
 <body>
 {BODY.replace('{tag}', tag).replace('{banner}', banner)}
