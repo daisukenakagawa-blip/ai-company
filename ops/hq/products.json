@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
- "updated": "2026-12-25",
- "count_selling": 85,
+ "updated": "2026-12-26",
+ "count_selling": 87,
  "products": [
   {
    "slug": "atena-hagaki",
@@ -16,17 +16,17 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 448,
-   "demo_views_14d": 133,
+   "views_14d": 525,
+   "demo_views_14d": 150,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 20,
+   "buy_clicks_14d": 21,
    "sales": {
-    "orders": 12,
-    "buyers": 10,
-    "revenue_jpy": 11760,
-    "fees_jpy": 468,
+    "orders": 13,
+    "buyers": 11,
+    "revenue_jpy": 12740,
+    "fees_jpy": 507,
     "refunds_jpy": 0,
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-26"
    },
    "grade": "成長候補",
    "seasons": [
@@ -38,7 +38,7 @@
     "宛名・印刷"
    ],
    "inventory": "他の販売経路へ展開可（Microsoft Store 公開中（12/2〜））",
-   "notes": "12/11・12/13 に第三者の購入（2人、どちらも2回ずつ）。購入者Bは12/12 の鍵の修正の後で、購入→30分後に再び購入ボタン。アプリ（Microsoft Store）の起動画面が商品ページで購入済みが分からないことが原因の疑い→12/14 に購入済みの端末では「製品版を開く」に替え、印の無い人には「購入済みの方」の案内を追加。12/14 喪中の方を外す機能 12/16 お試し版を見本つきで開く実験 12/17 1件入力に会社名、文面・往復はがきへの導線 12/19 に新しい購入者2人（09:23・19:01 JST、どちらも Microsoft Store 経由・1回ずつ）。独立した購入者4人で初期成功 12/20 に新しい購入者2人（16:43・21:38 JST、どちらもアプリ経由 gs-app-direct・1回ずつ）。独立した購入者6人。12/21 引っ越した方の住所の書き換えと住所録の CSV 保存を追加 12/21 に新しい購入者2人（09:23 JST msstore・21:49 JST app-direct、どちらも1回ずつ）。独立した購入者8人（成長候補の10人まであと2人） 12/22 に新しい購入者2人（10:51 JST msstore・20:15 JST app-site、どちらも1回ずつ）。独立した購入者10人で成長候補。12/23 封筒・宛名ラベルへの住所録の受け渡し（同じ CSV を読み込めることを試験で確認、案内を追加） 12/23 は決済画面が3回開かれた（msstore 2・app-direct 1）が支払い0（支払いの試み〔PaymentIntent〕も0）。Payment Link は有効"
+   "notes": "12/11・12/13 に第三者の購入（2人、どちらも2回ずつ）。購入者Bは12/12 の鍵の修正の後で、購入→30分後に再び購入ボタン。アプリ（Microsoft Store）の起動画面が商品ページで購入済みが分からないことが原因の疑い→12/14 に購入済みの端末では「製品版を開く」に替え、印の無い人には「購入済みの方」の案内を追加。12/14 喪中の方を外す機能 12/16 お試し版を見本つきで開く実験 12/17 1件入力に会社名、文面・往復はがきへの導線 12/19 に新しい購入者2人（09:23・19:01 JST、どちらも Microsoft Store 経由・1回ずつ）。独立した購入者4人で初期成功 12/20 に新しい購入者2人（16:43・21:38 JST、どちらもアプリ経由 gs-app-direct・1回ずつ）。独立した購入者6人。12/21 引っ越した方の住所の書き換えと住所録の CSV 保存を追加 12/21 に新しい購入者2人（09:23 JST msstore・21:49 JST app-direct、どちらも1回ずつ）。独立した購入者8人（成長候補の10人まであと2人） 12/22 に新しい購入者2人（10:51 JST msstore・20:15 JST app-site、どちらも1回ずつ）。独立した購入者10人で成長候補。12/23 封筒・宛名ラベルへの住所録の受け渡し（同じ CSV を読み込めることを試験で確認、案内を追加） 12/23 は決済画面が3回開かれた（msstore 2・app-direct 1）が支払い0（支払いの試み〔PaymentIntent〕も0）。Payment Link は有効 12/25 17:42 JST に新しい購入者1人（gs-app-direct、1回）。独立した購入者11人。12/23・24 の0件の後、年賀状の投函の目安の日にも購入があった。12/26 喪中はがきをいただいた方だけを選んで寒中見舞いの宛名を印刷する機能を追加"
   },
   {
    "slug": "atena-label",
@@ -612,8 +612,8 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 6,
-   "demo_views_14d": 0,
+   "views_14d": 12,
+   "demo_views_14d": 3,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
    "sales": {
@@ -667,6 +667,44 @@
    ],
    "inventory": "そのまま販売可",
    "notes": ""
+  },
+  {
+   "slug": "golf-compe",
+   "name": "ゴルフコンペの成績表（新ペリア・ペリアのハンディ計算と順位・賞）",
+   "price_jpy": 500,
+   "payment_link": "plink_1UqgaXKA1rNhuXonGqTw8fBV",
+   "status": "販売中",
+   "developed": "2026-12-26",
+   "published": "2026-12-26",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1月",
+    "4月",
+    "5月",
+    "10月",
+    "11月"
+   ],
+   "sets": [
+    "イベント運営"
+   ],
+   "inventory": "新商品（Ver.5.0）",
+   "notes": "Ver.5.0。初打ち・新年のコンペの幹事。無料の Excel テンプレート・アプリがあり点数 52。計算式は（隠し12の合計×1.5−パー）×0.8（GDO の幹事マニュアルで確認）"
   },
   {
    "slug": "gomi-calendar",
@@ -749,7 +787,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 5,
+   "views_14d": 6,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1731,7 +1769,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 2,
+   "views_14d": 3,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2702,6 +2740,44 @@
    "notes": ""
   },
   {
+   "slug": "tournament",
+   "name": "トーナメント表の作成（シード・くじ・試合番号・コート割り）",
+   "price_jpy": 300,
+   "payment_link": "plink_1UqgaWKA1rNhuXonUswW6AIr",
+   "status": "販売中",
+   "developed": "2026-12-26",
+   "published": "2026-12-26",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1月",
+    "3月",
+    "5月",
+    "10月"
+   ],
+   "sets": [
+    "イベント運営",
+    "学校・教室"
+   ],
+   "inventory": "新商品（Ver.5.0）",
+   "notes": "Ver.5.0。新年会のゲーム大会・部活・少年団の大会。無料のテンプレート・サイトが多く点数 46（低コスト試作）。総当たり（taisen-hyou）と別の機能"
+  },
+  {
    "slug": "uketsuke-meibo",
    "name": "受付名簿を五十音で窓口に分ける（案内札・受付表・集計）",
    "price_jpy": 500,
@@ -2790,7 +2866,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": 1,
    "sales": {
     "orders": 0,
     "buyers": 0,

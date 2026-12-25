@@ -112,10 +112,10 @@ tr{cursor:pointer}tr.cur td{background:#ecfeff}tr.off td{color:#9ca3af}td.w,.wtx
 <div class="two">
 <div>
 <div class="row"><span id="count"></span><button class="sub" id="allOn">全部選ぶ</button><button class="sub" id="allOff">全部外す</button></div>
-<details style="margin:6px 0 10px"><summary style="cursor:pointer;color:#0f766e;font-size:14px">喪中はがきをいただいた方を外す</summary>
-<p class="note" style="margin:6px 0">喪中はがきの差出人の名前を、1行に1人書いてください（「山田 太郎」、または姓だけの「山田」「山田家」）。名前が一致する人の印刷のチェックを外します。姓だけのときは同じ姓の人を全員外すので、結果の一覧で確かめてください。</p>
+<details style="margin:6px 0 10px"><summary style="cursor:pointer;color:#0f766e;font-size:14px">喪中はがきをいただいた方を外す（または、その方だけに寒中見舞いを出す）</summary>
+<p class="note" style="margin:6px 0">喪中はがきの差出人の名前を、1行に1人書いてください（「山田 太郎」、または姓だけの「山田」「山田家」）。名前が一致する人の印刷のチェックを外します。姓だけのときは同じ姓の人を全員外すので、結果の一覧で確かめてください。年が明けてから、喪中はがきをいただいた方に寒中見舞いを出すときは「一致する人だけを選ぶ」を押すと、その方だけを印刷できます。</p>
 <textarea id="mochuList" rows="3" style="width:100%" placeholder="例）山田 太郎&#10;例）佐藤家"></textarea>
-<p style="margin:4px 0"><button class="sub" id="mochuBtn">一致する人を外す</button> <span id="mochuMsg" class="note"></span></p></details>
+<p style="margin:4px 0"><button class="sub" id="mochuBtn">一致する人を外す</button> <button class="sub" id="mochuOnlyBtn">一致する人だけを選ぶ（寒中見舞い）</button> <span id="mochuMsg" class="note"></span></p></details>
 <details style="margin:6px 0 10px"><summary style="cursor:pointer;color:#0f766e;font-size:14px">引っ越した方の住所を書き換えて、住所録を保存する</summary>
 <p class="note" style="margin:6px 0">届いた年賀状や転居のお知らせの新しい住所を、1行に1人「氏名,郵便番号,住所,建物名」の順で書いてください（建物名は無くてもかまいません）。住所録の名前（1人目）が一致する行の郵便番号・住所を書き換えます。同じ名前が2件以上ある人は書き換えません。書き換えた住所録は「住所録を CSV で保存」で保存でき、来年もそのまま読み込めます。</p>
 <textarea id="chgList" rows="3" style="width:100%" placeholder="例）山田 太郎,150-0001,東京都渋谷区神宮前1-2-3,サンプルハイツ201"></textarea>

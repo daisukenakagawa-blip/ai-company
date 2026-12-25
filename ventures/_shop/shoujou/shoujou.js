@@ -107,7 +107,10 @@
     "賞状": { title: "賞状", head: "{種目}\n{順位}", body: "あなたは第○回○○大会において頭書の成績をおさめられました よってここにこれを賞します", honor: "殿" },
     "修了証": { title: "修了証", head: "", body: "あなたは○○講座の全課程を修了されたことをここに証します", honor: "殿" },
     "感謝状": { title: "感謝状", head: "", body: "あなたは永年にわたり本会の活動に尽力され その発展に大きく貢献されました ここに深く感謝の意を表します", honor: "様" },
-    "表彰状": { title: "表彰状", head: "{賞}", body: "あなたは本年度の活動において 他の模範となる成果をあげられました よってここにこれを表彰します", honor: "殿" }
+    "表彰状": { title: "表彰状", head: "{賞}", body: "あなたは本年度の活動において 他の模範となる成果をあげられました よってここにこれを表彰します", honor: "殿" },
+    // 2026-12-26：卒業・年度末（2〜3月）の教室・習い事・スポーツ少年団向け
+    "卒業証書（教室・習い事）": { title: "卒業証書", head: "", body: "あなたは本教室において所定の課程を修め 卒業されたことをここに証します", honor: "殿" },
+    "皆勤賞": { title: "皆勤賞", head: "", body: "あなたは本年度 一日も休むことなく練習に励まれました その努力をたたえ ここに賞します", honor: "殿" }
   };
 
   var api = { PAPER: PAPER, sheetSize: sheetSize, toKanji: toKanji, intKanji: intKanji, parseRoster: parseRoster, fill: fill, fitSize: fitSize, sheet: sheet, PRESETS: PRESETS };

@@ -226,19 +226,35 @@
     $("allOn").onclick = function () { state.recs.forEach(function (r) { r.on = true; }); drawList(); };
     $("allOff").onclick = function () { state.recs.forEach(function (r) { r.on = false; }); drawList(); };
     // 喪中はがきの差出人を外す（2026-12-14）：名前が一致する人のチェックを外す。姓だけ・「○○家」は同じ姓の人を全員
-    if ($("mochuBtn")) $("mochuBtn").onclick = function () {
+    // 2026-12-26：同じ名前の欄から「一致する人だけ」を選ぶ（喪中はがきをいただいた方への寒中見舞い・年賀状の返事に）
+    function mochuMatch() {
       var nz = function (s) { s = String(s || ""); s = s.normalize ? s.normalize("NFKC") : s; return s.replace(/[\s　]+/g, "").replace(/(様|殿|さん)$/, ""); };
-      var want = $("mochuList").value.split(/\r?\n/).map(nz).filter(Boolean), hit = [], miss = [];
+      var want = $("mochuList").value.split(/\r?\n/).map(nz).filter(Boolean), idx = {}, miss = [];
       want.forEach(function (w) {
         var fam = /家$/.test(w) ? w.slice(0, -1) : null, found = false;
-        state.recs.forEach(function (r) {
+        state.recs.forEach(function (r, i) {
           var m = (r.names || []).some(function (n) { var sei = nz(n.sei), full = sei + nz(n.mei); return w === full || (fam !== null ? fam === sei : w === sei); });
-          if (m) { if (r.on) { r.on = false; hit.push((r.names[0].sei || "") + " " + (r.names[0].mei || "")); } found = true; }
+          if (m) { idx[i] = 1; found = true; }
         });
         if (!found) miss.push(w);
       });
+      return { want: want, idx: idx, miss: miss };
+    }
+    function nm(r) { return (r.names[0].sei || "") + " " + (r.names[0].mei || ""); }
+    if ($("mochuBtn")) $("mochuBtn").onclick = function () {
+      var M = mochuMatch(), hit = [];
+      state.recs.forEach(function (r, i) { if (M.idx[i] && r.on) { r.on = false; hit.push(nm(r)); } });
       drawList();
-      $("mochuMsg").textContent = "外した：" + hit.length + " 件" + (hit.length ? "（" + hit.join("、") + "）" : "") + (miss.length ? "　住所録に見つからない：" + miss.join("、") : "");
+      $("mochuMsg").textContent = "外した：" + hit.length + " 件" + (hit.length ? "（" + hit.join("、") + "）" : "") + (M.miss.length ? "　住所録に見つからない：" + M.miss.join("、") : "");
+    };
+    if ($("mochuOnlyBtn")) $("mochuOnlyBtn").onclick = function () {
+      var M = mochuMatch(), hit = [];
+      if (!M.want.length) { alert("喪中はがきをいただいた方の名前を、1行に1人書いてください。"); return; }
+      state.recs.forEach(function (r, i) { r.on = !!M.idx[i]; if (r.on) hit.push(nm(r)); });
+      var first = state.recs.findIndex(function (r) { return r.on; });
+      if (first >= 0) state.cur = first;
+      drawList(); if (first >= 0) preview();
+      $("mochuMsg").textContent = "この方だけを選んだ：" + hit.length + " 件" + (hit.length ? "（" + hit.join("、") + "）" : "") + (M.miss.length ? "　住所録に見つからない：" + M.miss.join("、") : "") + "。寒中見舞いの文面は「はがきの文面印刷」で作れます。";
     };
     // 引っ越した方の住所を書き換える・住所録を保存する（2026-12-21）。書き換えはこの画面の中だけ（送信しない）
     if ($("chgBtn")) $("chgBtn").onclick = function () {

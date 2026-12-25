@@ -423,5 +423,15 @@
   "slug": "yakuin-point",
   "amount": 500,
   "currency": "jpy"
+ },
+ "plink_1UqgaWKA1rNhuXonUswW6AIr": {
+  "slug": "tournament",
+  "amount": 300,
+  "currency": "jpy"
+ },
+ "plink_1UqgaXKA1rNhuXonGqTw8fBV": {
+  "slug": "golf-compe",
+  "amount": 500,
+  "currency": "jpy"
  }
 }

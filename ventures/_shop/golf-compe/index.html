@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ゴルフコンペの成績表｜18ホールのスコアから新ペリア・ペリアのハンディ、ネット、順位、ブービー・ベスグロ・飛び賞を A4 に｜GENHAYL</title>
+<meta name="description" content="参加者の18ホールのスコア（Excel・CSV・貼り付け）から、新ペリア（隠し12ホール）・ペリア（隠し6ホール）のハンディとネットを計算し、順位・優勝・ブービー・ベスグロ・飛び賞の成績表と、隠しホールに色を付けたホールごとのスコア表を A4 と CSV に。隠しホールはくじでも選べます。500円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ゴルフコンペの成績表（新ペリア・ペリアのハンディ計算と順位・賞）", "description": "参加者の18ホールのスコア（Excel・CSV・貼り付け）から、新ペリア（隠し12ホール）・ペリア（隠し6ホール）のハンディとネットを計算し、順位・優勝・ブービー・ベスグロ・飛び賞の成績表と、隠しホールに色を付けたホールごとのスコア表を A4 と CSV に。隠しホールはくじでも選べます。500円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/golf-compe/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "500", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/golf-compe/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
+</head>
+<body>
+<main>
+<h1>ゴルフコンペの成績表（新ペリア・ペリアのハンディ計算と順位・賞）</h1>
+<p>ゴルフコンペの幹事が、参加者の<b>18ホールのスコア</b>の表から、<b>新ペリア</b>（隠し12ホール）・<b>ペリア</b>（隠し6ホール）の<b>ハンディ</b>と<b>ネット</b>を計算し、<b>順位</b>と<b>賞</b>（優勝・準優勝・3位・飛び賞・ブービー・ブービーメーカー・ベスグロ）を入れた成績表を A4 で印刷・CSV で保存するツールです。<b>隠しホール</b>は前半・後半からパー3・パー4・パー5の数をそろえて<b>くじ</b>で選ぶか、決めた番号を入れます。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">500円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="/api/buy?p=golf-compe&amp;ref=direct&amp;to=https%3A%2F%2Fbuy.stripe.com%2F7sYaEYb4Y5PJaM4dEG1gs1o" rel="nofollow">購入する（Stripe）</a><a class="try" href="/restore.html?p=golf-compe">購入済みの方（製品版を開く）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、作れるのは4人（1組）まで、紙の上に「お試し版」の文字が入ります。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=golf-compe">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="8人の成績表の例。順位・グロス・隠しホールの合計・ハンディ・ネット・賞" width="640" loading="lazy"></p>
+<p><img src="screenshot-score.png" alt="ホールごとのスコア表の例。隠しホールの列に色、パーより少ないスコアは赤い太字" width="640" loading="lazy"></p>
+<p class="note">見本のデータで作った例です。名前・品名・金額は説明のための架空のものです。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>会社・取引先・仲間内のゴルフコンペの幹事になり、表彰の前の短い時間で順位を出したい</li>
+<li>新ペリアのハンディの計算（隠しホールの合計×1.5−パー）×0.8 を電卓や Excel で1人ずつしている</li>
+<li>隠しホールを公平に決めたい（前半・後半からパー3・4・5の数をそろえて）</li>
+<li>ブービー・ベスグロ・飛び賞を間違えずに決めたい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li>スコアの表（Excel からの貼り付け・CSV）の見出しから、名前・1〜18番・年齢・組の列を自動で見分けます</li>
+<li>新ペリア：（隠し12ホールの合計 × 1.5 − コースのパー）× 0.8。ペリア：（隠し6ホールの合計 × 3 − パー）× 0.8。小数第1位まで</li>
+<li>隠しホールのくじ：前半・後半から同じ数ずつ、各半分でパー3を1・パー5を1・残りをパー4（新ペリアならパーの合計 48）。同じ番号なら誰が引いても同じ。決めた番号を入れることもできます</li>
+<li>決まりを選べます：ハンディの上限、各ホールのダブルパーまで（ハンディの計算だけ）、マイナスは0、同じネットのときの順（ハンディの少ない人・年齢の高い人・同順位）</li>
+<li>賞：優勝・準優勝・3位・飛び賞（順位を指定）・ブービー・ブービーメーカー（5人以上）・ベスグロ（同じグロスは全員）。ドラコン・ニアピンの記入欄</li>
+<li>成績表と、隠しホールに色を付けたホールごとのスコア表を A4 で。CSV でも保存。スコアの空欄の人は知らせて順位から外します</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>スコアの入力はホールごとに表で行います（スマホでの組ごとのスコアの入力・集計の共有はしません）</li>
+<li>JGA のハンディキャップ（HDCP インデックス）やダブルペリアなど、ほかの方式の計算はしません</li>
+<li>ドラコン・ニアピンの判定、賞品の割り当て、会費の計算はしません</li>
+<li>コースのパーは入力した値を使います（ゴルフ場のデータは持っていません）</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>Excel の新ペリアのテンプレートとどう違いますか？</th><td>テンプレートは隠しホールを自分で決め、セルの式に合わせてスコアを入れ、賞を自分で数えます。このツールは、スコアの表を貼るだけで、隠しホールのくじ・ハンディとネット・同じネットの順・賞までをまとめて出し、成績表とスコア表をそのまま印刷できます。</td></tr>
+<tr><th>隠しホールはいつ決めればよいですか？</th><td>参加者に知られないよう、全員のスコアがそろってから、その場で番号を決めてくじを引くのがおすすめです。同じ番号なら同じ隠しホールになるので、あとから確かめられます。</td></tr>
+<tr><th>小数のハンディの扱いは？</th><td>ハンディとネットは小数第1位まで（第2位を四捨五入）で計算します。上限やマイナスの扱いは、コンペの決まりに合わせて選んでください。</td></tr>
+<tr><th>入力したスコアはどこかに送られますか？</th><td>送られません。表の読み取り・計算・印刷は、すべてお使いのブラウザの中で行います。</td></tr>
+<tr><th>入力した内容はどこかに送られますか？</th><td>送られません。作成・印刷は、すべてお使いのブラウザの中で行います。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（印刷はパソコンをおすすめします）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">賞状は <a href="../shoujou/">賞状・修了証の名前入れ一括印刷</a>、会費の集金は <a href="../warikan-keisha/">傾斜つき割り勘と集金表</a>、組み合わせの勝ち抜き戦は <a href="../tournament/">トーナメント表の作成</a>、名札は <a href="../nafuda/">名札・席札の一括印刷</a> にあります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+<script src="/gs.js" defer></script>
+</body>
+</html>
