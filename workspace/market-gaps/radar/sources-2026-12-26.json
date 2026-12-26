@@ -3,8 +3,8 @@
  "days": 3,
  "sources": {
   "hackernews": {
-   "fetched": 117,
-   "new": 43,
+   "fetched": 128,
+   "new": 44,
    "errors": [],
    "measurable": true
   },
@@ -27,5 +27,5 @@
    "measurable": true
   }
  },
- "new_total": 123
+ "new_total": 124
 }
