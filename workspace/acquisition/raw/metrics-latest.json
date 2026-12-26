@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-26",
-   "pv": 30,
-   "entries": 23,
+   "pv": 38,
+   "entries": 30,
    "buy": 4,
    "demo_use": 0,
    "owner": 0,
@@ -542,15 +542,15 @@
   }
  ],
  "total": {
-  "pv": 1079,
-  "entries": 736,
+  "pv": 1087,
+  "entries": 743,
   "buy": 29,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 557,
-  "/atena-hagaki/demo.html": 161,
+  "/atena-hagaki/": 564,
+  "/atena-hagaki/demo.html": 162,
   "/": 139,
   "/atena-hagaki/tool.html": 38,
   "/fuutou-atena/": 12,
@@ -611,7 +611,7 @@
   "/wp-content/uploads/": 1
  },
  "sources": {
-  "（直接・不明）": 417,
+  "（直接・不明）": 424,
   "ref:msstore": 273,
   "ref:x": 15,
   "buy.stripe.com": 12,
@@ -623,7 +623,7 @@
   "bing.com": 1
  },
  "countries": {
-  "JP": 556,
+  "JP": 563,
   "US": 98,
   "FI": 16,
   "PL": 16,
@@ -647,7 +647,7 @@
   "AE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 543,
+  "/atena-hagaki/": 550,
   "/": 131,
   "/atena-hagaki/tool.html": 12,
   "/fuutou-atena/": 5,
@@ -688,7 +688,7 @@
  },
  "source_country": {
   "ref:msstore JP": 239,
-  "（直接・不明） JP": 229,
+  "（直接・不明） JP": 236,
   "（直接・不明） US": 37,
   "buy.stripe.com JP": 12,
   "ref:x US": 7,
@@ -729,6 +729,6 @@
   "owner-check /tournament/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-26T01:41:49+00:00",
+ "saved_at": "2026-12-26T03:00:16+00:00",
  "trigger": "schedule"
 }
