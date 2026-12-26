@@ -533,26 +533,26 @@
   },
   {
    "date": "2026-12-26",
-   "pv": 0,
-   "entries": 0,
-   "buy": 2,
+   "pv": 30,
+   "entries": 23,
+   "buy": 4,
    "demo_use": 0,
    "owner": 0,
    "capped": false
   }
  ],
  "total": {
-  "pv": 1049,
-  "entries": 713,
-  "buy": 27,
+  "pv": 1079,
+  "entries": 736,
+  "buy": 29,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 535,
-  "/atena-hagaki/demo.html": 157,
+  "/atena-hagaki/": 557,
+  "/atena-hagaki/demo.html": 161,
   "/": 139,
-  "/atena-hagaki/tool.html": 34,
+  "/atena-hagaki/tool.html": 38,
   "/fuutou-atena/": 12,
   "/warikan-keisha/": 6,
   "/hagaki-bunmen/": 6,
@@ -611,10 +611,10 @@
   "/wp-content/uploads/": 1
  },
  "sources": {
-  "（直接・不明）": 409,
-  "ref:msstore": 259,
+  "（直接・不明）": 417,
+  "ref:msstore": 273,
   "ref:x": 15,
-  "buy.stripe.com": 11,
+  "buy.stripe.com": 12,
   "www.google.com": 8,
   "platform": 6,
   "www.google.co.jp": 2,
@@ -623,7 +623,7 @@
   "bing.com": 1
  },
  "countries": {
-  "JP": 533,
+  "JP": 556,
   "US": 98,
   "FI": 16,
   "PL": 16,
@@ -647,9 +647,9 @@
   "AE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 521,
+  "/atena-hagaki/": 543,
   "/": 131,
-  "/atena-hagaki/tool.html": 11,
+  "/atena-hagaki/tool.html": 12,
   "/fuutou-atena/": 5,
   "/warikan-keisha/": 4,
   "/atena-hagaki/demo.html": 3,
@@ -687,10 +687,10 @@
   "/gomi-calendar/tool.html": 1
  },
  "source_country": {
-  "ref:msstore JP": 225,
-  "（直接・不明） JP": 221,
+  "ref:msstore JP": 239,
+  "（直接・不明） JP": 229,
   "（直接・不明） US": 37,
-  "buy.stripe.com JP": 11,
+  "buy.stripe.com JP": 12,
   "ref:x US": 7,
   "platform JP": 6,
   "（直接・不明） NL": 3,
@@ -708,7 +708,7 @@
   "bing.com US": 1
  },
  "events": {
-  "buy /atena-hagaki/": 21,
+  "buy /atena-hagaki/": 23,
   "buy /gomi-calendar/": 1,
   "buy /bingo-card/": 1,
   "buy /furusato-onestop/": 1,
@@ -717,8 +717,8 @@
   "buy /tournament/": 1
  },
  "buy_sources": {
-  "msstore /atena-hagaki/": 12,
-  "app-direct /atena-hagaki/": 7,
+  "msstore /atena-hagaki/": 13,
+  "app-direct /atena-hagaki/": 8,
   "direct /atena-hagaki/": 1,
   "direct /gomi-calendar/": 1,
   "app-site /atena-hagaki/": 1,
@@ -729,6 +729,6 @@
   "owner-check /tournament/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-25T22:17:40+00:00",
- "trigger": "push"
+ "saved_at": "2026-12-26T01:41:49+00:00",
+ "trigger": "schedule"
 }
