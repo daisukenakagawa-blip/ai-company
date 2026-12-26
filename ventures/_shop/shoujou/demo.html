@@ -59,7 +59,7 @@ textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea
 <textarea id="roster" rows="7" placeholder="1行に1人。1行目に見出し（氏名・種目・順位 など）を書くと、文面の {種目} {順位} に差し込めます。&#10;例）氏名,種目,順位&#10;例）山田 太郎,50m走,第1位&#10;Excel の名簿から、見出しごと範囲をコピーして貼り付けられます。"></textarea>
 <h2 style="margin-top:14px">2. 文面</h2>
 <div class="row">
-<label class="mf"><span>種類（文面の見本）</span><select id="kind"><option>賞状</option><option>修了証</option><option>感謝状</option><option>表彰状</option><option>卒業証書（教室・習い事）</option><option>皆勤賞</option></select></label>
+<label class="mf"><span>種類（文面の見本）</span><select id="kind"><option>賞状</option><option>修了証</option><option>感謝状</option><option>表彰状</option><option>卒業証書（教室・習い事）</option><option>皆勤賞</option><option>マラソン大会・記録会の入賞</option></select></label>
 <label class="mf"><span>表題</span><input id="title" style="width:7em"></label>
 <label class="mf"><span>敬称</span><select id="honor"><option>殿</option><option>様</option><option value="">なし</option></select></label>
 </div>
@@ -95,5 +95,6 @@ textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea
 <script>window.SHOUJOU_LIMIT=3;</script>
 <script src="shoujou.js"></script>
 <script src="app.js"></script>
+<script src="/gs.js" defer></script>
 </body>
 </html>

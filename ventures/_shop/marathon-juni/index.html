@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>マラソン大会・記録会の順位表｜タイムの表から、学年・男女・部門ごとの順位、同タイムの同順位、途中棄権・欠場、入賞者、クラスごとの完走率を A4 に｜GENHAYL</title>
+<!--NOINDEX--><meta name="robots" content="noindex">
+<meta name="description" content="校内マラソン大会・持久走・町内のロードレース・記録会の集計に。名前とタイム（12:34・12分34秒・1:05:20、またはスタートとゴールの時刻）の表から、学年・男女・部門ごとの順位と総合の順位、同タイムの同順位、途中棄権・欠場、入賞者の一覧（賞状用の CSV）、クラスごとの完走率と平均を A4 で。300円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "マラソン大会・記録会の順位表（学年・男女別、同タイム、途中棄権）", "description": "校内マラソン大会・持久走・町内のロードレース・記録会の集計に。名前とタイム（12:34・12分34秒・1:05:20、またはスタートとゴールの時刻）の表から、学年・男女・部門ごとの順位と総合の順位、同タイムの同順位、途中棄権・欠場、入賞者の一覧（賞状用の CSV）、クラスごとの完走率と平均を A4 で。300円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/marathon-juni/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "300", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/marathon-juni/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
+</head>
+<body>
+<main>
+<h1>マラソン大会・記録会の順位表（学年・男女別、同タイム、途中棄権）</h1>
+<p>校内マラソン大会・持久走大会・町内のロードレース・陸上の記録会などの<b>順位表</b>を作るツールです。名前とタイムの表を貼ると、<b>学年・男女・部門ごとの順位</b>と<b>総合の順位</b>を出し、<b>同じタイム</b>は同じ順位（または着順）に、<b>途中棄権・欠場</b>は順位の下に分けて並べます。タイムは 12:34・12分34秒・1:05:20 など書き方がばらばらでも読み、<b>スタートとゴールの時刻</b>からも計算します。<b>入賞者の一覧</b>（賞状に読み込める CSV）と、<b>クラスごとの完走率・平均タイム・平均順位</b>も A4 にまとめます。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">300円（税込・買い切り）</div>
+<p><!--BUY--><span class="note" style="display:inline-block;margin:4px 8px 4px 0">販売の準備中です（お試し版は使えます）</span><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、順位を出せるのは15人まで、紙の上に「お試し版」の文字が入ります。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=marathon-juni">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="5年男子の順位表の例。同じタイムの2人が同じ1位、入賞者に色、途中棄権は順位の下" width="640" loading="lazy"></p>
+<p><img src="screenshot-list.png" alt="クラスごとの完走率・平均タイム・部門内の平均順位の表の例" width="640" loading="lazy"></p>
+<p class="note">見本のデータで作った例です。名前・品名・金額は説明のための架空のものです。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>校内マラソン大会・持久走大会のあと、学年・男女別の順位を Excel で並べ替えて、同じタイムや途中棄権の扱いで毎回迷う</li>
+<li>記録の係から「9'58&quot;」「10分21秒」「11:05」と書き方の違うタイムが集まって、並べ替えがおかしくなる</li>
+<li>時差スタート（学年ごとに出発の時刻が違う）で、スタートとゴールの時刻からタイムを出したい</li>
+<li>入賞者に賞状を出したい、クラス対抗で完走率や平均順位を比べたい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li>表（Excel からの貼り付け・CSV）の見出しから、名前・ゼッケン・タイム・スタート・ゴール・学年・性別・クラス・備考の列を自動で見分けます</li>
+<li>タイムの書き方：12:34／12分34秒／1:05:20／1時間5分20秒／12'34&quot;／12:34.5（小数の秒）。「12.34」は 12分34秒 か 12.34秒 かを選べます</li>
+<li>スタートとゴールの時刻（9:05:12 など）からタイムを計算します</li>
+<li>部門は、学年・性別・部門・コースなどの列から選んで組み合わせます（例：5年・男子）。選ばなければ全体で1つの順位です</li>
+<li>同じタイムは同じ順位（1位・1位・3位）か、表の順（着順）。途中棄権・欠場・タイムの空欄は順位から外して下に並べます</li>
+<li>入賞者（各部門 何位まで）に色を付け、入賞者の一覧を A4 と CSV（賞状・修了証の名前入れ一括印刷 に読み込める形）で</li>
+<li>クラス（所属）ごとの出走・完走・完走率・平均タイム・部門内の平均順位・欠場の表。順位表は CSV でも保存できます</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>タイムの計測（ストップウォッチ・計測器との連動）はしません。計った後のタイムの表を読みます</li>
+<li>ネットタイム（号砲から自分のスタートまでを引く）の計算は、スタートの時刻の列があるときだけです</li>
+<li>駅伝の区間のタイムの合計・チームの順位は出しません</li>
+<li>年齢から年代別の部門を自動で作ることはしません（部門の列を表に入れてください）</li>
+<li>公認記録かどうかや、大会の規則の判断はしません</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>Excel の並べ替え（RANK 関数）とどう違いますか？</th><td>Excel で並べ替えるには、タイムの書き方をそろえ、学年・男女ごとに分け、途中棄権を外し、同じタイムの順位を決める手間があります。このツールは書き方がばらばらのタイムのまま貼るだけで、部門ごとの順位表・入賞者・クラスごとの表まで作ります。</td></tr>
+<tr><th>同じタイムの人がいるときは？</th><td>「同じ順位にする」なら 1位・1位・3位 のように、「表の上の人を先にする」なら表の順（ゴールした順に並べてあれば着順）になります。どちらにしたかは画面に表示します。</td></tr>
+<tr><th>賞状も作れますか？</th><td>「入賞者を CSV で保存」で保存したファイルを、当店の 賞状・修了証の名前入れ一括印刷 に読み込むと、名前と「第1位」「5年・男子」などを入れた賞状を一度に印刷できます（賞状は別の商品です）。</td></tr>
+<tr><th>入力した内容はどこかに送られますか？</th><td>送られません。作成・印刷は、すべてお使いのブラウザの中で行います。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（印刷はパソコンをおすすめします）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">入賞の賞状は <a href="../shoujou/">賞状・修了証の名前入れ一括印刷</a>、1人ずつの自己ベストと伸びは <a href="../kiroku-best/">記録の自己ベストと伸び</a>、勝ち抜き戦は <a href="../tournament/">トーナメント表の作成</a>、総当たりは <a href="../taisen-hyou/">総当たりの対戦表づくり</a> にあります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>

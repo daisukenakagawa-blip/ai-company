@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>マラソン大会・記録会の順位表（学年・男女別、同タイム、途中棄権）</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+.pg{position:absolute;inset:0;padding:12mm 12mm;font-size:3.5mm;line-height:1.4}
+.hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:.5mm solid #111;padding-bottom:1.5mm;margin-bottom:3mm}.hd b{font-size:6mm}.hd span{font-size:3.6mm;color:#444}
+table.lt{width:100%;border-collapse:collapse;font-size:3.4mm;table-layout:fixed}table.lt th,table.lt td{border:.2mm solid #bbb;padding:1.3mm 1.5mm;text-align:left;vertical-align:top;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}table.lt th{background:#f1f1f1}
+table.rt th:nth-child(1){width:13mm}table.rt th:nth-child(2){width:20mm}table.rt th:nth-child(4){width:30mm}table.rt th:nth-child(5){width:24mm}table.rt th:nth-child(6){width:14mm}
+table.rt tr.pz td{background:#fef3c7}table.rt tr.pz td.rk{font-weight:700}table.rt tr.ot td{color:#666}td.tm{font-variant-numeric:tabular-nums}
+table.pzl th:nth-child(2){width:16mm}table.pzl th:nth-child(5){width:24mm}
+table.og th:nth-child(1){width:30mm}table.lt th{white-space:normal}
+td.c{text-align:center!important}.sm{font-size:2.9mm;color:#444}
+.ck{border:.3mm solid #999;border-radius:1.5mm;padding:2mm 3mm;margin-bottom:3mm;font-size:3.4mm}
+.wm{position:absolute;left:0;right:0;top:40%;text-align:center;color:rgba(200,16,46,.22);font-size:24mm;font-weight:700;transform:rotate(-24deg);pointer-events:none}
+</style>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>マラソン大会・記録会の順位表（学年・男女別、同タイム、途中棄権）</h1>
+<p class="lead">名前とタイムの表から、<b>学年・男女・部門ごとの順位</b>と<b>総合の順位</b>、<b>入賞者</b>、<b>クラスごとの完走率</b>を A4 の順位表にします。入力はこのブラウザの中だけで処理し、送信しません。</p>
+
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 参加者とタイムの表</h2>
+<p class="note">1行に1人。見出しの行に「名前」「タイム」と、あれば「ゼッケン」「学年」「性別」「クラス」「備考」（途中棄権・欠場）。タイムの代わりに「スタート」「ゴール」の時刻（9:05:12 など）でも数えます。タイムは 12:34・12分34秒・1:05:20・12'34" などで書けます。Excel から貼り付けるか、CSV を読み込みます。</p>
+<textarea id="table" rows="7" placeholder="ゼッケン,名前,学年,性別,クラス,タイム,備考&#10;101,山田,5年,男子,5-1,9:58,&#10;102,佐藤,5年,女子,5-2,,途中棄権"></textarea>
+<div class="row"><label class="mf"><span>ファイル（CSV・テキスト）から</span><input type="file" id="file" accept=".csv,.txt,.tsv,text/csv,text/plain"></label></div>
+<h2>2. 部門と順位の決め方</h2>
+<div class="row" id="cats"><span class="note">表を読み込むと、部門に使う列（学年・性別など）を選べます。</span></div>
+<div class="row"><label class="mf"><span>同じタイムのとき</span><select id="tie"><option value="same">同じ順位にする（1位・1位・3位）</option><option value="order">表の上の人を先にする（着順）</option></select></label>
+<label class="mf"><span>「12.34」のような書き方</span><select id="dot"><option value="ms">12分34秒</option><option value="s">12.34秒</option></select></label>
+<label class="mf"><span>入賞（各部門 何位まで）</span><input id="prize" type="number" min="0" max="50" value="3" style="width:5em"></label></div>
+<div class="row"><label><input type="checkbox" id="overall"> 総合の順位の列も付ける（全員が同じ距離のとき）</label><label><input type="checkbox" id="orgs" checked> クラス（所属）ごとの完走率と平均のページを付ける</label></div>
+<div class="row"><label class="mf"><span>題名（空欄なら「順位表」）</span><input id="title" style="width:18em" placeholder="例）第20回 校内マラソン大会"></label></div>
+<p class="note">順位の決め方の設定だけ、このブラウザに保存されます。名前・タイムは保存しません。</p>
+<p><button id="runBtn" class="big">順位表を作る</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="printBtn">印刷する</button><button id="csvBtn" class="sub">順位表を CSV で保存</button><button id="prizeBtn" class="sub">入賞者を CSV で保存（賞状用）</button><span class="note" id="count"></span></div>
+<p class="note noprint">印刷の設定は「用紙 A4・縦」「倍率 100%（実際のサイズ）」「余白 なし」「背景のグラフィック オン」（入賞者に色が付きます）。部門ごとに1ページ（多ければ続き）、その後に入賞者の一覧とクラスごとの表です。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=0;</script>
+<script src="common.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

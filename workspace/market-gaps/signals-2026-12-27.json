@@ -1,0 +1,3146 @@
+{
+ "date": "2026-12-27",
+ "window_days": 14,
+ "since": "2026-12-13",
+ "issues_scanned": 1164,
+ "errors": [],
+ "names": [
+  {
+   "name": "Switch",
+   "kinds": [
+    "大幅な値上げ",
+    "開発終了（OSS）"
+   ],
+   "distinct_repos": 79,
+   "examples": [
+    {
+     "title": "Switch fleet Gemini model from 3.8 Flash to Gemini 4 Hydrogen before the Jan 1, 2027 price increase",
+     "url": "https://github.com/fullsend-ai/.fullsend/issues/237"
+    },
+    {
+     "title": "Switch from docxtpl to docform (docxtpl is no longer maintained)",
+     "url": "https://github.com/dbca-wa/apiary/issues/251"
+    },
+    {
+     "title": "Switch from docxtpl to docform (docxtpl is no longer maintained)",
+     "url": "https://github.com/BorrowHome/flasky-sandbox/issues/22"
+    }
+   ]
+  },
+  {
+   "name": "Content",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 14,
+   "examples": [
+    {
+     "title": "As a developer i want to delete all deprecated fields (deprecation date 31-12-26) from the Content api",
+     "url": "https://github.com/noi-techpark/opendatahub-content-api/issues/718"
+    },
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/qbanito/boostify2026/issues/2"
+    },
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/magnetoid/Morpheus/issues/268"
+    }
+   ]
+  },
+  {
+   "name": "Evaluate",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 14,
+   "examples": [
+    {
+     "title": "Evaluate migrating from Vercel to Cloudflare",
+     "url": "https://github.com/alliecatowo/approvabot/issues/23"
+    },
+    {
+     "title": "Evaluate migrating from WebGLRenderer to WebGPURenderer + TSL (tradeoffs)",
+     "url": "https://github.com/jimmyorr/chill-flight/issues/209"
+    },
+    {
+     "title": "Evaluate a phased migration from Node.js and npm to Bun for PTO Calendar, CLI and MCP",
+     "url": "https://github.com/lhsalas/pto-calendar/issues/426"
+    }
+   ]
+  },
+  {
+   "name": "Shopping",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 13,
+   "examples": [
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/qbanito/boostify2026/issues/2"
+    },
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/magnetoid/Morpheus/issues/268"
+    },
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/uzzirulzz-cyber/playbeat-digital-live/issues/2"
+    }
+   ]
+  },
+  {
+   "name": "Merchant",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 13,
+   "examples": [
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/qbanito/boostify2026/issues/2"
+    },
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/magnetoid/Morpheus/issues/268"
+    },
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/uzzirulzz-cyber/playbeat-digital-live/issues/2"
+    }
+   ]
+  },
+  {
+   "name": "Document",
+   "kinds": [
+    "API の廃止",
+    "移行先さがし"
+   ],
+   "distinct_repos": 11,
+   "examples": [
+    {
+     "title": "Document plugin compatibility and the API deprecation policy",
+     "url": "https://github.com/abinest/docs/issues/32"
+    },
+    {
+     "title": "Document the Chrome Web Store API v1.1 sunset for ZIP uploads",
+     "url": "https://github.com/Klemensas/chrome-extension-upload-action/issues/5"
+    },
+    {
+     "title": "Document the Chrome Web Store API v1.1 sunset for BPP users",
+     "url": "https://github.com/PlasmoHQ/bpp/issues/102"
+    }
+   ]
+  },
+  {
+   "name": "RUSTSEC-2024-0436",
+   "kinds": [
+    "開発終了（OSS）"
+   ],
+   "distinct_repos": 9,
+   "examples": [
+    {
+     "title": "RUSTSEC-2024-0436: paste - no longer maintained",
+     "url": "https://github.com/marcelo4768/irclassic/issues/10"
+    },
+    {
+     "title": "RUSTSEC-2024-0436: paste - no longer maintained",
+     "url": "https://github.com/89jobrien/doob/issues/44"
+    },
+    {
+     "title": "RUSTSEC-2024-0436: paste - no longer maintained",
+     "url": "https://github.com/tcawlfield/vote-sim/issues/56"
+    }
+   ]
+  },
+  {
+   "name": "AlternativeTo",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 9,
+   "examples": [
+    {
+     "title": "List m9m on AlternativeTo as an alternative to n8n",
+     "url": "https://github.com/neul-labs/m9m/issues/47"
+    },
+    {
+     "title": "List rjest on AlternativeTo as an alternative to Jest",
+     "url": "https://github.com/neul-labs/rjest/issues/35"
+    },
+    {
+     "title": "Add mullama to AlternativeTo as an alternative to Ollama",
+     "url": "https://github.com/local-llm-net/mullama/issues/89"
+    }
+   ]
+  },
+  {
+   "name": "January",
+   "kinds": [
+    "API の廃止",
+    "サービス終了"
+   ],
+   "distinct_repos": 7,
+   "examples": [
+    {
+     "title": "Deezer public API (api.deezer.com) shutting down in January 2027",
+     "url": "https://github.com/Lioncat6/SAMBL-React/issues/246"
+    },
+    {
+     "title": "Deezer public API (api.deezer.com) shutting down in January 2027",
+     "url": "https://github.com/kellnerd/harmony/issues/299"
+    },
+    {
+     "title": "Deezer public API (api.deezer.com) shutting down in January 2027",
+     "url": "https://github.com/murdos/musicbrainz-userscripts/issues/1195"
+    }
+   ]
+  },
+  {
+   "name": "SIGTERM",
+   "kinds": [
+    "API の廃止",
+    "サービス終了"
+   ],
+   "distinct_repos": 7,
+   "examples": [
+    {
+     "title": "[RF] Shutting down a nested ProcessManager causes a spurious SIGTERM in the outer worker",
+     "url": "https://github.com/root-project/root/issues/24740"
+    },
+    {
+     "title": "Production container ignores SIGTERM: the API's shutdown hooks never run on a deployment",
+     "url": "https://github.com/HadrienT/quant-modeling/issues/865"
+    },
+    {
+     "title": "feat(api): graceful shutdown on SIGTERM",
+     "url": "https://github.com/StellarIQLabs/stellariq-app/issues/62"
+    }
+   ]
+  },
+  {
+   "name": "Write",
+   "kinds": [
+    "API の廃止",
+    "大幅な値上げ",
+    "移行先さがし"
+   ],
+   "distinct_repos": 7,
+   "examples": [
+    {
+     "title": "Write the API stability, deprecation and experimental policy for 1.0",
+     "url": "https://github.com/SimpleSoftwareOrg/ai_rules_dart/issues/432"
+    },
+    {
+     "title": "Write a deprecation rule for the public Python API and the command-line options",
+     "url": "https://github.com/arnaudgelas/ontolint/issues/498"
+    },
+    {
+     "title": "Write the support and pricing principles for new products",
+     "url": "https://github.com/sec0nd0pini0n/merique/issues/13"
+    }
+   ]
+  },
+  {
+   "name": "List",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 7,
+   "examples": [
+    {
+     "title": "List m9m on AlternativeTo as an alternative to n8n",
+     "url": "https://github.com/neul-labs/m9m/issues/47"
+    },
+    {
+     "title": "List rjest on AlternativeTo as an alternative to Jest",
+     "url": "https://github.com/neul-labs/rjest/issues/35"
+    },
+    {
+     "title": "List stout on AlternativeTo as an alternative to Homebrew",
+     "url": "https://github.com/neul-labs/stout/issues/63"
+    }
+   ]
+  },
+  {
+   "name": "Deezer",
+   "kinds": [
+    "API の廃止",
+    "サービス終了"
+   ],
+   "distinct_repos": 6,
+   "examples": [
+    {
+     "title": "Deezer is shutting down their public API",
+     "url": "https://github.com/smokin-salmon/smoked-salmon/issues/1296"
+    },
+    {
+     "title": "Deezer public API (api.deezer.com) shutting down in January 2027",
+     "url": "https://github.com/Lioncat6/SAMBL-React/issues/246"
+    },
+    {
+     "title": "Deezer public API (api.deezer.com) shutting down in January 2027",
+     "url": "https://github.com/kellnerd/harmony/issues/299"
+    }
+   ]
+  },
+  {
+   "name": "Track",
+   "kinds": [
+    "API の廃止",
+    "移行先さがし"
+   ],
+   "distinct_repos": 6,
+   "examples": [
+    {
+     "title": "Track API deprecation migration telemetry",
+     "url": "https://github.com/veridatum-labs/earnproof-backend/issues/508"
+    },
+    {
+     "title": "Track migration from allow_gateway_injection config key to standard manifest capability",
+     "url": "https://github.com/HatsuneMiku3939/hermes-waltz/issues/96"
+    },
+    {
+     "title": "[CLI-first] Track the migration from five MCP servers to two across Eidolons",
+     "url": "https://github.com/Rynaro/eidolons/issues/697"
+    }
+   ]
+  },
+  {
+   "name": "MCP",
+   "kinds": [
+    "API の廃止",
+    "サービス終了",
+    "移行先さがし",
+    "開発終了（OSS）"
+   ],
+   "distinct_repos": 5,
+   "examples": [
+    {
+     "title": "Wait for active config reloads before shutting down MCP",
+     "url": "https://github.com/bound-agents/bound/issues/848"
+    },
+    {
+     "title": "api: P3 leftovers from #4443 (iOS already-shutdown skips cleanups, stock console commands, MCP schema fields, pm path user 0)",
+     "url": "https://github.com/auto-mobile-oss/simee/issues/4446"
+    },
+    {
+     "title": "MCP: with --all, a wrong or archived project is reported as \"outside the MCP startup scope\"",
+     "url": "https://github.com/kenn-io/kata/issues/2698"
+    }
+   ]
+  },
+  {
+   "name": "Chrome Web Store",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 5,
+   "examples": [
+    {
+     "title": "Document the Chrome Web Store API v1.1 sunset for ZIP uploads",
+     "url": "https://github.com/Klemensas/chrome-extension-upload-action/issues/5"
+    },
+    {
+     "title": "Document the Chrome Web Store API v1.1 sunset for BPP users",
+     "url": "https://github.com/PlasmoHQ/bpp/issues/102"
+    },
+    {
+     "title": "Document the Chrome Web Store API v1.1 sunset and migration path",
+     "url": "https://github.com/MobileFirstLLC/cws-publish/issues/634"
+    }
+   ]
+  },
+  {
+   "name": "JSON",
+   "kinds": [
+    "サービス終了",
+    "移行先さがし"
+   ],
+   "distinct_repos": 4,
+   "examples": [
+    {
+     "title": "serve: JSON refusals outside /v1, and lasting refusals before shutting_down",
+     "url": "https://github.com/runboubou/boubou/issues/449"
+    },
+    {
+     "title": "Create Migration from JSON to Database feature",
+     "url": "https://github.com/barretobit/LibertyFinance/issues/5"
+    },
+    {
+     "title": "feat(migration): import from JSON export files",
+     "url": "https://github.com/jozzi05/t1scout/issues/205"
+    }
+   ]
+  },
+  {
+   "name": "Local",
+   "kinds": [
+    "API の廃止",
+    "サービス終了",
+    "移行先さがし"
+   ],
+   "distinct_repos": 4,
+   "examples": [
+    {
+     "title": "Epic: Hosted MCP v2-First Cutover, Local↔Cloud Parity & Sunsetting v1",
+     "url": "https://github.com/naheed/broadsheet/issues/73"
+    },
+    {
+     "title": "Local API · Headless service startup and shutdown",
+     "url": "https://github.com/runboubou/boubou/issues/884"
+    },
+    {
+     "title": "Local alternative to the Azure pronunciation call",
+     "url": "https://github.com/joshp123/xuezh/issues/1"
+    }
+   ]
+  },
+  {
+   "name": "Backend",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 4,
+   "examples": [
+    {
+     "title": "[Backend] Add API versioning with deprecation policy and Sunset headers",
+     "url": "https://github.com/DevNiola/Prism/issues/686"
+    },
+    {
+     "title": "Backend: legacy API redirect sends a Sunset date that moves forward every day",
+     "url": "https://github.com/Shelterflex/monorepo/issues/2211"
+    },
+    {
+     "title": "[Backend] Add API versioning with deprecation policy and Sunset headers",
+     "url": "https://github.com/DevNiola/Prism/issues/686"
+    }
+   ]
+  },
+  {
+   "name": "Azure",
+   "kinds": [
+    "API の廃止",
+    "移行先さがし"
+   ],
+   "distinct_repos": 4,
+   "examples": [
+    {
+     "title": "[Databricks · Azure] The deprecated all-apis scope is no longer offered in the UI",
+     "url": "https://github.com/raavier/post_news/issues/1102"
+    },
+    {
+     "title": "Plan migration from the hardcoded Azure deployment name",
+     "url": "https://github.com/rvforest/gmuse/issues/137"
+    },
+    {
+     "title": "Local alternative to the Azure pronunciation call",
+     "url": "https://github.com/joshp123/xuezh/issues/1"
+    }
+   ]
+  },
+  {
+   "name": "HTTP",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 4,
+   "examples": [
+    {
+     "title": "api: test graceful shutdown with active HTTP requests",
+     "url": "https://github.com/Xconfess/Xconfess/issues/2620"
+    },
+    {
+     "title": "Implement HTTP API server, structured logging, and graceful shutdown",
+     "url": "https://github.com/9renpoto/vvoxd/issues/9"
+    },
+    {
+     "title": "HTTP redirect/analytics API with graceful shutdown and bilingual README",
+     "url": "https://github.com/ggscavazza/go-url-analytics-engine/issues/2"
+    }
+   ]
+  },
+  {
+   "name": "TypeScript",
+   "kinds": [
+    "移行先さがし",
+    "開発終了（OSS）"
+   ],
+   "distinct_repos": 4,
+   "examples": [
+    {
+     "title": "Looking for Co-Maintainers & PR Reviewers (React / TypeScript / Weather APIs)",
+     "url": "https://github.com/Michigan-Weather-Authority/michigan-weather-service/issues/15"
+    },
+    {
+     "title": "Migrate from ESLint to Oxlint to support TypeScript 7",
+     "url": "https://github.com/prior-art/odata-filter/issues/167"
+    },
+    {
+     "title": "Upgrade to TypeScript 7 and migrate from ESLint to oxlint",
+     "url": "https://github.com/yo86-lab/portfolio/issues/55"
+    }
+   ]
+  },
+  {
+   "name": "PostgreSQL",
+   "kinds": [
+    "移行先さがし",
+    "買収に伴う変更"
+   ],
+   "distinct_repos": 4,
+   "examples": [
+    {
+     "title": "Migrate from H2 to PostgreSQL",
+     "url": "https://github.com/faafal/simple-shifts/issues/27"
+    },
+    {
+     "title": "[KRE-057] Implement read-only migration from legacy SQLite/MySQL/PostgreSQL databases",
+     "url": "https://github.com/Revival-Labs/krecipes/issues/49"
+    },
+    {
+     "title": "CI: Verify a clean database migration path from an empty PostgreSQL database",
+     "url": "https://github.com/SoroTags/SoroTags/issues/308"
+    }
+   ]
+  },
+  {
+   "name": "December",
+   "kinds": [
+    "サービス終了",
+    "大幅な値上げ",
+    "無料プランの終了"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Remove Mangamo (Shutting Down December 31)",
+     "url": "https://github.com/keiyoushi/extensions-source/issues/22121"
+    },
+    {
+     "title": "Some videos uploaded after December can no longer obtain watermark-free streams through TV API?",
+     "url": "https://github.com/LOVAHE/BBDownT/issues/47"
+    },
+    {
+     "title": "Subscription calculator shows HBO Max prices from before the December increase",
+     "url": "https://github.com/LucasHenriqueDiniz/calcule-brasil/issues/74"
+    }
+   ]
+  },
+  {
+   "name": "Android",
+   "kinds": [
+    "API の廃止",
+    "サービス終了",
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "[Bug]: After shutting down an Android emulator, Connect asks to pick the device again",
+     "url": "https://github.com/stablyai/orca/issues/77637"
+    },
+    {
+     "title": "minor: cleanup: remove the remaining deprecated Android APIs (javac deprecation note)",
+     "url": "https://github.com/denisimmoos/mighty-calendar-alarms/issues/105"
+    },
+    {
+     "title": "Evaluate user-friendly Android cloud sync alternatives to Termux upload",
+     "url": "https://github.com/GrumpyKitten81/Hermes-Transcription-Workflow/issues/5"
+    }
+   ]
+  },
+  {
+   "name": "Shut",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "[TASK] Shut down network services with their owning worker",
+     "url": "https://github.com/nebulastream/nebulastream/issues/2635"
+    },
+    {
+     "title": "Shut the NLP service down promptly",
+     "url": "https://github.com/justin-hayes/mouseion/issues/4417"
+    },
+    {
+     "title": "Updates, driver installs and restores can be cut off by Shut down / Restart: no inhibitor, and services get only 5 s to stop",
+     "url": "https://github.com/FreakySneaky787/Simple-OS/issues/249"
+    }
+   ]
+  },
+  {
+   "name": "Lifecycle",
+   "kinds": [
+    "API の廃止",
+    "サービス終了"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "[Future] Lifecycle, maintenance and sunsetting guidance",
+     "url": "https://github.com/rozhukov/wg-globalcyberpolicy/issues/20"
+    },
+    {
+     "title": "[Future] Lifecycle, maintenance and sunsetting guidance for open source projects",
+     "url": "https://github.com/ossf/wg-globalcyberpolicy/issues/147"
+    },
+    {
+     "title": "[200 pts] [API] Versioned Public REST API Lifecycle with Deprecation and Sunset Enforcement",
+     "url": "https://github.com/stellar-alerts-labs/stellar-alerts/issues/1208"
+    }
+   ]
+  },
+  {
+   "name": "Review",
+   "kinds": [
+    "API の廃止",
+    "サービス終了",
+    "無料プランの終了",
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Review toxicity moderation: Perspective API is sunsetting Dec 31, 2026 - pick a replacement, resolve alex",
+     "url": "https://github.com/weareinreach/InReach/issues/2208"
+    },
+    {
+     "title": "Review toxicity moderation: Perspective API is sunsetting Dec 31, 2026 - pick a replacement, resolve alex",
+     "url": "https://github.com/weareinreach/InReach/issues/2208"
+    },
+    {
+     "title": "Review: mo-364657 — the statement faithfully formalizes the source's question of removing quasi-transitivity; the disproof's counterexample (context-freeness of the self-avoiding-walk language depends on the start vertex without quasi-transitivity) appears new",
+     "url": "https://github.com/lefttosolve2/open-math-agents/issues/332707"
+    }
+   ]
+  },
+  {
+   "name": "Guide",
+   "kinds": [
+    "API の廃止",
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Add an API Deprecation and Migration Guide",
+     "url": "https://github.com/Elcare-care/elcare-care-app/issues/1197"
+    },
+    {
+     "title": "Panel: Guide host migrations from readiness checks through cutover verification",
+     "url": "https://github.com/GonzMenSeb/vps-infrastructure/issues/48"
+    },
+    {
+     "title": "Docs Site On GitHub Pages With A Migration Guide From `xmonad`",
+     "url": "https://github.com/prikhi/wmonad/issues/134"
+    }
+   ]
+  },
+  {
+   "name": "Generate",
+   "kinds": [
+    "API の廃止",
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Generate the deprecation data from k8s.io/api",
+     "url": "https://github.com/yoichiwo7/k8sdepr/issues/12"
+    },
+    {
+     "title": "Generate migrations from table declarations",
+     "url": "https://github.com/IlyaSemenov/kern-orm/issues/11"
+    },
+    {
+     "title": "Generate deploy and revert migrations from structured schema operations",
+     "url": "https://github.com/civic-os/civic-os/issues/289"
+    }
+   ]
+  },
+  {
+   "name": "SSE",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Add integration test for bounded pv-api SIGTERM shutdown with active SSE stream",
+     "url": "https://github.com/agikee/pocket-vegas/issues/3"
+    },
+    {
+     "title": "Close active SSE streams on shutdown so fabrica-telemetry-api exits cleanly",
+     "url": "https://github.com/timfpark/fabrica/issues/174"
+    },
+    {
+     "title": "API: add browser security headers, CSRF/Origin checks, SSE shutdown & limits, host.rs hardening, and error sanitization",
+     "url": "https://github.com/gx1400/FerroSpot/issues/58"
+    }
+   ]
+  },
+  {
+   "name": "Sync",
+   "kinds": [
+    "API の廃止",
+    "大幅な値上げ",
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "[Docs] Sync 0.3.16 docs with actual APIs (IAppearancePreference, Shutdown, Platform.*, Portal dark theme) & CLI diagnostics",
+     "url": "https://github.com/AwAUI/AwAUI/issues/213"
+    },
+    {
+     "title": "Sync: Pricing/credit change (from #45194)",
+     "url": "https://github.com/RapierCraft/alterlab-mcp-server/issues/871"
+    },
+    {
+     "title": "Sync: Pricing/credit change (from #44622)",
+     "url": "https://github.com/RapierCraft/alterlab-mcp-server/issues/866"
+    }
+   ]
+  },
+  {
+   "name": "Complete",
+   "kinds": [
+    "API の廃止",
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Complete shutdown and cancellation lifecycle: task states, SIGTERM, cancel API, worktree cleanup",
+     "url": "https://github.com/yorkiemakoto/hocket/issues/3"
+    },
+    {
+     "title": "Complete migration from Axios to native Nuxt ",
+     "url": "https://github.com/mudmykola/vue-my-portfolio/issues/262"
+    },
+    {
+     "title": "Complete changes for migration from Android Studio Empty Activity Template",
+     "url": "https://github.com/jkaczman/dustbunny/issues/9"
+    }
+   ]
+  },
+  {
+   "name": "Render",
+   "kinds": [
+    "無料プランの終了",
+    "移行先さがし",
+    "買収に伴う変更"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Render graph: once a device refuses a texture, the pool never frees the ones no longer used",
+     "url": "https://github.com/SableLang/Platform/issues/262"
+    },
+    {
+     "title": "Spike: explore migrating from Render to Cloudflare (Workers + Hono + D1)",
+     "url": "https://github.com/dan10gc/neo-dashboard/issues/90"
+    },
+    {
+     "title": "Render views acquired by handle, not a fixed three",
+     "url": "https://github.com/shimakaze09/Engine/issues/1698"
+    }
+   ]
+  },
+  {
+   "name": "Vercel",
+   "kinds": [
+    "大幅な値上げ",
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "💲 [Vercel] pricing change on Pricing (high)",
+     "url": "https://github.com/shraddhaborah/competitor-listener/issues/21"
+    },
+    {
+     "title": "💲 [Vercel] pricing change on Pricing (high)",
+     "url": "https://github.com/shraddhaborah/competitor-listener/issues/20"
+    },
+    {
+     "title": "💲 [Vercel] pricing change on Pricing (high)",
+     "url": "https://github.com/shraddhaborah/competitor-listener/issues/18"
+    }
+   ]
+  },
+  {
+   "name": "Audit",
+   "kinds": [
+    "大幅な値上げ",
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "[Pricing Audit] Slite pricing page changed",
+     "url": "https://github.com/JonathanHarford/pkmsfyi/issues/10"
+    },
+    {
+     "title": "[Pricing Audit] SiYuan pricing page changed",
+     "url": "https://github.com/JonathanHarford/pkmsfyi/issues/9"
+    },
+    {
+     "title": "[Pricing Audit] RemNote pricing page changed",
+     "url": "https://github.com/JonathanHarford/pkmsfyi/issues/8"
+    }
+   ]
+  },
+  {
+   "name": "React",
+   "kinds": [
+    "移行先さがし",
+    "開発終了（OSS）"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Looking for Co-Maintainers & PR Reviewers (React / TypeScript / Weather APIs)",
+     "url": "https://github.com/Michigan-Weather-Authority/michigan-weather-service/issues/15"
+    },
+    {
+     "title": "Migrate from Create React App to Vite",
+     "url": "https://github.com/reanahub/reana-ui/issues/553"
+    },
+    {
+     "title": "[Feature]: Performance-tuning guidance for large React/jsdom suites migrating from Vitest",
+     "url": "https://github.com/web-infra-dev/rstest/issues/2494"
+    }
+   ]
+  },
+  {
+   "name": "Cloudflare",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Plan: migrate from Vercel to Cloudflare",
+     "url": "https://github.com/Raid-Hub/Web-App/issues/402"
+    },
+    {
+     "title": "Evaluate migrating from Vercel to Cloudflare",
+     "url": "https://github.com/alliecatowo/approvabot/issues/23"
+    },
+    {
+     "title": "Spike: explore migrating from Render to Cloudflare (Workers + Hono + D1)",
+     "url": "https://github.com/dan10gc/neo-dashboard/issues/90"
+    }
+   ]
+  },
+  {
+   "name": "Prisma",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Migrate from Prisma 7 to Prisma 8 ORM",
+     "url": "https://github.com/dierkens-dev/basement-of-stinkology/issues/331"
+    },
+    {
+     "title": "Feature: Migrate from Cloudflare D1 to Supabase PostgreSQL with Prisma",
+     "url": "https://github.com/seregka23/finance-repo/issues/301"
+    },
+    {
+     "title": "No CI check prevents unapplied Prisma migrations from reaching production",
+     "url": "https://github.com/iamvisheshsrivastava/jobpilot/issues/49"
+    }
+   ]
+  },
+  {
+   "name": "ESLint",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Migrate from ESLint to Oxlint to support TypeScript 7",
+     "url": "https://github.com/prior-art/odata-filter/issues/167"
+    },
+    {
+     "title": "Upgrade to TypeScript 7 and migrate from ESLint to oxlint",
+     "url": "https://github.com/yo86-lab/portfolio/issues/55"
+    },
+    {
+     "title": "feat(builtins): support ESLint and Prettier as an alternative to Biome",
+     "url": "https://github.com/pantheon-org/pantheon-scaffold/issues/880"
+    }
+   ]
+  },
+  {
+   "name": "Decide",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Decide whether to run Azurite for people who migrate from it",
+     "url": "https://github.com/Azure/double/issues/805"
+    },
+    {
+     "title": "Decide on alternatives to pre-rendering pages",
+     "url": "https://github.com/rkogelheide-ops/eerc/issues/284"
+    },
+    {
+     "title": "Decide on replacements for Flower and additional Django apps",
+     "url": "https://github.com/stokaro/depaper/issues/223"
+    }
+   ]
+  },
+  {
+   "name": "Provide",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Provide tooling and support to migrate from OpenChoreo to OpenRiti",
+     "url": "https://github.com/openriti-platform/openriti/issues/5868"
+    },
+    {
+     "title": "Provide an accessible list alternative to the nearby-farmer map",
+     "url": "https://github.com/ITSYABOINEUTRAL/GoGreen/issues/446"
+    },
+    {
+     "title": "Provide a replacement for post-compaction re-injection of AGENTS.md constraints (retired `postCompactionSections`)",
+     "url": "https://github.com/openclaw/openclaw/issues/221876"
+    }
+   ]
+  },
+  {
+   "name": "MySQL",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Qualify WotLK MySQL 8.4 LTS migration from MySQL 8.0",
+     "url": "https://github.com/RovxBot/homelab-infra/issues/2644"
+    },
+    {
+     "title": "[KRE-057] Implement read-only migration from legacy SQLite/MySQL/PostgreSQL databases",
+     "url": "https://github.com/Revival-Labs/krecipes/issues/49"
+    },
+    {
+     "title": "oci_mysql_mysql_db_system requires replacement for supported MySQL version upgrades",
+     "url": "https://github.com/oracle/terraform-provider-oci/issues/2682"
+    }
+   ]
+  },
+  {
+   "name": "Find",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 3,
+   "examples": [
+    {
+     "title": "Find redundant families by shared residues as an alternative to hmmsearch",
+     "url": "https://github.com/nf-core/proteinfamilies/issues/232"
+    },
+    {
+     "title": "Find modern replacements for ITK's VNL optimizers",
+     "url": "https://github.com/InsightSoftwareConsortium/ITK-Incubator/issues/87"
+    },
+    {
+     "title": "[P1] Find and compare replacement ETFs for an existing position",
+     "url": "https://github.com/beagle1903/etf-expert/issues/108"
+    }
+   ]
+  },
+  {
+   "name": "Finish",
+   "kinds": [
+    "サービス終了",
+    "移行先さがし"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Finish in-flight reports before shutting down",
+     "url": "https://github.com/voidrender/triage/issues/4"
+    },
+    {
+     "title": "Epic: Finish the standalone Rust gateway as verified production replacement for the TS gateway (goal rev 3)",
+     "url": "https://github.com/Widev-e-U/Jait/issues/272"
+    }
+   ]
+  },
+  {
+   "name": "PS5",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "PS5 14.23 shutting down when launching Overdrive or games",
+     "url": "https://github.com/BreadJS/elnino/issues/85"
+    },
+    {
+     "title": "HDD potential issue when shutting down PS5",
+     "url": "https://github.com/quer3q/kraken-mount/issues/176"
+    }
+   ]
+  },
+  {
+   "name": "Access",
+   "kinds": [
+    "API の廃止",
+    "サービス終了"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Access violation when shutting down the Firebird event thread",
+     "url": "https://github.com/MWASoftware/ibx4lazarus/issues/27"
+    },
+    {
+     "title": "Preserve in-flight Access internal API requests during pod shutdown",
+     "url": "https://github.com/world-federation-of-advertisers/cross-media-measurement/issues/5334"
+    }
+   ]
+  },
+  {
+   "name": "ZooKeeper",
+   "kinds": [
+    "サービス終了",
+    "移行先さがし"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Shutting down a job leaves the persistent recursive watch of its path on the ZooKeeper server",
+     "url": "https://github.com/apache/shardingsphere-elasticjob/issues/2819"
+    },
+    {
+     "title": "[Bug][meta] The migration from ZooKeeper to Oxia drops the secondary indexes and partition keys of the records",
+     "url": "https://github.com/apache/pulsar/issues/28970"
+    }
+   ]
+  },
+  {
+   "name": "Continue",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "/pause, /presence, /leave-by: offer \"Continue in cloud\" as an alternative to shutting down on laptop close",
+     "url": "https://github.com/auerbachb/claude-code-config/issues/2852"
+    },
+    {
+     "title": "Continue shutting down plugins when one plugin raises",
+     "url": "https://github.com/cryptuon/datamgmtnode/issues/69"
+    }
+   ]
+  },
+  {
+   "name": "JDK",
+   "kinds": [
+    "API の廃止",
+    "サービス終了"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Shutting down a job leaves its Quartz thread group and BeanInfo cache behind on JDK 8 to 18",
+     "url": "https://github.com/apache/shardingsphere-elasticjob/issues/2822"
+    },
+    {
+     "title": "Java advisories report security-sensitive JDK API use, gated by release and silent where deprecation codes report",
+     "url": "https://github.com/vlie-dev/vlie/issues/1286"
+    }
+   ]
+  },
+  {
+   "name": "CSV",
+   "kinds": [
+    "サービス終了",
+    "買収に伴う変更"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Heads-up: Stooq is shutting down free historical CSV downloads on January 1, 2027 (affects quote/candle fallback chain)",
+     "url": "https://github.com/ErTasselli/OpenTerminal/issues/63"
+    },
+    {
+     "title": "Add source: FHFA Public Use Database (PUDB) — loan-level mortgages acquired by Fannie Mae/Freddie Mac (2.15M single-family loans, 2025) and the FHLBanks (55,706 loans with tract, rate, LTV, DTI, 2025; annual 2008–), keyless CSV / ZIP CSV via zipfs, public domain (fhfa.pudb)",
+     "url": "https://github.com/nikmarch/open-data-duck/issues/1069"
+    }
+   ]
+  },
+  {
+   "name": "Restart",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "[SERVICES][USERSRV] Restart / shutdown hangs on 'Shutting down...' for 1-2+ minutes due to sequential per-service and per-process shutdown waits",
+     "url": "https://github.com/LiberNT/LiberNT/issues/3573"
+    },
+    {
+     "title": "[SERVICES][USERSRV] Restart / shutdown hangs on 'Shutting down...' for 1-2+ minutes due to sequential per-service and per-process shutdown waits",
+     "url": "https://github.com/LiberNT/LiberNT/issues/3573"
+    },
+    {
+     "title": "Updates, driver installs and restores can be cut off by Shut down / Restart: no inhibitor, and services get only 5 s to stop",
+     "url": "https://github.com/FreakySneaky787/Simple-OS/issues/249"
+    }
+   ]
+  },
+  {
+   "name": "Home Assistant",
+   "kinds": [
+    "API の廃止",
+    "サービス終了"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Server keeps accepting connections while Home Assistant is shutting down, which can leave a charger offline until its network link is reset",
+     "url": "https://github.com/lbbrhzn/ocpp/issues/2322"
+    },
+    {
+     "title": "[CI][Main + Beta] Home Assistant 2027.1 forward-compatibility and API deprecation checks",
+     "url": "https://github.com/elRadix/daikin_cycle_ml/issues/1540"
+    }
+   ]
+  },
+  {
+   "name": "Rolling",
+   "kinds": [
+    "サービス終了",
+    "移行先さがし"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "[Bug]: Rolling update marks a node as back online while it is still shutting down, then reboots the next one (quorum lost)",
+     "url": "https://github.com/adminsyspro/proxcenter-ui/issues/1642"
+    },
+    {
+     "title": "Rolling migration from 3.2.57 to 3.2.59 disrupts the distributed cluster",
+     "url": "https://github.com/orientechnologies/orientdb/issues/11092"
+    }
+   ]
+  },
+  {
+   "name": "POST",
+   "kinds": [
+    "API の廃止",
+    "サービス終了"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Clarify audio POST outcome on 503 shutting_down",
+     "url": "https://github.com/runboubou/boubou/issues/527"
+    },
+    {
+     "title": "[API/Worker] Wire apps/api POST /v1/packets to apps/worker-packet with auth, graceful shutdown, and template cache",
+     "url": "https://github.com/SynthReaper/Kenri/issues/266"
+    }
+   ]
+  },
+  {
+   "name": "KVM",
+   "kinds": [
+    "サービス終了",
+    "移行先さがし"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Hypervisor \"Shutdown\" suspends Owl OS instead of shutting it down (Proxmox times out, QEMU/KVM hangs)",
+     "url": "https://github.com/owlsecx/owl-os/issues/1"
+    },
+    {
+     "title": "Add geectl as an alternative to the osc/rbk/KVM backend",
+     "url": "https://github.com/ilmanzo/reproducible-builds-skill/issues/1"
+    }
+   ]
+  },
+  {
+   "name": "Starting",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "[Bug]: Mobile emulator tab shows \"Starting…\" and \"Shutting down…\" in English",
+     "url": "https://github.com/stablyai/orca/issues/83523"
+    },
+    {
+     "title": "Starting flummux while the old server is shutting down fails after 5 seconds",
+     "url": "https://github.com/flummux/flummux/issues/233"
+    }
+   ]
+  },
+  {
+   "name": "TASK",
+   "kinds": [
+    "サービス終了",
+    "移行先さがし"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "[TASK] Shut down network services with their owning worker",
+     "url": "https://github.com/nebulastream/nebulastream/issues/2635"
+    },
+    {
+     "title": "[TASK] Run migrations from one table and settle what queries/ owns",
+     "url": "https://github.com/danPoku/kaectx/issues/126"
+    }
+   ]
+  },
+  {
+   "name": "SIGINT",
+   "kinds": [
+    "API の廃止",
+    "サービス終了"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Telemetry server and mod registry only shut down gracefully on SIGINT: a service stop or docker stop kills them mid-request",
+     "url": "https://github.com/horizon-rust/horizon/issues/27996"
+    },
+    {
+     "title": "fix(cli,logging,api): fix default-sentinel flag override, cooperative SIGINT shutdown, RichHandler markup, and public exports",
+     "url": "https://github.com/DaviMGDev/docforge/issues/53"
+    }
+   ]
+  },
+  {
+   "name": "Updates",
+   "kinds": [
+    "API の廃止",
+    "サービス終了"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Updates, driver installs and restores can be cut off by Shut down / Restart: no inhibitor, and services get only 5 s to stop",
+     "url": "https://github.com/FreakySneaky787/Simple-OS/issues/249"
+    },
+    {
+     "title": "[BUG-334] (hosting-panel): API Shutdown Exceeds the Systemd Timeout During Release Updates (`hosting-panel`)",
+     "url": "https://github.com/lollinoo/hosting-panel/issues/649"
+    }
+   ]
+  },
+  {
+   "name": "Future",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "[Future] Lifecycle, maintenance and sunsetting guidance",
+     "url": "https://github.com/rozhukov/wg-globalcyberpolicy/issues/20"
+    },
+    {
+     "title": "[Future] Lifecycle, maintenance and sunsetting guidance for open source projects",
+     "url": "https://github.com/ossf/wg-globalcyberpolicy/issues/147"
+    }
+   ]
+  },
+  {
+   "name": "Dec",
+   "kinds": [
+    "API の廃止",
+    "サービス終了",
+    "買収に伴う変更"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Review toxicity moderation: Perspective API is sunsetting Dec 31, 2026 - pick a replacement, resolve alex",
+     "url": "https://github.com/weareinreach/InReach/issues/2208"
+    },
+    {
+     "title": "Review toxicity moderation: Perspective API is sunsetting Dec 31, 2026 - pick a replacement, resolve alex",
+     "url": "https://github.com/weareinreach/InReach/issues/2208"
+    },
+    {
+     "title": "[CI] Apple jobs are cancelled in the queue waiting for macOS arm64 runners ('not acquired by Runner of type hosted'; main red 3 times since Dec 21)",
+     "url": "https://github.com/ProjectFlora/SlimBridge/issues/271"
+    }
+   ]
+  },
+  {
+   "name": "Establish",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Establish API deprecation and compatibility policy",
+     "url": "https://github.com/Traqora/Traqora/issues/1399"
+    },
+    {
+     "title": "[x402] Establish API versioning and deprecation policy",
+     "url": "https://github.com/Teeeyanaa/CodeNomad/issues/381"
+    }
+   ]
+  },
+  {
+   "name": "Publish",
+   "kinds": [
+    "API の廃止",
+    "移行先さがし"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Publish API deprecation and sunset metadata",
+     "url": "https://github.com/bitruskespo-collab/Stellar-Dex-Chat/issues/466"
+    },
+    {
+     "title": "Publish API deprecation and sunset metadata",
+     "url": "https://github.com/bitruskespo-collab/Stellar-Dex-Chat/issues/466"
+    },
+    {
+     "title": "Publish verifiable provenance or a supported replacement for event-api 3.0.0",
+     "url": "https://github.com/LuckPerms/LuckPerms/issues/4357"
+    }
+   ]
+  },
+  {
+   "name": "Freeze",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Freeze the v1 public API and schemas with deprecation policy",
+     "url": "https://github.com/qu4nt/glider-x/issues/83"
+    },
+    {
+     "title": "Freeze the public API, with a deprecation policy",
+     "url": "https://github.com/DutraIRS/Rational-Web/issues/45"
+    }
+   ]
+  },
+  {
+   "name": "Introduce",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "[NSoC26] Introduce API versioning and deprecation policy for `/api/*` endpoints",
+     "url": "https://github.com/deepikagandla74/ai-campus-placement-agent/issues/2795"
+    },
+    {
+     "title": "Introduce shutdown and fast shutdown API",
+     "url": "https://github.com/eclipse-score/lifecycle/issues/1402"
+    }
+   ]
+  },
+  {
+   "name": "Define",
+   "kinds": [
+    "API の廃止",
+    "移行先さがし"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Define plugin API stability and deprecation policy",
+     "url": "https://github.com/BUGJI/beat_data_generator/issues/14"
+    },
+    {
+     "title": "Define the migration from TOON 3.3 to 4.4",
+     "url": "https://github.com/com-vitthalmirji/toon4s/issues/156"
+    }
+   ]
+  },
+  {
+   "name": "Public",
+   "kinds": [
+    "API の廃止",
+    "大幅な値上げ"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Public API v2 with a breaking change and a deprecation policy",
+     "url": "https://github.com/hunterlan/VetClinic/issues/80"
+    },
+    {
+     "title": "[New API] 码愿 WishToApp — Public Model Pricing",
+     "url": "https://github.com/BEKO2210/API_directory/issues/225"
+    }
+   ]
+  },
+  {
+   "name": "Negotiate",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Negotiate the API version with Accept-Version and surface Deprecation and Sunset headers",
+     "url": "https://github.com/Fluxora-Org/Fluxora-Frontend/issues/2259"
+    },
+    {
+     "title": "Negotiate API versions with sunset headers",
+     "url": "https://github.com/veridatum-labs/earnproof-backend/issues/479"
+    },
+    {
+     "title": "Negotiate the API version with Accept-Version and surface Deprecation and Sunset headers",
+     "url": "https://github.com/Fluxora-Org/Fluxora-Frontend/issues/2259"
+    }
+   ]
+  },
+  {
+   "name": "EPIC",
+   "kinds": [
+    "API の廃止",
+    "移行先さがし"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "[platform-sunsets] EPIC: Cover cloud SDK majors and platform API sunsets",
+     "url": "https://github.com/velella-sh/ebb/issues/2577"
+    },
+    {
+     "title": "EPIC: Migration from Landscaper",
+     "url": "https://github.com/open-component-model/ocm-project/issues/1489"
+    }
+   ]
+  },
+  {
+   "name": "Verify",
+   "kinds": [
+    "API の廃止",
+    "移行先さがし"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "[platform-sunsets-3] Verify cloud SDK and API sunsets from the packed package",
+     "url": "https://github.com/velella-sh/ebb/issues/2607"
+    },
+    {
+     "title": "CI: Verify a clean database migration path from an empty PostgreSQL database",
+     "url": "https://github.com/SoroTags/SoroTags/issues/308"
+    }
+   ]
+  },
+  {
+   "name": "Google Ads",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Google Ads capabilities call API v23, which sunsets February 2027",
+     "url": "https://github.com/pejmanjohn/chickpea/issues/1005"
+    },
+    {
+     "title": "Google Ads: move the API from v23 to v26 before v23's February 2027 sunset (C2)",
+     "url": "https://github.com/linuxfoundation/lfx-v2-campaign-service/issues/996"
+    }
+   ]
+  },
+  {
+   "name": "February",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Google Ads capabilities call API v23, which sunsets February 2027",
+     "url": "https://github.com/pejmanjohn/chickpea/issues/1005"
+    },
+    {
+     "title": "Google Ads: move the API from v23 to v26 before v23's February 2027 sunset (C2)",
+     "url": "https://github.com/linuxfoundation/lfx-v2-campaign-service/issues/996"
+    }
+   ]
+  },
+  {
+   "name": "Enforce",
+   "kinds": [
+    "API の廃止",
+    "大幅な値上げ"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Enforce the sunset of the deprecated `/api/wallet/contacts` alias",
+     "url": "https://github.com/zeekman/Cross-Border-Payment-App-for-Africa/issues/1644"
+    },
+    {
+     "title": "Enforce the relayer gas price ceiling after buffering and fee increases",
+     "url": "https://github.com/cryptuon/tesseract/issues/83"
+    }
+   ]
+  },
+  {
+   "name": "Two",
+   "kinds": [
+    "API の廃止",
+    "大幅な値上げ"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Two parallel scout-notes APIs exist; deprecate the legacy single-note routes with Deprecation/Sunset headers",
+     "url": "https://github.com/scout-off/scout-off-backend/issues/2074"
+    },
+    {
+     "title": "arXiv — Computational Finance (q-fin.CP): Two new papers on arXiv q-fin.CP: quantum option pricing and Bitcoin ML forecasting",
+     "url": "https://github.com/KatsuyaITO/indx-autoresearch-financeaiready/issues/3353"
+    }
+   ]
+  },
+  {
+   "name": "Jan",
+   "kinds": [
+    "API の廃止",
+    "大幅な値上げ"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Migrate the default OpenAI adapter before GPT-4o mini API shutdown on Jan 14",
+     "url": "https://github.com/memenow/persona-agent/issues/15"
+    },
+    {
+     "title": "Switch fleet Gemini model from 3.8 Flash to Gemini 4 Hydrogen before the Jan 1, 2027 price increase",
+     "url": "https://github.com/fullsend-ai/.fullsend/issues/237"
+    }
+   ]
+  },
+  {
+   "name": "OpenAI Assistants",
+   "kinds": [
+    "API の廃止",
+    "移行先さがし"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Lane 3: OpenAI Assistants API shutdown record",
+     "url": "https://github.com/PersiaF04/mend/issues/65"
+    },
+    {
+     "title": "docs: migrate from LangGraph, CrewAI or the OpenAI Assistants API",
+     "url": "https://github.com/tidert/tidert/issues/321"
+    }
+   ]
+  },
+  {
+   "name": "Bound",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "Bound telemetry API shutdown and force exit on a second Ctrl+C",
+     "url": "https://github.com/timfpark/fabrica/issues/959"
+    },
+    {
+     "title": "SW-318 — Bound API Service graceful-shutdown delay to the supported timer range",
+     "url": "https://github.com/DigiNodes/stellarforge-cli/issues/574"
+    }
+   ]
+  },
+  {
+   "name": "RPC",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "ate-env-api shutdown aborts in-flight RPCs: GracefulStop does not drain a ServeHTTP-mounted gRPC server",
+     "url": "https://github.com/gke-labs/env-rl/issues/250"
+    },
+    {
+     "title": "SCW coverage round 2: assignments (gRPC proxy, backup/restore, recipes, lock API, auth queries, shutdown, naming, mirror, health, downgrade) and assumed code",
+     "url": "https://github.com/mit-pdos/etcd-grove/issues/102"
+    }
+   ]
+  },
+  {
+   "name": "HTML",
+   "kinds": [
+    "API の廃止",
+    "移行先さがし"
+   ],
+   "distinct_repos": 2,
+   "examples": [
+    {
+     "title": "API: no graceful shutdown, and errors and unknown routes answer in HTML",
+     "url": "https://github.com/adrianniel/Pinnly/issues/33"
+    },
+    {
+     "title": "Add JSON and HTML report output as an alternative to Allure",
+     "url": "https://github.com/raviteja-doppalapudi/ai-test-case-generator/issues/23"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  {
+   "subject": "Content",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 13,
+   "examples": [
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/qbanito/boostify2026/issues/2",
+     "created": "2026-12-18"
+    },
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/magnetoid/Morpheus/issues/268",
+     "created": "2026-12-18"
+    },
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/uzzirulzz-cyber/playbeat-digital-live/issues/2",
+     "created": "2026-12-18"
+    },
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/thefuturexptc-commits/futurex/issues/3",
+     "created": "2026-12-18"
+    },
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/thekashmirweaver-design/hydrogen-the-kashmir-weaver/issues/1",
+     "created": "2026-12-18"
+    },
+    {
+     "title": "Content API for Shopping calls need to move to the Merchant API (Content API sunset)",
+     "url": "https://github.com/Gatcheni2025/Business-lift/issues/282",
+     "created": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "subject": "A memory saved while its project is being",
+   "kinds": [
+    "開発終了（OSS）"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "A memory saved while its project is being archived can miss the \"project removed\" flag",
+     "url": "https://github.com/snaglet-org/snaglet/issues/332",
+     "created": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "subject": "A project leaves Home once its sessions",
+   "kinds": [
+    "開発終了（OSS）"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "A project leaves Home once its sessions are archived and its directory is gone",
+     "url": "https://github.com/aakshintala/fiber/issues/6441",
+     "created": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "subject": "A text can be pasted into a Claude that",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "A text can be pasted into a Claude that is shutting down when it began to work just before the last text",
+     "url": "https://github.com/chrischeng-c4/rusterm/issues/326",
+     "created": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "subject": "AWX",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Real cluster: migrate from AWX 24.6.1 and older",
+     "url": "https://github.com/belfry-project/belfry-operator/issues/55",
+     "created": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "subject": "Access violation when",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Access violation when shutting down the Firebird event thread",
+     "url": "https://github.com/MWASoftware/ibx4lazarus/issues/27",
+     "created": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "subject": "Acrobat",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Add Firefox as an alternative to Acrobat (Reader)",
+     "url": "https://github.com/KenneyNL/Adobe-Alternatives/issues/285",
+     "created": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "subject": "Allure",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Add JSON and HTML report output as an alternative to Allure",
+     "url": "https://github.com/raviteja-doppalapudi/ai-test-case-generator/issues/23",
+     "created": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "subject": "Android Studio",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Complete changes for migration from Android Studio Empty Activity Template",
+     "url": "https://github.com/jkaczman/dustbunny/issues/9",
+     "created": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "subject": "As a developer i want to delete all",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "As a developer i want to delete all deprecated fields (deprecation date 31-12-26) from the Content api",
+     "url": "https://github.com/noi-techpark/opendatahub-content-api/issues/718",
+     "created": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "subject": "Axios",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Complete migration from Axios to native Nuxt ",
+     "url": "https://github.com/mudmykola/vue-my-portfolio/issues/262",
+     "created": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "subject": "Biome",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "feat(builtins): support ESLint and Prettier as an alternative to Biome",
+     "url": "https://github.com/pantheon-org/pantheon-scaffold/issues/880",
+     "created": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "subject": "Bluetooth",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Bluetooth - shutting down no longer waits on the Bluetooth server",
+     "url": "https://github.com/r5-operating-system/r5os/issues/5616",
+     "created": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "subject": "CEF",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Review migration from CEF 156 to 160",
+     "url": "https://github.com/xptea/q7m4v9/issues/1",
+     "created": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "subject": "Canva",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "New service: Picorn, Swiss alternative to Canva and Adobe Express",
+     "url": "https://github.com/switch-to-eu/switch-to.eu/issues/322",
+     "created": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "subject": "Cartesian Histogram",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "test(histogram): option migration from Cartesian Histogram mode back to core Histogram",
+     "url": "https://github.com/grafana/dataviz/issues/1004",
+     "created": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "subject": "Celery",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "List fastworker on AlternativeTo as an alternative to Celery",
+     "url": "https://github.com/neul-labs/fastworker/issues/37",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "ChatMemoryRepository",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Spring AI 2.1: ChatMemoryRepository API is deprecated for removal (no SessionRepository implementation), and OliviaDbVectorStore fails Spring AI's upsert contract tests",
+     "url": "https://github.com/OliviaDB/oliviadb/issues/411",
+     "created": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "subject": "Clang",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Add the open-source EDG frontend as an alternative to Clang",
+     "url": "https://github.com/ouankou/p3c/issues/15",
+     "created": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "subject": "Client duo_api_golang version 0.1.0",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Client duo_api_golang version 0.1.0 is deprecated and no longer supported",
+     "url": "https://github.com/turbot/steampipe-plugin-duo/issues/60",
+     "created": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "subject": "Cluely",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Add: Artёmio — Open-source alternative to Cluely and Otter.ai",
+     "url": "https://github.com/itsdestin/opensourceeverything/issues/12",
+     "created": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "subject": "CocoaPods",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Audit iOS dependencies and prepare for migration from CocoaPods to Swift Package Manager (SPM)",
+     "url": "https://github.com/zooniverse/mobile/issues/962",
+     "created": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "subject": "Continue",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Continue shutting down plugins when one plugin raises",
+     "url": "https://github.com/cryptuon/datamgmtnode/issues/69",
+     "created": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "subject": "Dafny",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Evaluate Rattle (anthropics/rattle) as a replacement for Dafny",
+     "url": "https://github.com/cairn-proofs/oscal-bindings-specs/issues/281",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "Deezer",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Deezer is shutting down their public API",
+     "url": "https://github.com/smokin-salmon/smoked-salmon/issues/1296",
+     "created": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "subject": "DisposableStack",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "drag:DRD-80 — drag ships a replacement for DisposableStack that current browsers may no longer need",
+     "url": "https://github.com/ausginer/material-x/issues/803",
+     "created": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "subject": "Drupal",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "chore(core): widen Symfony (^6.4||^7.0||^8.0) and Guzzle (^7.5||^8.0) constraints and plan cebe/php-openapi replacement for Drupal 10 and Laravel 13",
+     "url": "https://github.com/PHP-Arazzo/php-arazzo/issues/647",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "ESLint",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Upgrade to TypeScript 7 and migrate from ESLint to oxlint",
+     "url": "https://github.com/yo86-lab/portfolio/issues/55",
+     "created": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "subject": "Electron",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Idea: Evaluate Tauri as an alternative to Electron for desktop builds",
+     "url": "https://github.com/laurent512/opencalque/issues/113",
+     "created": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "subject": "Endpoint fails while Kennembed",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Endpoint fails while Kennembed is shutting down instead of waiting and starting a new one",
+     "url": "https://github.com/kenn-io/kit/issues/650",
+     "created": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "subject": "Enforce the sunset of",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Enforce the sunset of the deprecated `/api/wallet/contacts` alias",
+     "url": "https://github.com/zeekman/Cross-Border-Payment-App-for-Africa/issues/1644",
+     "created": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "subject": "Finish in-flight reports before",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Finish in-flight reports before shutting down",
+     "url": "https://github.com/voidrender/triage/issues/4",
+     "created": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "subject": "Flee",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Release 2.0.1 as a drop-in compatible replacement for Flee 2.0.0",
+     "url": "https://github.com/Liwoj/Flee/issues/131",
+     "created": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "subject": "FlexSearch",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "feat(search): migrate from FlexSearch to Hugo built-in search",
+     "url": "https://github.com/homelab-alpha/docs/issues/578",
+     "created": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "subject": "FluentAssertions",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Analyzer and code fix: migrate from FluentAssertions and Shouldly",
+     "url": "https://github.com/OlesMe/Catchy/issues/56",
+     "created": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "subject": "GHC",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Support for AIHC as an alternative to GHC",
+     "url": "https://github.com/iand675/thread-utils/issues/7",
+     "created": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "subject": "GitHub",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Grill: a local replacement for GitHub: issue tracking, reviews and gates instead of runners",
+     "url": "https://github.com/nadav-alon/side-projects-manager/issues/2636",
+     "created": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "subject": "Google CSE",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Optional Keenable web search provider, as an alternative to Google CSE",
+     "url": "https://github.com/FERAL-AI/FERAL-AI/issues/325",
+     "created": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "subject": "Google Drive",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "OneDrive Cloud sync as alternative to Google Drive",
+     "url": "https://github.com/mikavanoverveldt/chordc/issues/31",
+     "created": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "subject": "Google Maps",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Maps: OpenStreetMap-based alternative to Google Maps/Places (potential, not planned)",
+     "url": "https://github.com/coding-for-change/lebenshilfe/issues/460",
+     "created": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "subject": "Graphite",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "List stkd on AlternativeTo as an alternative to Graphite",
+     "url": "https://github.com/tokenshore/stkd/issues/30",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "Greptile",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "A potential alternative to Greptile",
+     "url": "https://github.com/nottelabs/notte/issues/1847",
+     "created": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "subject": "HDD potential issue when",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "HDD potential issue when shutting down PS5",
+     "url": "https://github.com/quer3q/kraken-mount/issues/176",
+     "created": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "subject": "HeishaMon",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Idea: support PanaProxy (ESPHome) as an alternative to HeishaMon",
+     "url": "https://github.com/Heronimonimo/HeishaOpt/issues/95",
+     "created": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "subject": "Homebrew",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "List stout on AlternativeTo as an alternative to Homebrew",
+     "url": "https://github.com/neul-labs/stout/issues/63",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "Hub",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Hub shutting down mid re-subscribe raises a blocking 'Something went wrong' modal on a Solution page (e2e: RollUpTheTotals, 1 of 118 flaky)",
+     "url": "https://github.com/Systemorph/MeshWeaver/issues/9319",
+     "created": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "subject": "HubSpot",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Add Gravity as an alternative to HubSpot",
+     "url": "https://github.com/Anil-matcha/awesome-open-source-saas-alternatives/issues/6",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "Icom 9700 not",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Icom 9700 not shutting down (powering off) upon Disconnect",
+     "url": "https://github.com/aethersdr/AetherSDR/issues/7876",
+     "created": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "subject": "IndexedDB",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Exercise the first sign-in migration from IndexedDB",
+     "url": "https://github.com/om3105/dsa-forge/issues/15",
+     "created": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "subject": "Ingress",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Add Gateway API support as alternative to Ingress",
+     "url": "https://github.com/rucio/helm-charts/issues/347",
+     "created": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "subject": "Inspect the locks",
+   "kinds": [
+    "買収に伴う変更"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Inspect the locks acquired by every modifying statement on PostgreSQL",
+     "url": "https://github.com/vladmihalcea/hypersistence-optimizer/issues/304",
+     "created": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "subject": "Is Orama Cloud",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Is Orama Cloud being discontinued? And what are the plans for OramaJS?",
+     "url": "https://github.com/oramasearch/oramacore/issues/358",
+     "created": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "subject": "Janssen",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Forma Migration Kit: migrate from Janssen, Keycloak and other identity providers",
+     "url": "https://github.com/kevintatou/forma/issues/65",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "Jarnsen",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Backup option missing – migration from Jarnsen's Repository to Wheemer's Repository",
+     "url": "https://github.com/Wheemer/ha-xsense/issues/102",
+     "created": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "subject": "Jersey",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Decisions: testing SJRWS as a replacement for Jersey",
+     "url": "https://github.com/eclipse-fennec/emf.services/issues/425",
+     "created": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "subject": "Jest",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "List rjest on AlternativeTo as an alternative to Jest",
+     "url": "https://github.com/neul-labs/rjest/issues/35",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "Kiln",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Portability: rehearse a complete migration away from Kiln without maintainer help",
+     "url": "https://github.com/The-Verscienta/kiln_cms/issues/3961",
+     "created": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "subject": "LM Studio",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Submit Clowd to OpenAlternative as an open-source alternative to LM Studio",
+     "url": "https://github.com/local-llm-net/clowd/issues/66",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "LangGraph",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "docs: migrate from LangGraph, CrewAI or the OpenAI Assistants API",
+     "url": "https://github.com/tidert/tidert/issues/321",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "Langfuse",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "List LMStore on AlternativeTo as an alternative to Langfuse",
+     "url": "https://github.com/goodput-dev/lmstore/issues/69",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "LiteLLM",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "List ultrallm on AlternativeTo as an alternative to LiteLLM",
+     "url": "https://github.com/goodput-dev/ultrallm/issues/103",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "MITNC",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "A soft-oppose alternative to MITNC",
+     "url": "https://github.com/the-shop/mitnc/issues/39",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "MTCNN",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Metrika Labs YuNet as an alternative to MTCNN",
+     "url": "https://github.com/deepfakes/faceswap/issues/1582",
+     "created": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "subject": "MinIO",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "[Task] Track the replacement for MinIO",
+     "url": "https://github.com/Nucleo-Estudantes-Informatica-ISEP/antirecurso-app/issues/10",
+     "created": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "subject": "Monte Carlo",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Explore minimax with alpha-beta pruning as alternative to Monte Carlo",
+     "url": "https://github.com/david-acm/hoss/issues/322",
+     "created": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "subject": "MySQL",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Qualify WotLK MySQL 8.4 LTS migration from MySQL 8.0",
+     "url": "https://github.com/RovxBot/homelab-infra/issues/2644",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "Ninja",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "List rninja on AlternativeTo as an alternative to Ninja",
+     "url": "https://github.com/neul-labs/rninja/issues/36",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "Node.js",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Evaluate a phased migration from Node.js and npm to Bun for PTO Calendar, CLI and MCP",
+     "url": "https://github.com/lhsalas/pto-calendar/issues/426",
+     "created": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "subject": "Not",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Not shutting down gracefully",
+     "url": "https://github.com/cjmurph/PmsService/issues/105",
+     "created": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "subject": "Not working after",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Not working after shutting down",
+     "url": "https://github.com/MyLuxy/overdrive/issues/205",
+     "created": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "subject": "Note linked to an",
+   "kinds": [
+    "開発終了（OSS）"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Note linked to an archived project: link is saved but hidden in the editor and cannot be removed",
+     "url": "https://github.com/gibic/project-tracker/issues/15",
+     "created": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "subject": "Ollama",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Add mullama to AlternativeTo as an alternative to Ollama",
+     "url": "https://github.com/local-llm-net/mullama/issues/89",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "OpenChoreo",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Provide tooling and support to migrate from OpenChoreo to OpenRiti",
+     "url": "https://github.com/openriti-platform/openriti/issues/5868",
+     "created": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "subject": "OpenJPEG",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Use PrimeJPEG as a drop in replacement for OpenJPEG",
+     "url": "https://github.com/uclouvain/openjpeg/issues/1708",
+     "created": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "subject": "PS5 14.23",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "PS5 14.23 shutting down when launching Overdrive or games",
+     "url": "https://github.com/BreadJS/elnino/issues/85",
+     "created": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "subject": "PTY",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Explore structured protocols as an alternative to PTY for workflow harness runs",
+     "url": "https://github.com/agency-project/Agency/issues/146",
+     "created": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "subject": "Perspective",
+   "kinds": [
+    "API の廃止",
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Review toxicity moderation: Perspective API is sunsetting Dec 31, 2026 - pick a replacement, resolve alex",
+     "url": "https://github.com/weareinreach/InReach/issues/2208",
+     "created": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "subject": "Pydantic AI",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Proposal: Evaluate pi-swarm as a replacement for Pydantic AI",
+     "url": "https://github.com/JoeHelbing/mam-bench/issues/123",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "QuantConnect",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Add QuantDinger as an alternative to QuantConnect",
+     "url": "https://github.com/Anil-matcha/awesome-open-source-saas-alternatives/issues/7",
+     "created": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "subject": "Quill",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Dev: Test TinyMCE as a replacement for Quill",
+     "url": "https://github.com/hackforla/tdm-calculator/issues/3832",
+     "created": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "subject": "Redreach",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Add Octosift as an alternative to Redreach",
+     "url": "https://github.com/Anil-matcha/awesome-open-source-saas-alternatives/issues/5",
+     "created": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "subject": "Release pending KernelRunner inputs when",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Release pending KernelRunner inputs when shutting down before BeginRun",
+     "url": "https://github.com/lmflow-ai/lmflow/issues/474",
+     "created": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "subject": "Render views",
+   "kinds": [
+    "買収に伴う変更"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Render views acquired by handle, not a fixed three",
+     "url": "https://github.com/shimakaze09/Engine/issues/1698",
+     "created": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "subject": "Reuse the database of a VM still",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Reuse the database of a VM still shutting down",
+     "url": "https://github.com/TerseAI/durable-actors/issues/763",
+     "created": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "subject": "SAM",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "support I2CP as an alternative to SAM for i2p",
+     "url": "https://github.com/arvidn/libtorrent/issues/9475",
+     "created": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "subject": "SGID Index Validation is using a",
+   "kinds": [
+    "API の廃止"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "SGID Index Validation is using a deprecated API",
+     "url": "https://github.com/agrc/gis.utah.gov/issues/3524",
+     "created": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "subject": "SIGUSR1 does not reach workers that",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "SIGUSR1 does not reach workers that are shutting down",
+     "url": "https://github.com/shinagawa-web/twinx/issues/2686",
+     "created": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "subject": "SQLite",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Postgres as an alternative to SQLite for the call log",
+     "url": "https://github.com/AnjalLLL/voxwire/issues/64",
+     "created": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "subject": "SWR",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Evaluate RTK Query as a replacement for SWR",
+     "url": "https://github.com/andrewck24/volleybro/issues/1332",
+     "created": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "subject": "Samsung",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Backup/migrate from Samsung to GrapheneOS",
+     "url": "https://github.com/the-geeky-couldron/stow/issues/1",
+     "created": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "subject": "Scrutor",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "P1 :: Ease migration from Scrutor with AOT-safe registration and decoration patterns",
+     "url": "https://github.com/elixneto/Servicefy/issues/25",
+     "created": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "subject": "Sendbird",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Add dotwire as an open-source alternative to Sendbird and Stream",
+     "url": "https://github.com/junaid33/opensource.builders/issues/629",
+     "created": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "subject": "Sonix",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Is this the replacement for Sonix flasher software that was deprecated in 2025?",
+     "url": "https://github.com/SonixQMK/SonixFlasherC/issues/22",
+     "created": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "subject": "Starting flummux while the old server",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Starting flummux while the old server is shutting down fails after 5 seconds",
+     "url": "https://github.com/flummux/flummux/issues/233",
+     "created": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "subject": "TOON",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Define the migration from TOON 3.3 to 4.4",
+     "url": "https://github.com/com-vitthalmirji/toon4s/issues/156",
+     "created": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "subject": "Tkinter",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Plan phased migration from Tkinter to PySide6",
+     "url": "https://github.com/GoobyFRS/Goobs-WiFi-Scanner/issues/26",
+     "created": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "subject": "TokenStorage",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Remove legacy SharedPreferences migration from TokenStorage after upgrade window",
+     "url": "https://github.com/cpp977/vote/issues/42",
+     "created": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "subject": "TradingView",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Add Kandle as an alternative to TradingView",
+     "url": "https://github.com/Anil-matcha/awesome-open-source-saas-alternatives/issues/4",
+     "created": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "subject": "TypeScript",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "A composed migration from TypeScript cannot lift or get",
+     "url": "https://github.com/panproto/panproto/issues/461",
+     "created": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "subject": "UNKNOWN",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "DIY T-Watch S3: missing board identifier and OTA migration from UNKNOWN",
+     "url": "https://github.com/Blockstream/Jade/issues/369",
+     "created": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "subject": "UV-K1",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "SDR-based direction-finding receiver option (alternative to UV-K1)",
+     "url": "https://github.com/maxpower47/elt-antenna/issues/9",
+     "created": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "subject": "Vercel",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Plan: migrate from Vercel to Cloudflare",
+     "url": "https://github.com/Raid-Hub/Web-App/issues/402",
+     "created": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "subject": "Wait for active config reloads before",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Wait for active config reloads before shutting down MCP",
+     "url": "https://github.com/bound-agents/bound/issues/848",
+     "created": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "subject": "WeTransfer",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Suggest Rixate Share (NL) as an alternative to WeTransfer",
+     "url": "https://github.com/switch-to-eu/switch-to.eu/issues/327",
+     "created": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "subject": "Wrong",
+   "kinds": [
+    "サービス終了"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "Wrong shutting down prediction in setback mode",
+     "url": "https://github.com/snazzybean/roommind/issues/692",
+     "created": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "subject": "Xvfb",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "spike(desktop): evaluate KasmVNC as a container-native, Ingress-friendly replacement for Xvfb + x11vnc + websockify",
+     "url": "https://github.com/imran31415/kube-coder/issues/1114",
+     "created": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "subject": "ZooKeeper",
+   "kinds": [
+    "移行先さがし"
+   ],
+   "distinct_repos": 1,
+   "examples": [
+    {
+     "title": "[Bug][meta] The migration from ZooKeeper to Oxia drops the secondary indexes and partition keys of the records",
+     "url": "https://github.com/apache/pulsar/issues/28970",
+     "created": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "count_selling": 87,
  "products": [
   {
@@ -16,10 +16,10 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 525,
-   "demo_views_14d": 150,
+   "views_14d": 604,
+   "demo_views_14d": 177,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 21,
+   "buy_clicks_14d": 25,
    "sales": {
     "orders": 13,
     "buyers": 11,
@@ -52,7 +52,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 4,
+   "views_14d": 5,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -612,8 +612,8 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 12,
-   "demo_views_14d": 3,
+   "views_14d": 13,
+   "demo_views_14d": 4,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
    "sales": {
@@ -683,7 +683,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": 1,
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -787,7 +787,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 6,
+   "views_14d": 7,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1587,6 +1587,42 @@
    ],
    "inventory": "そのまま販売可",
    "notes": ""
+  },
+  {
+   "slug": "marathon-juni",
+   "name": "マラソン大会・記録会の順位表（学年・男女別、同タイム、途中棄権）",
+   "price_jpy": 300,
+   "payment_link": null,
+   "status": "準備中",
+   "developed": "2026-12-27",
+   "published": null,
+   "channels": [],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1月",
+    "2月",
+    "11月",
+    "12月"
+   ],
+   "sets": [
+    "学校・教室",
+    "イベント運営"
+   ],
+   "inventory": "新商品（Ver.5.0）・品質審査済み・Stripe 再接続待ち",
+   "notes": "Ver.5.0。校内マラソン・持久走大会（1〜2月）・ロードレース・記録会。点数 50。kiroku-best（1人ずつの自己ベスト）と別：大会の日の部門別順位・同順位・棄権・入賞者・クラスごと。入賞者 CSV は shoujou に読み込める。12/27 準備中"
   },
   {
    "slug": "meibo-choufuku",
@@ -2568,6 +2604,43 @@
    "notes": ""
   },
   {
+   "slug": "soukai-teisoku",
+   "name": "総会の出欠・委任状・書面の集計と定足数の判定",
+   "price_jpy": 500,
+   "payment_link": null,
+   "status": "準備中",
+   "developed": "2026-12-27",
+   "published": null,
+   "channels": [],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "2月",
+    "3月",
+    "4月",
+    "5月",
+    "6月"
+   ],
+   "sets": [
+    "地域・団体",
+    "学校・教室・町内会・団体"
+   ],
+   "inventory": "新商品（Ver.5.0）・品質審査済み・Stripe 再接続待ち",
+   "notes": "Ver.5.0。町内会・自治会・マンション管理組合・PTA の総会（3〜6月）。点数 55。出欠と委任状の数え方・過半数と半数以上・議案ごとの必要な賛成数。既存（往復はがき・受付名簿・会計報告）と別の機能。12/27 Stripe の接続切れで Payment Link を作れず準備中"
+  },
+  {
    "slug": "taisen-hyou",
    "name": "総当たりの対戦表づくり",
    "price_jpy": 500,
@@ -2754,7 +2827,7 @@
    "views_14d": 0,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": 1,
    "sales": {
     "orders": 0,
     "buyers": 0,
