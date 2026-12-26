@@ -2,8 +2,8 @@
 
 ## 費用0円の見張り
 
-- 判定：**OK**（2026-12-26T02:22:49+00:00）
-- Apify：プラン FREE、今月の利用 $9.496743066666666e-09 / 上限 $5（0.0）
+- 判定：**OK**（2026-12-26T07:22:31+00:00）
+- Apify：プラン FREE、今月の利用 $7.62385809525878e-05 / 上限 $5（0.0）
 - GitHub：公開リポジトリ=True
 - 外部への支払い：0円
 
@@ -29,13 +29,13 @@
 
 | Actor | 30日利用者 | 30日実行 | 失敗率 |
 |---|---|---|---|
-| lukaskrivka/dedup-datasets-limited-permissions | 538 | 1370 | 0.604 |
-| humble-echidna/dataset-transform | 80 | 552 | 0.005 |
+| lukaskrivka/dedup-datasets-limited-permissions | 520 | 1370 | 0.604 |
+| humble-echidna/dataset-transform | 76 | 552 | 0.005 |
 | rl1987/jq-helper | 171 | 354 | 0.003 |
 | nerolabs/dataset-filter-transform | 21 | 198 | 0.01 |
-| saliga/dataset-merge-dedupe | 45 | 233 | 0.009 |
+| saliga/dataset-merge-dedupe | 43 | 233 | 0.009 |
 | tidydata/merge-dedupe-datasets | 72 | 831 | 0.007 |
-| marielise.dev/image-converter | 145 | 1880 | 0.074 |
-| gazidev/base64-file-converter | 132 | 622 | 0.006 |
+| marielise.dev/image-converter | 138 | 1880 | 0.074 |
+| gazidev/base64-file-converter | 134 | 622 | 0.006 |
 | memo23/pdf-text-extractor | 116 | 4242 | 0.001 |
-| automation-lab/pdf-text-extractor | 180 | 1977 | 0.009 |
+| automation-lab/pdf-text-extractor | 183 | 2033 | 0.008 |
