@@ -1,9 +1,9 @@
-# AgentMint Factory ダッシュボード（2026-12-26）
+# AgentMint Factory ダッシュボード（2026-12-27）
 
 ## 費用0円の見張り
 
-- 判定：**OK**（2026-12-26T07:22:31+00:00）
-- Apify：プラン FREE、今月の利用 $7.62385809525878e-05 / 上限 $5（0.0）
+- 判定：**OK**（2026-12-27T01:34:04+00:00）
+- Apify：プラン FREE、今月の利用 $0.0001626756293418545 / 上限 $5（0.0）
 - GitHub：公開リポジトリ=True
 - 外部への支払い：0円
 
@@ -13,7 +13,7 @@
 
 | 商品 | 状態 | 外部の利用者（30日） | 外部の実行（30日） | 自分の実行（30日） | 失敗率 | 有料利用者 | 売上 USD | 手数料 USD | 計算費 USD | 純利益 USD | 自分の試験費 USD（無料枠） |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| preponderant_swift/dataset-merge-dedup | 公開 2026-11-27 8:14 JST（Pay per event $0.20/1,000件、本人確認は審査中） | 0 | 0 | 10 |  | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 0 |
+| preponderant_swift/dataset-merge-dedup | 公開 2026-11-27 8:14 JST（Pay per event $0.20/1,000件、本人確認は審査中） | 0 | 0 | 6 |  | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 0 |
 | preponderant_swift/image-convert-compress | private・開発停止中（2026-11-27 オーナー方針） | 0 | 0 | 0 |  | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 0 |
 | preponderant_swift/pdf-text-extract | private・開発停止中（2026-11-27 オーナー方針） | 0 | 0 | 0 |  | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 0 |
 
@@ -29,13 +29,13 @@
 
 | Actor | 30日利用者 | 30日実行 | 失敗率 |
 |---|---|---|---|
-| lukaskrivka/dedup-datasets-limited-permissions | 520 | 1370 | 0.604 |
-| humble-echidna/dataset-transform | 76 | 552 | 0.005 |
-| rl1987/jq-helper | 171 | 354 | 0.003 |
-| nerolabs/dataset-filter-transform | 21 | 198 | 0.01 |
-| saliga/dataset-merge-dedupe | 43 | 233 | 0.009 |
-| tidydata/merge-dedupe-datasets | 72 | 831 | 0.007 |
-| marielise.dev/image-converter | 138 | 1880 | 0.074 |
-| gazidev/base64-file-converter | 134 | 622 | 0.006 |
-| memo23/pdf-text-extractor | 116 | 4242 | 0.001 |
-| automation-lab/pdf-text-extractor | 183 | 2033 | 0.008 |
+| lukaskrivka/dedup-datasets-limited-permissions | 520 | 1377 | 0.604 |
+| humble-echidna/dataset-transform | 76 | 564 | 0.005 |
+| rl1987/jq-helper | 171 | 353 | 0.003 |
+| nerolabs/dataset-filter-transform | 21 | 175 | 0.0 |
+| saliga/dataset-merge-dedupe | 43 | 240 | 0.008 |
+| tidydata/merge-dedupe-datasets | 70 | 568 | 0.011 |
+| marielise.dev/image-converter | 138 | 1922 | 0.074 |
+| gazidev/base64-file-converter | 134 | 643 | 0.006 |
+| memo23/pdf-text-extractor | 113 | 4215 | 0.001 |
+| automation-lab/pdf-text-extractor | 182 | 2047 | 0.008 |
