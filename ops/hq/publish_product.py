@@ -47,6 +47,7 @@ def publish(slug, plink, url, amount, blurb):
         add = "".join(f"  <url><loc>https://genhayl-shop.pages.dev/{slug}/{f}</loc><lastmod>{today}</lastmod></url>\n" for f in ["", "demo.html"])
         x = x.replace("</urlset>", add + "</urlset>"); sm.write_text(x, encoding="utf-8")
     subprocess.run([sys.executable, str(ROOT / "ventures/_shop_paid/embed.py")], check=True)
+    subprocess.run([sys.executable, str(ROOT / "ventures/_marketing/add_jsonld.py")], check=True)   # 準備中は載せないので、公開の時に構造化データと llms.txt に足す
     pj = ROOT / "ops/hq/products.json"; d = json.loads(pj.read_text(encoding="utf-8"))
     for it in d["products"]:
         if it["slug"] == slug: it.update({"status": "販売中", "published": today, "price_jpy": amount, "channels": sorted(set(it.get("channels", []) + ["自社ストア"]))})

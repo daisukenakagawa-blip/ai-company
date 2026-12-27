@@ -75,13 +75,20 @@
     if (!last) return;
     var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([G.csv(last.R)], { type: "text/csv" })); a.download = "コンペの成績.csv"; a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
   }
+  // 2026-12-28：賞の一覧（賞状用）。賞状・修了証の名前入れ一括印刷 の「ゴルフコンペの入賞」に読み込める
+  function prizeCsv() {
+    if (!last) return; function q(v) { v = String(v == null ? "" : v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+    var L = ["名前,賞,ネット,グロス"], W = { "ブービー": "ブービー賞", "ブービーメーカー": "ブービーメーカー賞", "ベスグロ": "ベストグロス賞" };
+    last.R.list.forEach(function (x) { x.awards.forEach(function (a) { L.push([x.name, W[a] || a.replace(/^(\d+)位（飛び賞）$/, "飛び賞"), f1(x.net), x.gross].map(q).join(",")); }); });
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["\ufeff" + L.join("\r\n") + "\r\n"], { type: "text/csv" })); a.download = "賞の一覧.csv"; a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+  }
   function modeUi() { var lot = $("hidMode").value === "lot"; $("lotBox").style.display = lot ? "" : "none"; $("numBox").style.display = lot ? "none" : ""; }
   document.addEventListener("DOMContentLoaded", function () {
     $("pars").value = G.DEFAULT_PARS;
     st.load(); modeUi();
     C.readFile("file", "table", function () { if (done) run("auto"); });
     $("sampleBtn").onclick = function () { $("table").value = SAMPLE; $("pars").value = G.DEFAULT_PARS; $("method").value = "shin"; $("hidMode").value = "lot"; $("seed").value = "2027"; $("title").value = ""; modeUi(); run(); $("result").scrollIntoView({ behavior: "smooth" }); };
-    $("runBtn").onclick = function () { run(); }; $("printBtn").onclick = function () { C.print(); }; $("csvBtn").onclick = download;
+    $("runBtn").onclick = function () { run(); }; $("printBtn").onclick = function () { C.print(); }; $("csvBtn").onclick = download; $("prizeBtn").onclick = prizeCsv;
     $("hidMode").onchange = function () { modeUi(); if (done) run("auto"); };
     $("redraw").onclick = function () { $("seed").value = ""; run(); };
     ["method", "pars", "cap", "floor0", "max", "tie", "tobi", "table", "title", "seed", "hidden"].forEach(function (i) { $(i).addEventListener("change", function () { if (done) run("auto"); }); });

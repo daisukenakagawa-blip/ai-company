@@ -47,3 +47,4 @@
 | 2026-12-18 | Gap Engine 上位（Bluetooth 2・ほかは1リポジトリ） | 誤検出と個別の要望 | 新しい機会なし | `workspace/market-gaps/signals-2026-12-18.md` |
 | 2026-12-19 | Gap Engine 上位（Google の Content API for Shopping → Merchant API 13リポジトリ・ほかは2以下） | 既知の移行（Google の公式発表済み）の残り作業。当社の店の顧客（事務・行事の世話役）と無関係 | 新しい機会なし | `workspace/market-gaps/signals-2026-12-19.md` |
 | 2026-12-26 | Gap Engine 上位（Content API for Shopping → Merchant API 13・Bluetooth 2・SQLite 2・Deezer の公開 API の終了 1） | 既知の移行の残り作業と個別の要望。Deezer は1リポジトリだけで、当社の顧客（事務・行事の世話役）と無関係 | 新しい機会なし。scan.py の「終わらない」は不具合ではなく、検索35回×7秒の待ち（約5分）が 110 秒の打ち切りより長かったため。今日は 500 秒で完走（1,170件） | `workspace/market-gaps/signals-2026-12-26.md` |
+| 2026-12-28 | Gap Engine 上位（Content API for Shopping → Merchant API 12・Find／PS5／Access／Dock／ZooKeeper は2〜3リポジトリ・Deezer の公開 API の終了 1） | 既知の移行の残り作業・誤検出（「shutting down」の文脈違い）と個別の要望 | 新しい機会なし | `workspace/market-gaps/signals-2026-12-28.md`。当社の顧客（事務・行事の世話役）と無関係 |

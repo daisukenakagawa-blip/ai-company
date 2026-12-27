@@ -1,6 +1,6 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "count_selling": 87,
  "products": [
   {
@@ -16,10 +16,10 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 604,
-   "demo_views_14d": 177,
+   "views_14d": 723,
+   "demo_views_14d": 216,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 25,
+   "buy_clicks_14d": 29,
    "sales": {
     "orders": 13,
     "buyers": 11,
@@ -145,6 +145,39 @@
    "notes": "Ver.5.0 試作（44点、作る費用がほぼ無いため実証）。新年会・歓送迎会・授業の言葉ビンゴ。数字だけの無料のものが多く、言葉の一覧で人数分の違う並び・2/4面・読み上げ表で差をつける。判断 2027-04-30"
   },
   {
+   "slug": "bowling-compe",
+   "name": "ボウリング大会の成績表（ハンデ・女性ハンデ・ハイゲーム・ブービー・チーム順位）",
+   "price_jpy": 300,
+   "payment_link": null,
+   "status": "準備中",
+   "developed": "2026-12-28",
+   "published": null,
+   "channels": [],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1月",
+    "12月"
+   ],
+   "sets": [
+    "イベント運営"
+   ],
+   "inventory": "新商品（Ver.5.0）・品質審査済み・Stripe 再接続待ち",
+   "notes": "Ver.5.0。新年会・社内レクのボウリング大会。点数 46。golf-compe と計算が別。賞の一覧は賞状（shoujou）に読み込める"
+  },
+  {
    "slug": "buhin-keisan",
    "name": "部品表の必要数と作れる数",
    "price_jpy": 500,
@@ -213,6 +246,40 @@
    ],
    "inventory": "",
    "notes": "Ver.5.0 試作（45点）。部活の新年度・体育祭のクラスT の先回り。判断 2027-05-31"
+  },
+  {
+   "slug": "chusen-kai",
+   "name": "抽選会の進行と当選者の一覧（新年会・忘年会・送別会・お楽しみ会）",
+   "price_jpy": 300,
+   "payment_link": null,
+   "status": "準備中",
+   "developed": "2026-12-28",
+   "published": null,
+   "channels": [],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1月",
+    "3月",
+    "12月"
+   ],
+   "sets": [
+    "イベント運営"
+   ],
+   "inventory": "新商品（Ver.5.0）・品質審査済み・Stripe 再接続待ち",
+   "notes": "Ver.5.0。新年会・忘年会・送別会・子ども会の抽選会。点数 52。bingo-card・renban-ticket と別機能（名簿と景品から当選者を決め、会場の画面で発表・不在の引き直し・受け渡しの表）"
   },
   {
    "slug": "code-kensa",

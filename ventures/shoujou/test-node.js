@@ -17,4 +17,7 @@ eq("1枚分（縦書き・漢数字）", [sh.head, sh.body, sh.date, sh.giver], 
 const sh2 = S.sheet({ 氏名: "A" }, { title: "賞状", head: "{種目}", body: "第3回", vertical: false, kanji: true, date: "2026年" }, []);
 eq("横書きは数字のまま・空の頭書は省く", [sh2.head, sh2.body, sh2.date], [[], "第3回", "2026年"]);
 eq("用紙", [S.sheetSize("A4", true), S.sheetSize("B5", false)], [{ w: 297, h: 210 }, { w: 182, h: 257 }]);
+const rb = S.parseRoster("名前,賞,チーム,成績\n例 三郎,優勝,B,620（1位）\n例 夏子,ハイゲーム 女性の部,C,151");
+const pb = S.PRESETS["ボウリング大会の入賞"], shb = S.sheet(rb.rows[1], Object.assign({ date: "令和9年1月16日", giver: "", vertical: true, kanji: true }, pb), []);
+eq("ボウリング大会の賞の一覧 CSV を読む", [rb.rows.length, shb.head, shb.name || rb.rows[1]["氏名"]], [2, ["ハイゲーム 女性の部"], "例 夏子"]);
 console.log(pass + " PASS / " + fail + " FAIL"); if (fail) process.exit(1);

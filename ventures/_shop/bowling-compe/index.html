@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--NOINDEX--><meta name="robots" content="noindex">
+<title>ボウリング大会の成績表｜ゲームごとのスコアから、ハンデ込みの順位、ハイゲーム・ハイシリーズ・ブービー・飛び賞、チームの順位を A4 に｜GENHAYL</title>
+<meta name="description" content="新年会・忘年会・社内レクリエーション・町内会・PTA のボウリング大会の集計に。名前と1G・2G・3G のスコアの表から、アベレージから計算するハンデ・表のハンデ・女性ハンデを足した順位、同点の扱い、ハイゲーム・ハイシリーズ（男女別も）・ブービー・飛び賞、チームの順位を A4 の成績表に。300円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+</head>
+<body>
+<main>
+<h1>ボウリング大会の成績表（ハンデ・女性ハンデ・ハイゲーム・ブービー・チーム順位）</h1>
+<p>新年会・忘年会・社内レクリエーション・町内会・PTA・サークルの<b>ボウリング大会の成績表</b>を作るツールです。名前と1G・2G・3G のスコアの表を貼ると、<b>アベレージから計算するハンデ</b>（または表のハンデ）と<b>女性ハンデ</b>を足した<b>順位</b>を出し、<b>同じ合計</b>の扱いを選べます。<b>優勝〜3位・ブービー・飛び賞</b>、<b>ハイゲーム・ハイシリーズ</b>（男女別も）、<b>チームの順位</b>まで A4 にまとめ、賞の一覧は賞状に読み込める CSV でも保存できます。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">300円（税込・買い切り）</div>
+<p><!--BUY--><span class="note" style="display:inline-block;margin:4px 8px 4px 0">販売の準備中です（お試し版は使えます）</span><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、集計できるのは12人まで、紙の上に「お試し版」の文字が入ります。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=bowling-compe">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="ボウリング大会の成績表の例。ゲームごとのスコア・ハンデ・合計・アベレージ・賞、入賞者に色" width="640" loading="lazy"></p>
+<p><img src="screenshot-prize.png" alt="賞の一覧とチームの順位の表の例" width="640" loading="lazy"></p>
+<p class="note">見本のデータで作った例です。名前・品名・金額は説明のための架空のものです。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>新年会・忘年会のボウリング大会の幹事で、スコアの紙を集めて Excel で合計と順位を出すのに毎回手間がかかる</li>
+<li>上手な人と初めての人の差を、アベレージからのハンデや女性ハンデでならしたい</li>
+<li>ブービー賞・飛び賞・ハイゲームを、同点のときも含めて間違えずに決めたい</li>
+<li>部署・テーブル対抗のチームの順位も出したい、入賞者に賞状を出したい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li>表（Excel からの貼り付け・CSV）の見出しから、名前・性別・チーム・アベレージ・ハンデ・1G〜の列を自動で見分けます（ゲームの数は自由）</li>
+<li>ハンデ：（基準点 − アベレージ）× 割合（上限も）／表の「ハンデ」の列／なし。女性ハンデ（1ゲームに足す点）も選べます</li>
+<li>合計＝スコアの計＋ハンデ×投げたゲーム数。同じ合計はハンデの少ない人→ハイゲームの高い人を上にするか、同じ順位に</li>
+<li>欠席の人は外し、ゲームの途中までの人は順位の下に「途中」として並べます。0〜300 でないスコアは知らせます</li>
+<li>賞：優勝〜何位まで・飛び賞（順位を指定）・ブービー賞・ブービーメーカー賞（最下位が同点でも正しく）・ハイゲーム・ハイシリーズ（男女別も）</li>
+<li>チームの順位（メンバーの合計か、1人あたりの平均）</li>
+<li>成績表・賞の一覧・チームの順位を A4 に印刷、成績表と賞の一覧（賞状用）を CSV で保存</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>1フレームずつのスコア（ストライク・スペアの点数の計算）はしません。ゲームの合計点の表を読みます</li>
+<li>ボウリング場のスコアの機械・アプリとの連動はしません</li>
+<li>公式の大会（協会の規則）のハンデの計算・平均の認定には対応しません</li>
+<li>年齢による年代別のハンデは自動では付けません（表の「ハンデ」の列に入れれば使えます）</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>Excel で SUM と RANK を使うのとどう違いますか？</th><td>Excel でもできますが、ハンデの計算式、女性ハンデ、欠席・途中までの人、同点の決め方、ブービー（最下位が同点のとき）、ハイゲームの男女別、チームの合計を毎回組み立てる必要があります。このツールはスコアの表を貼るだけで、成績表と賞の一覧まで作ります。</td></tr>
+<tr><th>ハンデの計算はどうなっていますか？</th><td>「アベレージから計算する」なら（基準点 − アベレージ）× 割合 を1ゲームあたりのハンデにします（小数は切り捨て、マイナスは0、上限を決められます）。例：基準点 200・80%・アベレージ 150 なら 40 点。3ゲームなら合計に 120 点を足します。</td></tr>
+<tr><th>アベレージが分からない人は？</th><td>アベレージの列が空の人はハンデ 0 になります（画面で知らせます）。前回の大会のアベレージや自己申告の数を入れるか、表の「ハンデ」の列に幹事が決めた数を入れて「表のハンデの列を使う」にしてください。</td></tr>
+<tr><th>賞状も作れますか？</th><td>「賞の一覧を CSV で保存」したファイルを、当店の 賞状・修了証の名前入れ一括印刷 に読み込むと、名前と賞を入れた賞状を一度に印刷できます（賞状は別の商品です）。</td></tr>
+<tr><th>入力した内容はどこかに送られますか？</th><td>送られません。作成・印刷は、すべてお使いのブラウザの中で行います。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（印刷はパソコンをおすすめします）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">ゴルフは <a href="../golf-compe/">ゴルフコンペの成績表</a>、景品の抽選は <a href="../chusen-kai/">抽選会の進行と当選者の一覧</a>、賞状は <a href="../shoujou/">賞状・修了証の名前入れ一括印刷</a>、会費は <a href="../warikan-keisha/">傾斜つき割り勘と集金表</a> にあります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>

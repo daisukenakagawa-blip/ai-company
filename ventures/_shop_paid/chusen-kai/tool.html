@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>抽選会の進行と当選者の一覧（新年会・忘年会・送別会・お楽しみ会）</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+.pg{position:absolute;inset:0;padding:12mm 12mm;font-size:3.5mm;line-height:1.4}
+.hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:.5mm solid #111;padding-bottom:1.5mm;margin-bottom:3mm}.hd b{font-size:6mm}.hd span{font-size:3.6mm;color:#444}
+table.lt{width:100%;border-collapse:collapse;font-size:3.6mm;table-layout:fixed}table.lt th,table.lt td{border:.2mm solid #bbb;padding:1.6mm 1.5mm;text-align:left;vertical-align:top;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}table.lt th{background:#f1f1f1;white-space:normal}
+table.wt th:nth-child(1){width:10mm}table.wt th:nth-child(3){width:15mm}table.wt th:last-child{width:12mm}table.wt.og th:nth-child(4){width:42mm}table.wt.og th:nth-child(5){width:30mm}table.wt:not(.og) th:nth-child(4){width:60mm}
+table.wt tr.em td{color:#999}td.bx{font-size:4.5mm}
+table.ab th:nth-child(2){width:15mm}
+td.c{text-align:center!important}.sm{font-size:2.9mm;color:#444}
+.ck{border:.3mm solid #999;border-radius:1.5mm;padding:2mm 3mm;margin-bottom:3mm;font-size:3.4mm}
+.wm{position:absolute;left:0;right:0;top:40%;text-align:center;color:rgba(200,16,46,.22);font-size:24mm;font-weight:700;transform:rotate(-24deg);pointer-events:none}
+#stage{position:fixed;inset:0;z-index:50;display:none;flex-direction:column;align-items:center;justify-content:center;gap:2vh;background:#0f2a3d;color:#fff;text-align:center;padding:24px}
+#stPrize{font-size:clamp(22px,5vw,56px);font-weight:700;color:#fde68a;max-width:95vw;overflow-wrap:anywhere}
+#stName{font-size:clamp(40px,11vw,140px);font-weight:800;line-height:1.15;max-width:95vw;overflow-wrap:anywhere;min-height:1.2em}
+#stSub{font-size:clamp(16px,3vw,32px);color:#cbd5e1;min-height:1.3em}#stNext{font-size:clamp(14px,2.2vw,22px);color:#94a3b8}
+#stage .bt{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:2vh}#stage button{font-size:clamp(16px,2.4vw,24px);padding:12px 24px}#stage button:disabled{opacity:.4;cursor:default}
+#stage button.sub{background:transparent;color:#fff;border:1px solid #94a3b8}#stage .note{color:#94a3b8}
+</style>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>抽選会の進行と当選者の一覧（新年会・忘年会・送別会・お楽しみ会）</h1>
+<p class="lead">参加者の名簿と景品の一覧から、<b>重ならないくじ</b>で当選者を決め、<b>会場の画面で1つずつ発表</b>し、<b>当選者の一覧</b>を A4 にします。入力はこのブラウザの中だけで処理し、送信しません。</p>
+
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 参加者の名簿</h2>
+<p class="note">1行に1人。見出しの行に「名前」と、あれば「番号」（受付番号・名札の番号）「所属」（部署・クラス・テーブル）「出欠」（欠席・× の人は外します）「備考」（幹事・対象外 の人は外します）。名前だけを1列に並べても使えます。Excel から貼り付けるか、CSV を読み込みます。</p>
+<textarea id="table" rows="7" placeholder="番号,名前,部署,出欠,備考&#10;1,山田,営業部,出席,&#10;2,佐藤,総務部,欠席,&#10;3,鈴木,総務部,出席,幹事"></textarea>
+<div class="row"><label class="mf"><span>ファイル（CSV・テキスト）から</span><input type="file" id="file" accept=".csv,.txt,.tsv,text/csv,text/plain"></label></div>
+<h2>2. 景品の一覧</h2>
+<p class="note">1行に1つ、「景品の名前,数」（数を書かなければ1つ）。上の行ほど良い賞にすると、下の行の景品から引いて、最後に1行目の特賞を発表します。</p>
+<textarea id="prizes" rows="5" placeholder="特賞 温泉の宿泊券,1&#10;1等 体重計,1&#10;2等 図書カード,3&#10;お楽しみ賞 お菓子,10"></textarea>
+<h2>3. 引き方</h2>
+<div class="row"><label class="mf"><span>発表の順</span><select id="order"><option value="up">下の行の景品から（最後に特賞）</option><option value="down">上の行の景品から</option></select></label></div>
+<div class="row"><label><input type="checkbox" id="once" checked> 1人1回まで（当たった人は次から外す）</label><label><input type="checkbox" id="showOrg" checked> 会場の画面に番号・所属も出す</label><label><input type="checkbox" id="spin" checked> 名前が切り替わる演出（約1秒）</label></div>
+<div class="row"><label class="mf"><span>題名（空欄なら「抽選会」）</span><input id="title" style="width:18em" placeholder="例）2027年 新年会 お楽しみ抽選会"></label></div>
+<p class="note">くじはこのブラウザの中の暗号用の乱数（crypto.getRandomValues）で引き、だれが当たりやすいということはありません。引き方の設定はこのブラウザに、引いた途中の結果はこのタブを閉じるまで保存します（ページを読み込み直しても続きから。名簿・景品は保存しません）。</p>
+<div id="stage" role="dialog" aria-label="会場の画面"><div id="stPrize"></div><div id="stName"></div><div id="stSub"></div><div id="stNext"></div>
+<div class="bt"><button id="stGo">引く</button><button id="stRe" class="sub">不在のため引き直す</button><button id="stClose" class="sub">一覧に戻る</button></div>
+<p class="note">スペース・Enter キーで「引く」、Esc キーで一覧に戻ります。プロジェクター・テレビにつないで、ブラウザを全画面（F11）にすると見やすくなります。</p></div>
+<p><button id="runBtn" class="big">抽選の準備をする</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="stageBtn" class="big">会場の画面で1つずつ発表する</button><button id="allBtn" class="sub">残りをまとめて全部引く</button><button id="resetBtn" class="sub">最初からやり直す</button></div>
+<div class="row noprint"><button id="printBtn">一覧を印刷する</button><button id="csvBtn" class="sub">当選者を CSV で保存</button><span class="note" id="count"></span></div>
+<p class="note noprint">印刷の設定は「用紙 A4・縦」「倍率 100%（実際のサイズ）」「余白 なし」。引く前に印刷すると、景品の順と空欄の受け渡しの表になります。引いた後なら当選者の一覧（受取の□つき）と、不在で引き直した人の表です。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=0;</script>
+<script src="common.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

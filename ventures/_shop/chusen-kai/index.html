@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--NOINDEX--><meta name="robots" content="noindex">
+<title>抽選会の進行と当選者の一覧｜名簿と景品の一覧から、重ならないくじ、会場の画面で1つずつ発表、不在の人の引き直し、受け渡しの表を A4 に｜GENHAYL</title>
+<meta name="description" content="新年会・忘年会・送別会・社内イベント・子ども会のお楽しみ抽選会に。参加者の名簿と景品の一覧を貼るだけで、欠席・幹事を外し、同じ人が2回当たらないように、下の賞から特賞の順に1つずつ会場の画面に大きく発表。不在の人は引き直し、当選者の一覧と受け渡しの表を A4 で。300円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+</head>
+<body>
+<main>
+<h1>抽選会の進行と当選者の一覧（新年会・忘年会・送別会・お楽しみ会）</h1>
+<p>新年会・忘年会・送別会・社内イベント・子ども会・町内会のお楽しみ会の<b>抽選会</b>を進めるツールです。参加者の名簿と景品の一覧を貼ると、<b>欠席の人・幹事</b>を外し、<b>同じ人が2回当たらない</b>ように、<b>下の賞から特賞の順</b>に1つずつ引きます。プロジェクター・テレビに映す<b>会場の画面</b>に景品と当選者の名前を大きく出し、その場にいない人は<b>引き直し</b>ます。終わったら（または始める前に）<b>当選者の一覧と受け渡しの表</b>を A4 に印刷し、CSV でも保存できます。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">300円（税込・買い切り）</div>
+<p><!--BUY--><span class="note" style="display:inline-block;margin:4px 8px 4px 0">販売の準備中です（お試し版は使えます）</span><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、抽選の対象は名簿の最初の15人まで、紙の上に「お試し版」の文字が入ります。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=chusen-kai">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="新年会の抽選会の当選者の一覧の例。景品ごとに番号・当選者・部署と受取の□" width="640" loading="lazy"></p>
+<p><img src="screenshot-stage.png" alt="会場の画面の例。景品の名前と当選者の名前を大きく表示し、「引く」「不在のため引き直す」のボタン" width="640" loading="lazy"></p>
+<p class="note">見本のデータで作った例です。名前・品名・金額は説明のための架空のものです。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>新年会・忘年会のビンゴの代わりに、受付番号の名簿から景品の当選者を決めたい</li>
+<li>くじ引きの箱と紙を用意する時間がない、同じ人が何度も当たらないようにしたい</li>
+<li>当たった人がトイレや席を外していて、引き直しを公平にしたい</li>
+<li>幹事・司会者は抽選から外したい、だれに何が当たったかを後で景品の受け渡しに使いたい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li>名簿（Excel からの貼り付け・CSV）の見出しから、名前・番号・所属・出欠・備考の列を自動で見分けます。名前だけの1列でも使えます</li>
+<li>出欠が「欠席」「×」の人、備考が「幹事」「対象外」「スタッフ」の人を抽選から外し、外した人を画面に表示します</li>
+<li>景品は「景品の名前,数」を1行に1つ。下の行の景品から引いて最後に特賞（または上から）</li>
+<li>1人1回まで（当たった人は次から外す）か、同じ人が何回でも当たるかを選べます</li>
+<li>会場の画面：景品の名前・当選者の名前（と番号・所属）を大きく表示。スペースキーで次を引き、不在の人はボタン1つで同じ景品を引き直し（その人はその後の対象から外します）</li>
+<li>途中で止めて「残りをまとめて全部引く」、ページを読み込み直しても同じタブなら続きから</li>
+<li>当選者の一覧（受取の□つき）・不在で引き直した人の表を A4 に印刷、CSV で保存。同じ名前・番号の重複を知らせます</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>ビンゴカードやくじの券の印刷はしません（当店の ビンゴカードの印刷・連番つき抽選券の印刷 をお使いください）</li>
+<li>当日の受付・出欠の入力の画面はありません（名簿の「出欠」の列を直してから読み込んでください）</li>
+<li>お金を賭ける、参加費の多い人ほど当たりやすくする、などの使い方には対応しません</li>
+<li>会場の画面のための音楽・効果音は出しません</li>
+<li>インターネットでの配信・参加者のスマホとの連動はしません</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>Excel の RAND 関数でくじを作るのとどう違いますか？</th><td>Excel でも乱数で並べ替えはできますが、欠席・幹事の除外、1人1回まで、景品の数ごとの割り当て、不在の人の引き直し、会場での1つずつの発表を自分で組み立てる必要があります。このツールは名簿と景品を貼るだけで、会場の画面と当選者の一覧まで用意します。</td></tr>
+<tr><th>くじは公平ですか？</th><td>ブラウザの暗号用の乱数（crypto.getRandomValues）で、まだ当たっていない対象者から等しい確率で1人を選びます。演出で名前が切り替わる間も、当たる人は最初に決まっていて、演出によって変わることはありません。</td></tr>
+<tr><th>途中でページを閉じてしまったら？</th><td>同じタブで読み込み直せば、引いた結果の続きから始まります。タブを閉じると消えるので、念のため「当選者を CSV で保存」をおすすめします。</td></tr>
+<tr><th>パソコンが無くても使えますか？</th><td>スマホ・タブレットでも動きます。会場に映すときは、パソコンをプロジェクター・テレビにつなぐのがおすすめです。</td></tr>
+<tr><th>入力した内容はどこかに送られますか？</th><td>送られません。作成・印刷は、すべてお使いのブラウザの中で行います。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（印刷はパソコンをおすすめします）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">ビンゴの景品の当選は <a href="../bingo-card/">ビンゴカードの印刷</a>、番号つきの抽選券は <a href="../renban-ticket/">連番つき抽選券・食券の印刷</a>、会費の集金は <a href="../warikan-keisha/">傾斜つき割り勘と集金表</a>、名札は <a href="../nafuda/">名札・席札の一括印刷</a> にあります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+</body>
+</html>

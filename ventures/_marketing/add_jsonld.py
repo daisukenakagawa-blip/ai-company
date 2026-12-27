@@ -11,6 +11,10 @@ for slug in sorted(os.listdir(SHOP)):
     p = os.path.join(SHOP, slug, "index.html")
     if slug in ("guide",) or slug.startswith("ops-") or not os.path.isfile(p): continue
     s = open(p, encoding="utf-8").read()
+    # 販売の準備中（noindex・購入ボタンなし）の商品は、構造化データ（在庫あり）と llms.txt に載せない（2026-12-28）
+    if '<meta name="robots" content="noindex">' in s:
+        if MARK.search(s): open(p, "w", encoding="utf-8").write(MARK.sub("", s))
+        print("準備中のため載せない", slug); continue
     h1 = re.search(r"<h1>(.*?)</h1>", s, re.S); desc = re.search(r'<meta name="description" content="(.*?)">', s, re.S)
     price = re.search(r'class="price">\s*([\d,]+)円', s)
     if not (h1 and desc and price): print("skip", slug); continue
