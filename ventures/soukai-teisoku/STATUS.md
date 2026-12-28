@@ -1,8 +1,9 @@
-# 総会の出欠・委任状・書面の集計と定足数の判定（soukai-teisoku）— 準備中（2026-12-27）
+# 総会の出欠・委任状・書面の集計と定足数の判定（soukai-teisoku）— 販売中（2026-12-28）
 
 - 開発：2026-12-27（Ver.5.0）。価格 500円・買い切り（予定）。**Stripe の接続が切れていて Payment Link を作れないため、商品ページは「販売の準備中」（購入ボタンなし・noindex）、お試し版は使える**。再接続後に Payment Link（戻り先 /api/unlock?p=soukai-teisoku&session_id={CHECKOUT_SESSION_ID}、metadata.slug=soukai-teisoku）を作り、BUY に URL を書いて build.py → publish_product.py の手順で公開する
 - 試験：`node ventures/soukai-teisoku/test-node.js`（PASS）、`python3 ventures/_factory/ui_test.py soukai-teisoku`（ALL PASS：PC/スマホ・印刷 PDF・外部通信なし・JS エラーなし）。見本で Playwright で描いて目で確認
 - お試し版は全機能、12人まで、紙に「お試し版」の文字
+- 公開：2026-12-28（Stripe 再接続後）。Stripe：prod_VtJ67bLK47KIpu／price_1UrWTtKA1rNhuXon2JxQeLpq／plink_1UrWU4KA1rNhuXonBRVFT0JO（https://buy.stripe.com/5kQ14o1uo7XR2fyfMO1gs1p）、戻り先 /api/unlock?p=soukai-teisoku、metadata.slug あり
 
 ## 品質の最低基準（Ver.5.0 19）
 | 項目 | 結果 |

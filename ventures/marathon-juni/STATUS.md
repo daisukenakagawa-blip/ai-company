@@ -1,8 +1,9 @@
-# マラソン大会・記録会の順位表（学年・男女別、同タイム、途中棄権）（marathon-juni）— 準備中（2026-12-27）
+# マラソン大会・記録会の順位表（学年・男女別、同タイム、途中棄権）（marathon-juni）— 販売中（2026-12-28）
 
 - 開発：2026-12-27（Ver.5.0）。価格 300円・買い切り（予定）。**Stripe の接続が切れていて Payment Link を作れないため、商品ページは「販売の準備中」（購入ボタンなし・noindex）、お試し版は使える**。再接続後に Payment Link（戻り先 /api/unlock?p=marathon-juni&session_id={CHECKOUT_SESSION_ID}、metadata.slug=marathon-juni）を作り、BUY に URL を書いて build.py → publish_product.py の手順で公開する
 - 試験：`node ventures/marathon-juni/test-node.js`（PASS）、`python3 ventures/_factory/ui_test.py marathon-juni`（ALL PASS：PC/スマホ・印刷 PDF・外部通信なし・JS エラーなし）。見本で Playwright で描いて目で確認
 - お試し版は全機能、15人まで、紙に「お試し版」の文字
+- 公開：2026-12-28（Stripe 再接続後）。Stripe：prod_VtJ6TNH9GjsQOK／price_1UrWTuKA1rNhuXonwTDBCD5l／plink_1UrWU5KA1rNhuXon3CwSRRqO（https://buy.stripe.com/14A5kE2ys3HB5rKeIK1gs1q）、戻り先 /api/unlock?p=marathon-juni、metadata.slug あり
 
 ## 品質の最低基準（Ver.5.0 19）
 | 項目 | 結果 |

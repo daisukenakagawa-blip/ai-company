@@ -1,9 +1,10 @@
-# ボウリング大会の成績表（bowling-compe）— 準備中（2026-12-28）
+# ボウリング大会の成績表（bowling-compe）— 販売中（2026-12-28）
 
 - 開発：2026-12-28（Ver.5.0）。価格 300円・買い切り（予定）。点数 46（新年会・忘年会・社内レク、1月・12月）。**Stripe のコネクタが再接続待ちで Payment Link を作れないため、商品ページは「販売の準備中」（購入ボタンなし・noindex）、お試し版は使える**。再接続後に Payment Link（戻り先 /api/unlock?p=bowling-compe&session_id={CHECKOUT_SESSION_ID}、metadata.slug=bowling-compe）を作り、BUY に URL を書いて build.py → publish_product.py の手順で公開する
 - 既存との違い（水増しでない理由）：golf-compe（新ペリア・隠しホール）とは計算が別（アベレージからのハンデ・女性ハンデ・ハイゲーム・ハイシリーズ・チームの合計）。名前と色を変えた複製ではない
 - 試験：`node ventures/bowling-compe/test-node.js`（24 PASS：スコアの読み、ハンデ3種と上限、欠席・途中まで、同点の2通り、賞〔最下位が同点のブービー・飛び賞・男女別のハイゲーム〕、チームの合計と平均、CSV、500人、見出しの書き方）、`python3 ventures/_factory/ui_test.py bowling-compe`（ALL PASS）。Playwright で成績表・賞とチームのページを目で確認（賞の列の切れを直した）
 - お試し版は全機能、12人まで、紙に「お試し版」の文字
+- 公開：2026-12-28（Stripe 再接続後）。Stripe：prod_VtJ6Q2Z0USMyDr／price_1UrWUlKA1rNhuXonbyd62U2s／plink_1UrWUwKA1rNhuXonBFeBrX9X（https://buy.stripe.com/bJe00kdd6dibg6o1VY1gs1r）、戻り先 /api/unlock?p=bowling-compe、metadata.slug あり
 
 ## 品質の最低基準（Ver.5.0 19）
 | 項目 | 結果 |

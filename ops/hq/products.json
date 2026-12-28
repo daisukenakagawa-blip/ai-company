@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
  "updated": "2026-12-28",
- "count_selling": 87,
+ "count_selling": 91,
  "products": [
   {
    "slug": "atena-hagaki",
@@ -16,17 +16,17 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 723,
-   "demo_views_14d": 216,
+   "views_14d": 774,
+   "demo_views_14d": 230,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 29,
+   "buy_clicks_14d": 34,
    "sales": {
-    "orders": 13,
-    "buyers": 11,
-    "revenue_jpy": 12740,
-    "fees_jpy": 507,
+    "orders": 17,
+    "buyers": 15,
+    "revenue_jpy": 16660,
+    "fees_jpy": 663,
     "refunds_jpy": 0,
-    "as_of": "2026-12-26"
+    "as_of": "2026-12-28"
    },
    "grade": "成長候補",
    "seasons": [
@@ -148,11 +148,13 @@
    "slug": "bowling-compe",
    "name": "ボウリング大会の成績表（ハンデ・女性ハンデ・ハイゲーム・ブービー・チーム順位）",
    "price_jpy": 300,
-   "payment_link": null,
-   "status": "準備中",
+   "payment_link": "plink_1UrWUwKA1rNhuXonBFeBrX9X",
+   "status": "販売中",
    "developed": "2026-12-28",
-   "published": null,
-   "channels": [],
+   "published": "2026-12-28",
+   "channels": [
+    "自社ストア"
+   ],
    "demo": true,
    "views_14d": 0,
    "demo_views_14d": 0,
@@ -174,7 +176,7 @@
    "sets": [
     "イベント運営"
    ],
-   "inventory": "新商品（Ver.5.0）・品質審査済み・Stripe 再接続待ち",
+   "inventory": "新商品（Ver.5.0）",
    "notes": "Ver.5.0。新年会・社内レクのボウリング大会。点数 46。golf-compe と計算が別。賞の一覧は賞状（shoujou）に読み込める"
   },
   {
@@ -251,11 +253,13 @@
    "slug": "chusen-kai",
    "name": "抽選会の進行と当選者の一覧（新年会・忘年会・送別会・お楽しみ会）",
    "price_jpy": 300,
-   "payment_link": null,
-   "status": "準備中",
+   "payment_link": "plink_1UrWUwKA1rNhuXoncgjfWiMs",
+   "status": "販売中",
    "developed": "2026-12-28",
-   "published": null,
-   "channels": [],
+   "published": "2026-12-28",
+   "channels": [
+    "自社ストア"
+   ],
    "demo": true,
    "views_14d": 0,
    "demo_views_14d": 0,
@@ -278,7 +282,7 @@
    "sets": [
     "イベント運営"
    ],
-   "inventory": "新商品（Ver.5.0）・品質審査済み・Stripe 再接続待ち",
+   "inventory": "新商品（Ver.5.0）",
    "notes": "Ver.5.0。新年会・忘年会・送別会・子ども会の抽選会。点数 52。bingo-card・renban-ticket と別機能（名簿と景品から当選者を決め、会場の画面で発表・不在の引き直し・受け渡しの表）"
   },
   {
@@ -1659,11 +1663,13 @@
    "slug": "marathon-juni",
    "name": "マラソン大会・記録会の順位表（学年・男女別、同タイム、途中棄権）",
    "price_jpy": 300,
-   "payment_link": null,
-   "status": "準備中",
+   "payment_link": "plink_1UrWU5KA1rNhuXon3CwSRRqO",
+   "status": "販売中",
    "developed": "2026-12-27",
-   "published": null,
-   "channels": [],
+   "published": "2026-12-28",
+   "channels": [
+    "自社ストア"
+   ],
    "demo": true,
    "views_14d": 0,
    "demo_views_14d": 0,
@@ -1688,7 +1694,7 @@
     "学校・教室",
     "イベント運営"
    ],
-   "inventory": "新商品（Ver.5.0）・品質審査済み・Stripe 再接続待ち",
+   "inventory": "新商品（Ver.5.0）",
    "notes": "Ver.5.0。校内マラソン・持久走大会（1〜2月）・ロードレース・記録会。点数 50。kiroku-best（1人ずつの自己ベスト）と別：大会の日の部門別順位・同順位・棄権・入賞者・クラスごと。入賞者 CSV は shoujou に読み込める。12/27 準備中"
   },
   {
@@ -2674,11 +2680,13 @@
    "slug": "soukai-teisoku",
    "name": "総会の出欠・委任状・書面の集計と定足数の判定",
    "price_jpy": 500,
-   "payment_link": null,
-   "status": "準備中",
+   "payment_link": "plink_1UrWU4KA1rNhuXonBRVFT0JO",
+   "status": "販売中",
    "developed": "2026-12-27",
-   "published": null,
-   "channels": [],
+   "published": "2026-12-28",
+   "channels": [
+    "自社ストア"
+   ],
    "demo": true,
    "views_14d": 0,
    "demo_views_14d": 0,
@@ -2704,7 +2712,7 @@
     "地域・団体",
     "学校・教室・町内会・団体"
    ],
-   "inventory": "新商品（Ver.5.0）・品質審査済み・Stripe 再接続待ち",
+   "inventory": "新商品（Ver.5.0）",
    "notes": "Ver.5.0。町内会・自治会・マンション管理組合・PTA の総会（3〜6月）。点数 55。出欠と委任状の数え方・過半数と半数以上・議案ごとの必要な賛成数。既存（往復はがき・受付名簿・会計報告）と別の機能。12/27 Stripe の接続切れで Payment Link を作れず準備中"
   },
   {

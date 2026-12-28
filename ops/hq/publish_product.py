@@ -40,8 +40,11 @@ def publish(slug, plink, url, amount, blurb):
     (ROOT / "lib/shop_links.json").write_text(json.dumps(links, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     idx = SHOP / "index.html"; t = idx.read_text(encoding="utf-8")
     if f'href="{slug}/"' not in t:
-        item = f'<div class="item"><a href="{slug}/">{title}</a>（{amount}円・買い切り・お試し版あり）<br><span class="note">{blurb}</span></div>\n'
-        i = t.index('<div class="item">'); t = t[:i] + item + t[i:]; idx.write_text(t, encoding="utf-8")
+        # 2026-12-28：トップの一覧は data-c（分類）・data-w（検索語）つき。季節の欄（<!--/SEASON-->）の後の最初の商品の前に入れる
+        cats = sys.argv[7] if len(sys.argv) > 7 else ""; words = sys.argv[8] if len(sys.argv) > 8 else ""
+        item = f'<div class="item" data-c="{cats}" data-w="{words}"><a href="{slug}/">{title}</a>（{amount}円・買い切り・お試し版あり）<br><span class="note">{blurb}</span></div>\n'
+        start = t.index("<!--/SEASON-->") if "<!--/SEASON-->" in t else 0
+        i = t.index('<div class="item"', start); t = t[:i] + item + t[i:]; idx.write_text(t, encoding="utf-8")
     sm = SHOP / "sitemap.xml"; x = sm.read_text(encoding="utf-8"); today = datetime.date.today().isoformat()
     if f"/{slug}/<" not in x:
         add = "".join(f"  <url><loc>https://genhayl-shop.pages.dev/{slug}/{f}</loc><lastmod>{today}</lastmod></url>\n" for f in ["", "demo.html"])
@@ -57,5 +60,5 @@ def publish(slug, plink, url, amount, blurb):
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["stage"]: stage(a[1])
-    elif a[:1] == ["publish"]: publish(*a[1:6])
+    elif a[:1] == ["publish"]: publish(*a[1:6])  # 7番目・8番目に 分類（例 "1 3"）と検索語
     else: print(__doc__)

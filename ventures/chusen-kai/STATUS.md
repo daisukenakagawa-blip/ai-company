@@ -1,9 +1,10 @@
-# 抽選会の進行と当選者の一覧（chusen-kai）— 準備中（2026-12-28）
+# 抽選会の進行と当選者の一覧（chusen-kai）— 販売中（2026-12-28）
 
 - 開発：2026-12-28（Ver.5.0）。価格 300円・買い切り（予定）。点数 52（新年会・送別会・お楽しみ会の季節、1月・3月・12月）。**Stripe のコネクタが再接続待ちで Payment Link を作れないため、商品ページは「販売の準備中」（購入ボタンなし・noindex）、お試し版は使える**。再接続後に Payment Link（戻り先 /api/unlock?p=chusen-kai&session_id={CHECKOUT_SESSION_ID}、metadata.slug=chusen-kai）を作り、BUY に URL を書いて build.py → publish_product.py の手順で公開する
 - 既存との違い（水増しでない理由）：bingo-card（カードの印刷）・renban-ticket（券の印刷）・han-wake（班分け）・yakuin-point（役員のくじ）と機能が重ならない。名簿と景品から当選者を決め、会場で1つずつ発表し、不在の引き直しと受け渡しの表を作る
 - 試験：`node ventures/chusen-kai/test-node.js`（19 PASS：列の見分け、欠席・幹事の除外、重複、景品の書き方、発表の順、1人1回、足りない枠、引き直し、CSV、乱数の偏り 40000回、2000人から300人）、`python3 ventures/_factory/ui_test.py chusen-kai`（ALL PASS：PC/スマホ・印刷 PDF・外部通信なし・JS エラーなし）。Playwright で会場の画面（PC 1280×720・スマホ 390）を操作：スペースで10回引く・不在の引き直し・Esc・同じタブでの読み込み直しで続きから
 - お試し版は全機能、名簿の最初の15人まで、紙に「お試し版」の文字
+- 公開：2026-12-28（Stripe 再接続後）。Stripe：prod_VtJ7djuBnx0Nkj／price_1UrWUmKA1rNhuXonIAbOTbC7／plink_1UrWUwKA1rNhuXoncgjfWiMs（https://buy.stripe.com/7sY5kEc92ba33jC7gi1gs1s）、戻り先 /api/unlock?p=chusen-kai、metadata.slug あり
 
 ## 品質の最低基準（Ver.5.0 19）
 | 項目 | 結果 |
