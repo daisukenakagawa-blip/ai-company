@@ -533,24 +533,24 @@
   },
   {
    "date": "2026-12-28",
-   "pv": 1,
-   "entries": 1,
-   "buy": 0,
+   "pv": 23,
+   "entries": 18,
+   "buy": 4,
    "demo_use": 0,
    "owner": 0,
    "capped": false
   }
  ],
  "total": {
-  "pv": 1353,
-  "entries": 932,
-  "buy": 36,
+  "pv": 1375,
+  "entries": 949,
+  "buy": 40,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 750,
-  "/atena-hagaki/demo.html": 224,
+  "/atena-hagaki/": 769,
+  "/atena-hagaki/demo.html": 227,
   "/": 141,
   "/atena-hagaki/tool.html": 50,
   "/fuutou-atena/": 13,
@@ -611,8 +611,8 @@
   "/wp-content/uploads/": 1
  },
  "sources": {
-  "（直接・不明）": 519,
-  "ref:msstore": 362,
+  "（直接・不明）": 527,
+  "ref:msstore": 371,
   "ref:x": 15,
   "buy.stripe.com": 15,
   "www.google.com": 8,
@@ -623,7 +623,7 @@
   "bing.com": 1
  },
  "countries": {
-  "JP": 752,
+  "JP": 769,
   "US": 98,
   "FI": 16,
   "PL": 16,
@@ -647,7 +647,7 @@
   "AE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 733,
+  "/atena-hagaki/": 750,
   "/": 132,
   "/atena-hagaki/tool.html": 16,
   "/fuutou-atena/": 6,
@@ -687,8 +687,8 @@
   "/gomi-calendar/tool.html": 1
  },
  "source_country": {
-  "（直接・不明） JP": 331,
-  "ref:msstore JP": 328,
+  "（直接・不明） JP": 339,
+  "ref:msstore JP": 337,
   "（直接・不明） US": 37,
   "buy.stripe.com JP": 15,
   "platform JP": 8,
@@ -708,7 +708,7 @@
   "bing.com US": 1
  },
  "events": {
-  "buy /atena-hagaki/": 30,
+  "buy /atena-hagaki/": 34,
   "buy /gomi-calendar/": 1,
   "buy /bingo-card/": 1,
   "buy /furusato-onestop/": 1,
@@ -717,9 +717,9 @@
   "buy /tournament/": 1
  },
  "buy_sources": {
-  "msstore /atena-hagaki/": 18,
-  "app-direct /atena-hagaki/": 9,
-  "app-site /atena-hagaki/": 2,
+  "msstore /atena-hagaki/": 19,
+  "app-direct /atena-hagaki/": 11,
+  "app-site /atena-hagaki/": 3,
   "direct /atena-hagaki/": 1,
   "direct /gomi-calendar/": 1,
   "owner-check /bingo-card/": 1,
@@ -729,6 +729,6 @@
   "owner-check /tournament/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-27T22:20:12+00:00",
- "trigger": "push"
+ "saved_at": "2026-12-28T01:38:26+00:00",
+ "trigger": "schedule"
 }
