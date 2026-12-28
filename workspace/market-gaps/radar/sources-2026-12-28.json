@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-28",
+ "days": 3,
+ "sources": {
+  "hackernews": {
+   "fetched": 126,
+   "new": 46,
+   "errors": [
+    "hn:shutting down: TimeoutError",
+    "hn:is shutting down: TimeoutError",
+    "hn:sunsetting: TimeoutError",
+    "hn:end of service: TimeoutError",
+    "hn:discontinued: TimeoutError"
+   ],
+   "measurable": true
+  },
+  "endoflife": {
+   "fetched": 336,
+   "new": 1,
+   "errors": [],
+   "measurable": true
+  },
+  "federalregister": {
+   "fetched": 4,
+   "new": 0,
+   "errors": [],
+   "measurable": true
+  },
+  "github": {
+   "fetched": 80,
+   "new": 80,
+   "errors": [],
+   "measurable": true
+  }
+ },
+ "new_total": 127
+}
