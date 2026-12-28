@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-28",
-   "pv": 41,
-   "entries": 32,
+   "pv": 44,
+   "entries": 34,
    "buy": 5,
    "demo_use": 0,
    "owner": 0,
@@ -542,17 +542,17 @@
   }
  ],
  "total": {
-  "pv": 1393,
-  "entries": 963,
+  "pv": 1396,
+  "entries": 965,
   "buy": 41,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 781,
-  "/atena-hagaki/demo.html": 231,
+  "/atena-hagaki/": 782,
+  "/atena-hagaki/demo.html": 232,
   "/": 143,
-  "/atena-hagaki/tool.html": 50,
+  "/atena-hagaki/tool.html": 51,
   "/fuutou-atena/": 13,
   "/hagaki-bunmen/": 7,
   "/warikan-keisha/": 6,
@@ -611,10 +611,10 @@
   "/wp-content/uploads/": 1
  },
  "sources": {
-  "（直接・不明）": 538,
+  "（直接・不明）": 539,
   "ref:msstore": 374,
+  "buy.stripe.com": 16,
   "ref:x": 15,
-  "buy.stripe.com": 15,
   "www.google.com": 8,
   "platform": 8,
   "www.google.co.jp": 2,
@@ -623,12 +623,12 @@
   "bing.com": 1
  },
  "countries": {
-  "JP": 781,
+  "JP": 782,
   "US": 100,
   "FI": 16,
   "PL": 16,
   "NL": 13,
-  "GB": 9,
+  "GB": 10,
   "DE": 6,
   "MX": 2,
   "TH": 2,
@@ -647,9 +647,9 @@
   "AE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 762,
+  "/atena-hagaki/": 763,
   "/": 134,
-  "/atena-hagaki/tool.html": 16,
+  "/atena-hagaki/tool.html": 17,
   "/fuutou-atena/": 6,
   "/warikan-keisha/": 4,
   "/atena-hagaki/demo.html": 3,
@@ -690,14 +690,14 @@
   "（直接・不明） JP": 348,
   "ref:msstore JP": 340,
   "（直接・不明） US": 39,
-  "buy.stripe.com JP": 15,
+  "buy.stripe.com JP": 16,
   "platform JP": 8,
   "ref:x US": 7,
   "（直接・不明） NL": 3,
+  "（直接・不明） GB": 3,
   "ref:x GB": 3,
   "（直接・不明） DE": 3,
   "（直接・不明） PL": 3,
-  "（直接・不明） GB": 2,
   "ref:x FI": 2,
   "（直接・不明） CA": 2,
   "（直接・不明） CL": 2,
@@ -729,6 +729,6 @@
   "owner-check /tournament/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-28T05:33:06+00:00",
+ "saved_at": "2026-12-28T05:54:10+00:00",
  "trigger": "push"
 }
