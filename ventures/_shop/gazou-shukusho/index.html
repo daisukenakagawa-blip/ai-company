@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>画像の一括縮小・圧縮｜写真をまとめて「1MB以下」「500KB以下」に。長い辺のピクセル指定・JPEG/WebP・位置情報の削除・ZIP で保存｜GENHAYL</title>
+<meta name="description" content="写真・画像をまとめて小さくするツール。「1MB以下」「500KB以下」のように目標のファイルサイズを決めると、画質と大きさを自動で調整して収めます。長い辺・幅・高さのピクセル指定、割合、JPEG・WebP・PNG、スマホ写真の向きの自動補正、位置情報などの写真の情報（Exif）の削除、ZIP でまとめて保存。ブラウザの中だけで処理し、画像は送信しません。500円・買い切り、お試し版あり。">
+<style>
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}
+.price{font-size:22px;font-weight:700;margin:16px 0 4px}
+.buy{display:inline-block;background:#0f766e;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:16px;margin:4px 0}
+.try{display:inline-block;color:#0f766e;border:1px solid #0f766e;text-decoration:none;padding:11px 18px;border-radius:8px;font-size:16px;margin:4px 0 4px 8px;background:#fff}
+.note{font-size:13px;color:#6b7280}footer{margin-top:40px;font-size:13px}
+img{max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:6px;background:#fff}
+table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left;vertical-align:top}
+@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{border-bottom:0}}
+</style>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0369a1"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){});</script>
+
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "画像の一括縮小・圧縮（指定サイズ以下に）", "description": "写真・画像をまとめて小さくするツール。「1MB以下」「500KB以下」のように目標のファイルサイズを決めると、画質と大きさを自動で調整して収めます。長い辺・幅・高さのピクセル指定、割合、JPEG・WebP・PNG、スマホ写真の向きの自動補正、位置情報などの写真の情報（Exif）の削除、ZIP でまとめて保存。ブラウザの中だけで処理し、画像は送信しません。500円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/gazou-shukusho/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "500", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/gazou-shukusho/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
+</head>
+<body>
+<main>
+<h1>画像の一括縮小・圧縮（指定サイズ以下に）</h1>
+<p>写真や画像を<b>まとめて小さくする</b>ツールです。申し込み・応募のフォームの「<b>1MB以下</b>」、メールの添付、ホームページ・お便りに貼る写真などに、<b>目標のファイルサイズ</b>（例：500KB）を決めるだけで、画質と大きさを自動で調整して収めます。<b>長い辺・幅・高さのピクセル</b>や<b>割合</b>でも縮められ、<b>JPEG・WebP・PNG</b>で保存、<b>ZIP でまとめて</b>ダウンロードできます。スマートフォンの写真の<b>向き</b>はそのまま、<b>位置情報などの写真の情報（Exif）は消えます</b>。画像はお使いのパソコンのブラウザの中だけで処理し、どこにも送りません。ソフトのインストールは不要で、いつものブラウザで動きます。</p>
+
+<div class="price">500円（税込・買い切り）</div>
+<p><a class="buy" id="buy" href="/api/buy?p=gazou-shukusho&amp;ref=direct&amp;to=https%3A%2F%2Fbuy.stripe.com%2FbJe6oI5KEa5ZdYgbwy1gs1t" rel="nofollow">購入する（Stripe）</a><a class="try" href="/restore.html?p=gazou-shukusho">購入済みの方（製品版を開く）</a><a class="try" href="demo.html">無料のお試し版</a></p>
+<p class="note">お試し版はすべての機能を使えて、一度に縮められるのは3枚までです。決済が終わると、そのまま製品版の画面に移動します。ブックマークしておけば何度でも使えます。別の端末・ブラウザでは、<a href="/restore.html?p=gazou-shukusho">購入時のメールアドレスで開き直せます</a>。</p>
+
+<p><img src="screenshot-result.png" alt="見本の写真2枚（4000×3000）を、長い辺 1600px・500KB以下に縮めた結果の一覧" width="640" loading="lazy"></p>
+<p class="note">見本のデータで作った例です。名前・品名・金額は説明のための架空のものです。</p>
+
+<h2>こんなときに</h2>
+<ul>
+<li>申し込み・応募・申請のフォームに「1枚 1MB以下」「2MB以下」と書いてあり、スマホの写真が大きすぎて送れない</li>
+<li>メールに写真を何枚も添付したいが、容量の上限を超えてしまう</li>
+<li>ホームページ・ブログ・ネットショップに載せる写真を、同じ大きさにそろえて軽くしたい</li>
+<li>学校・PTA・町内会のお便りや資料に貼る写真で、Word・Excel のファイルが重くなる</li>
+<li>人に送る写真から、撮影した場所（位置情報）を消してから渡したい</li>
+</ul>
+
+<h2>できること</h2>
+<ul>
+<li>何枚でもまとめて縮めます（ドラッグ＆ドロップか、ファイルを選ぶ）。JPEG・PNG・WebP・GIF・BMP に対応</li>
+<li>目標のファイルサイズ（例：1MB・500KB・200KB）を決めると、画質を自動で調整し、それでも収まらないときは大きさも縮めて収めます</li>
+<li>長い辺・幅・高さを何ピクセル以下に、または割合（%）で縮めます。元より大きくはしません</li>
+<li>保存の形式は JPEG・WebP・PNG・元と同じ から選べます。JPEG にするとき、透明な部分は白になります</li>
+<li>スマートフォンの写真の向き（縦・横）を保ちます。位置情報・撮影の日時・機種などの写真の情報（Exif）は、縮めた画像には入りません</li>
+<li>1枚ずつ保存するか、ZIP にまとめて保存。ファイル名は元の名前＋「_小」（変えられます）</li>
+</ul>
+
+<h2>できないこと（購入前にご確認ください）</h2>
+<ul>
+<li>iPhone の HEIC 形式は、Windows の Chrome・Edge では読めません（iPhone の設定で「互換性優先」にすると JPEG で撮れます）</li>
+<li>動画・PDF は縮められません。GIF の動きは最初の1コマだけになります</li>
+<li>画像の切り抜き・明るさの補正・文字入れはしません</li>
+<li>撮影の日時などの写真の情報を残したまま縮めることはできません（必ず消えます）</li>
+<li>とても大きな画像（1億画素を超えるものなど）や、何百枚を一度に縮めると、パソコンによっては時間がかかるか、途中で止まることがあります</li>
+</ul>
+
+<h2>よくある質問</h2>
+<table>
+<tr><th>Windows の「ペイント」や「フォト」でも縮められますが、何が違いますか？</th><td>ペイントやフォトは1枚ずつ開いて大きさを変え、保存してファイルサイズを確かめる必要があります。このツールは何枚でもまとめて、「1MB以下」のように目標のファイルサイズに自動で収め、ZIP で保存できます。</td></tr>
+<tr><th>写真はどこかに送られますか？</th><td>送られません。画像の読み込み・縮小・保存は、すべてお使いのブラウザの中で行います。インターネットにつながっていなくても、開いた後は動きます。</td></tr>
+<tr><th>画質はどのくらい落ちますか？</th><td>目標のファイルサイズに収まる範囲で、いちばん高い画質を選びます。結果の一覧に、縮めた後の大きさ・ファイルサイズ・画質（100が最高）を表示しますので、気になる場合は目標のサイズを大きくしてやり直してください。</td></tr>
+<tr><th>スマートフォンでも使えますか？</th><td>使えます。ただし多くの写真を一度に縮めるときや ZIP の保存は、パソコンの方が快適です。</td></tr>
+<tr><th>入力した内容はどこかに送られますか？</th><td>送られません。作成・印刷は、すべてお使いのブラウザの中で行います。</td></tr>
+</table>
+
+<h2>安心してお使いいただくために</h2>
+<ul>
+<li>入力した内容はお使いのブラウザの中だけで処理し、サーバーには送信しません</li>
+<li>動作環境：最新版の Chrome・Safari・Edge・Firefox（印刷はパソコンをおすすめします）</li>
+<li>説明どおりに動かない場合は、ご購入から7日以内にご連絡いただければ返金します</li>
+</ul>
+<p class="note">書類の宛名は <a href="../fuutou-atena/">封筒の宛名印刷</a>、はがきは <a href="../atena-hagaki/">はがきの宛名印刷</a>、写真を入れたはがきの文面は <a href="../hagaki-bunmen/">はがきの文面印刷</a> にあります。</p>
+
+<footer><a href="../">ほかの道具</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></footer>
+</main>
+<script src="/gs.js" defer></script>
+</body>
+</html>

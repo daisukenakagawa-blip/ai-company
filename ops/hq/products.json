@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
  "updated": "2026-12-28",
- "count_selling": 91,
+ "count_selling": 92,
  "products": [
   {
    "slug": "atena-hagaki",
@@ -16,10 +16,10 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 774,
-   "demo_views_14d": 230,
+   "views_14d": 781,
+   "demo_views_14d": 231,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 34,
+   "buy_clicks_14d": 35,
    "sales": {
     "orders": 17,
     "buyers": 15,
@@ -706,6 +706,41 @@
    ],
    "inventory": "他の販売経路へ展開可（Microsoft Store 審査中（12/23 オーナーが提出））",
    "notes": "12/16 1件ずつ入力を追加 12/23 Microsoft Store に提出（審査中）"
+  },
+  {
+   "slug": "gazou-shukusho",
+   "name": "画像の一括縮小・圧縮（指定サイズ以下に）",
+   "price_jpy": 500,
+   "payment_link": "plink_1UrWoqKA1rNhuXonWvVPjazf",
+   "status": "販売中",
+   "developed": "2026-12-28",
+   "published": "2026-12-28",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "通年"
+   ],
+   "sets": [
+    "暮らし",
+    "仕事・勤務"
+   ],
+   "inventory": "新商品（Ver.5.0）・Microsoft Store 向け",
+   "notes": "Ver.5.0。2026-12-28 オーナーの依頼：Microsoft Store の売れ筋（日本の個人開発の単機能の画像・PDF ツールが 480〜1,000円で上位）の調査から。申し込みフォームの容量制限・メール添付・お便り。既存の店の商品に画像の縮小は無い（重複なし）。Store への提出はオーナー作業"
   },
   {
    "slug": "gessha-seikyu",

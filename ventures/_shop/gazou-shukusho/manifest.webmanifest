@@ -1,0 +1,31 @@
+{
+ "name": "画像の一括縮小・圧縮（指定サイズ以下に）",
+ "short_name": "画像の一括縮小・圧縮（指定サイズ以下に）",
+ "description": "写真・画像をまとめて「1MB以下」「500KB以下」に。長い辺のピクセル指定、JPEG・WebP・PNG、位置情報の削除、ZIP で保存。画像は送信しません。",
+ "lang": "ja",
+ "dir": "ltr",
+ "start_url": "/gazou-shukusho/?ref=msstore",
+ "scope": "/gazou-shukusho/",
+ "id": "/gazou-shukusho/",
+ "display": "standalone",
+ "background_color": "#f7f7f5",
+ "theme_color": "#0369a1",
+ "categories": [
+  "productivity",
+  "utilities"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
