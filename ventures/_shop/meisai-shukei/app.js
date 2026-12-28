@@ -30,7 +30,7 @@
   }
   function addFile(name, rows) {
     if (!rows || !rows.length) { alert("「" + name + "」に明細がありません"); return; }
-    var y = parseInt($("year").value, 10) || new Date().getFullYear();
+    var y = parseInt($("year").value, 10) || autoYear();
     var h = M.findHeader(rows), g = M.guessColumns(rows, h, y);
     files.push({ name: name, rows: rows, header: h, cols: g });
     drawFiles();
@@ -57,11 +57,12 @@
     });
   }
 
+  function autoYear() { var t = new Date(); return { y: t.getFullYear(), m: t.getMonth() + 1 }; }
   function currentRules() { return M.parseRules($("rules").value); }
   function run() {
     if (!files.length) { alert("先に明細のファイルを読み込んでください"); return; }
     saveRules($("rules").value);
-    var y = parseInt($("year").value, 10) || new Date().getFullYear(), from = $("from").value, to = $("to").value;
+    var y = parseInt($("year").value, 10) || autoYear(), from = $("from").value, to = $("to").value;
     var items = [], skipped = 0, income = 0;
     files.forEach(function (f) {
       if (f.cols.date < 0 || (f.cols.amount < 0 && f.cols.income < 0)) return;
@@ -147,6 +148,6 @@
   });
   $("printBtn").addEventListener("click", function () { window.print(); });
   $("rules").value = loadRules() || M.DEFAULT_RULES;
-  $("year").value = String(new Date().getFullYear());
+  $("year").value = "";
   drawFiles();
 })();

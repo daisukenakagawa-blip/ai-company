@@ -1,0 +1,44 @@
+const H=require("../_shop/haisha-hyou/core.js"),C=require("../_factory/common.js");
+let pass=0,fail=0;function eq(n,a,b){const ok=JSON.stringify(a)===JSON.stringify(b);ok?pass++:fail++;console.log((ok?"PASS ":"FAIL ")+n+(ok?"":" → "+JSON.stringify(a)+" ≠ "+JSON.stringify(b)));}
+const names=s=>s.who.map(p=>p.name);
+const CA=H.parseCars(C.parseTable("運転する人,乗れる人数,行き帰り,家族,メモ\n山田(父),4,往復,山田,白のワゴン\n佐藤,5,往復,佐藤,\n鈴木,2,行きだけ,,\n田中,6,帰りだけ,,ミニバン\n高橋,4,×,,"));
+eq("車",CA.cars.map(c=>[c.driver,c.cap,c.leg,c.fam]),[["山田(父)",4,"both","山田"],["佐藤",5,"both","佐藤"],["鈴木",2,"go",""],["田中",6,"back",""]]);
+const PE=H.parsePeople(C.parseTable("名前,家族,指定の車,行き帰り,学年\n山田 一郎,山田,,,6年\n山田 二郎,山田,,,4年\n佐藤 花子,佐藤,,,5年\n伊藤 健,伊藤,,,6年\n伊藤 翔,伊藤,,,3年\n伊藤 陸,伊藤,,,1年\n渡辺 蓮,,鈴木,,5年\n小林 結,,,帰りだけ,5年\n加藤 葵,,,欠席,6年\n吉田 湊,,,,4年"));
+eq("乗る人",PE.list.map(p=>[p.fam,p.car,p.leg]).slice(5),[["伊藤","","both"],["","鈴木","both"],["","","back"],["","","none"],["","","both"]]);
+const R=H.plan(CA,PE,{mode:"even"});
+eq("2つの向き",R.legs.map(l=>l.name),["行き","帰り"]);
+const go=R.legs[0].r,back=R.legs[1].r;
+eq("運転する人の家族はその車",names(go.seats[0]).slice(0,2),["山田 一郎","山田 二郎"]);
+eq("佐藤の子は佐藤の車",names(go.seats[1]).includes("佐藤 花子"),true);
+eq("指定の車",names(go.seats[2]).includes("渡辺 蓮"),true);
+const where=(L,n)=>{const s=L.seats.find(s=>names(s).includes(n));return s?s.car.driver:null};
+eq("伊藤の3人は同じ車",new Set(["伊藤 健","伊藤 翔","伊藤 陸"].map(n=>where(go,n))).size,1);
+eq("定員を超えない",go.seats.concat(back.seats).every(s=>s.who.length<=s.car.cap),true);
+eq("行きに帰りだけの人はいない",where(go,"小林 結"),null);
+eq("欠席は乗らない",R.absent.map(p=>p.name),["加藤 葵"]);
+eq("行きの人数",[R.legs[0].people,go.out.length],[8,0]);
+eq("帰りは行きと同じ車（残る車なら）",["山田 一郎","佐藤 花子"].map(n=>[where(go,n),where(back,n)]),[["山田(父)","山田(父)"],["佐藤","佐藤"]]);
+eq("帰りは鈴木の車がない→指定を知らせる",back.warn.some(w=>w.includes("鈴木")),true);
+eq("帰りの全員",[R.legs[1].people,back.out.length],[9,0]);
+// 乗り切れない
+const C2=H.parseCars(C.parseTable("運転する人,乗れる人数\nA,2\nB,2"));
+const P2=H.parsePeople(C.parseTable("名前,家族\nx1,X\nx2,X\nx3,X\ny,\nz,"));
+const R2=H.plan(C2,P2,{});
+eq("3人家族は2人乗りに入らない",R2.legs[0].r.out.map(p=>p.name),["x1","x2","x3"]);
+eq("1つの向きだけ",R2.two,false);
+const R3=H.plan(C2,P2,{split:true});
+eq("家族を分けてよい",[R3.legs[0].r.out.length,R3.legs[0].people],[1,4]);
+// 台数を少なく
+const C4=H.parseCars(C.parseTable("運転する人,乗れる人数\nA,4\nB,4\nC,4"));
+const P4=H.parsePeople(C.parseTable("名前\na\nb\nc\nd\ne"));
+eq("均等",H.plan(C4,P4,{mode:"even"}).legs[0].r.seats.map(s=>s.who.length),[2,2,1]);
+eq("少ない台数",H.plan(C4,P4,{mode:"few"}).legs[0].cars,2);
+eq("別の組み合わせ（くじ）",JSON.stringify(H.plan(C4,P4,{seed:1}).legs[0].r.seats.map(names))!==JSON.stringify(H.plan(C4,P4,{seed:0}).legs[0].r.seats.map(names)),true);
+eq("人数が読めない車を知らせる",H.parseCars(C.parseTable("運転する人,乗れる人数\nA,\nB,3")).warn.length,1);
+eq("見出しなし",H.parseCars(C.parseTable("A,3\nB,4人")).cars.map(c=>c.cap),[3,4]);
+const t=H.text(R,"例 練習試合","集合 8:00 学校");
+eq("連絡用の文",[t.startsWith("【例 練習試合】\n集合 8:00 学校"),t.includes("■行き"),t.includes("・山田(父)さんの車（白のワゴン）：山田 一郎、山田 二郎")],[true,true,true]);
+const csv=H.csv(R);eq("CSV",[csv.startsWith("\ufeff向き,運転する人"),csv.includes("行き,山田(父),白のワゴン,4,山田 一郎,山田,6年")],[true,true]);
+const big=H.plan(H.parseCars(C.parseTable("運転する人,乗れる人数\n"+Array.from({length:40},(_,i)=>"D"+i+","+(3+i%4)).join("\n"))),H.parsePeople(C.parseTable("名前,家族\n"+Array.from({length:150},(_,i)=>"P"+i+","+(i%3?"F"+Math.floor(i/3):"")).join("\n"))),{});
+eq("150人・40台",[big.legs[0].people+big.legs[0].r.out.length,big.legs[0].r.seats.every(s=>s.who.length<=s.car.cap)],[150,true]);
+console.log(pass+" PASS, "+fail+" FAIL");process.exit(fail?1:0);

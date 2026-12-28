@@ -39,7 +39,8 @@
     if ((m = s.match(/^(\d{4})(\d{2})(\d{2})$/))) return ymd(+m[1], +m[2], +m[3]);
     if ((m = s.match(/^(\d{2})[\/\-.](\d{1,2})[\/\-.](\d{1,2})$/))) return ymd(2000 + +m[1], +m[2], +m[3]);
     if ((m = s.match(/^R(\d{1,2})[\/\-.](\d{1,2})[\/\-.](\d{1,2})$/i))) return ymd(2018 + +m[1], +m[2], +m[3]);
-    if (defYear && (m = s.match(/^(\d{1,2})[\/\-.月](\d{1,2})日?$/))) return ymd(+defYear, +m[1], +m[2]);
+    // defYear が { y, m }（今日の年と月）なら、年の無い日付は今日から見て直近の過去（1月に読んだ「12/25」は前の年）。2026-12-29
+    if (defYear && (m = s.match(/^(\d{1,2})[\/\-.月](\d{1,2})日?$/))) return ymd(typeof defYear === "object" ? (+m[1] > defYear.m ? defYear.y - 1 : defYear.y) : +defYear, +m[1], +m[2]);
     return "";
   }
   function ymd(y, mo, d) {

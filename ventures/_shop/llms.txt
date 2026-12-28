@@ -6,6 +6,7 @@
 - [特定商取引法に基づく表記](https://genhayl-shop.pages.dev/tokushoho.html)
 
 ## 道具
+- [卒業・卒園アルバムの写真の掲載回数チェック](https://genhayl-shop.pages.dev/album-keisai/): 300円・買い切り、[無料のお試し版](https://genhayl-shop.pages.dev/album-keisai/demo.html)。卒業アルバム・卒園アルバム・部活や少年団の記念アルバムの編集に。名簿と「写真ごとに写っている人」の一覧を貼るだけで、1人ずつの掲載回数（集合写真は別に）、載っていない子・少ない子・多い子、クラスごとの平均、名簿にない名前の書き間違いの候補を A4 に。300円・買い切り、お試し版
 - [はがきの宛名印刷（縦書き）](https://genhayl-shop.pages.dev/atena-hagaki/): 980円・買い切り、[無料のお試し版](https://genhayl-shop.pages.dev/atena-hagaki/demo.html)。年賀状・喪中はがきの宛名面を、住所録（Excel・CSV）から縦書きで印刷。インストール不要、Mac・Windows のブラウザで動きます。番地の漢数字、連名、差出人、郵便番号の位置合わせに対応。住所録は送信しません。980円・買い切り、お試し版あり。
 - [宛名ラベルの面付け印刷](https://genhayl-shop.pages.dev/atena-label/): 500円・買い切り、[無料のお試し版](https://genhayl-shop.pages.dev/atena-label/demo.html)。住所録（Excel・CSV）から、A4 のラベル用紙（10面・12面・18面・21面・24面・44面など）に宛名を並べて印刷。寸法は mm で直せて、使いかけの用紙の途中の面からも印刷できます。インストール不要、住所録は送信しません。500円・買い切り、お試し版あり。
 - [Excel で壊れた番号の検出と復元](https://genhayl-shop.pages.dev/bangou-fukugen/): 500円・買い切り。CSV を Excel で開いて保存したら、郵便番号・電話番号・JAN の先頭の0が消えた、4.90E+12 のような指数表記になった――そんな番号を列ごとに見つけて直します。ブラウザ内で完結。
@@ -34,6 +35,7 @@
 - [発注点チェックと発注書](https://genhayl-shop.pages.dev/hacchu-sho/): 500円・買い切り、[無料のお試し版](https://genhayl-shop.pages.dev/hacchu-sho/demo.html)。在庫の表（品名・今の在庫数・発注点）から、発注が必要な品と発注する数を計算し、仕入先ごとに1枚の発注書を A4 で印刷します。目標在庫・発注単位（ケース入数）・最小発注数・入荷予定も計算に入れ、Excel・CSV で保存。データは送信しません。500円・買い切り、お試し版あり。
 - [はがきの文面印刷（寒中見舞い・挨拶状）](https://genhayl-shop.pages.dev/hagaki-bunmen/): 500円・買い切り、[無料のお試し版](https://genhayl-shop.pages.dev/hagaki-bunmen/demo.html)。寒中見舞い・余寒見舞い・年賀状じまい・喪中はがき・引っ越しや転勤の挨拶・お礼状の文面を、文例から選んで縦書きではがきに印刷。文字の大きさと折り返しは自動、住所録の「一言」の列から宛先ごとに違うひとことを添えられます。写真・絵柄も。インストール不要、Mac・Windows 対応。5
 - [町内会の班別 配布部数表と回覧の順](https://genhayl-shop.pages.dev/haifu-busuu/): 300円・買い切り、[無料のお試し版](https://genhayl-shop.pages.dev/haifu-busuu/demo.html)。町内会・自治会・マンションの世帯の名簿から、班（組）ごとの配布部数表（広報誌・ごみカレンダー・回覧板など、予備の部数つき）と、班ごとの回覧の順と確認表（班長から・番地の順）を作って印刷。配布しない世帯の除外、CSV 保存。300円・買い切り、お試し版あり。
+- [遠征・送迎の配車表（少年団・部活・子ども会）](https://genhayl-shop.pages.dev/haisha-hyou/): 300円・買い切り、[無料のお試し版](https://genhayl-shop.pages.dev/haisha-hyou/demo.html)。スポーツ少年団・部活・子ども会・サークルの遠征や試合の送迎に。車を出せる保護者と乗れる人数、乗る子どもの一覧を貼るだけで、きょうだいは同じ車、運転する人の子はその車、行きだけ・帰りだけの車、帰りはなるべく行きと同じ車で割り振り、配車表を A4 に、LINE に貼れる連絡の文も。3
 - [班分け・グループ分け](https://genhayl-shop.pages.dev/han-wake/): 500円・買い切り、[無料のお試し版](https://genhayl-shop.pages.dev/han-wake/demo.html)。研修のグループワーク・子ども会や地域の行事・社内イベントの名簿から、人数がそろい、性別・学年・部署などが偏らない班を作ります。同じ班にしない人・する人、前回と同じ顔ぶれを減らす、点数の平均をそろえる、班を決めてある人、の条件にも対応。班ごとの名簿を A4 印刷、Excel・CSV
 - [発表会のプログラムと時刻表](https://genhayl-shop.pages.dev/happyokai-program/): 500円・買い切り、[無料のお試し版](https://genhayl-shop.pages.dev/happyokai-program/demo.html)。ピアノ・バレエ・ダンス・吹奏楽などの発表会で、出演者・曲名・演奏時間の一覧（CSV／Excel・貼り付け）から、1組ごとの開始時刻、舞台袖へ入る時刻、控室に集まる時刻を計算し、終わる時刻と余裕を確かめます。入れ替えの時間・休憩・第2部の開始時刻・連弾に対応。プログラム・進行表・呼
 - [引っ越しの箱ラベルと荷物の一覧](https://genhayl-shop.pages.dev/hikkoshi-label/): 300円・買い切り、[無料のお試し版](https://genhayl-shop.pages.dev/hikkoshi-label/demo.html)。部屋・中身・箱の数を入れるだけで、引っ越しの段ボールに貼るラベルを番号つき・部屋ごとの色分けで A4 にまとめて印刷。荷物の一覧（積んだ・届いた・開けたの確認欄つき）と、新居の部屋の入口に貼る紙も作れます。手書き用の空のラベルも。オフィスの移転にも。300円・買い切り、お試し版あ

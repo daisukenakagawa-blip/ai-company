@@ -1,8 +1,44 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
- "updated": "2026-12-28",
- "count_selling": 92,
+ "updated": "2026-12-29",
+ "count_selling": 94,
  "products": [
+  {
+   "slug": "album-keisai",
+   "name": "卒業・卒園アルバムの写真の掲載回数チェック",
+   "price_jpy": 300,
+   "payment_link": "plink_1UrlzfKA1rNhuXoneUnz3LZK",
+   "status": "販売中",
+   "developed": "2026-12-29",
+   "published": "2026-12-29",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "12月",
+    "1月",
+    "2月"
+   ],
+   "sets": [
+    "学校・教室・町内会・団体"
+   ],
+   "inventory": "新商品（Ver.5.0）",
+   "notes": "Ver.5.0。卒業・卒園アルバムの編集期（12〜2月）。点数 50。名簿と写真ごとの写っている人から掲載回数・0回・少ない人・クラスの偏り・書き間違いの候補。meibo-choufuku・komei-daihon と別機能"
+  },
   {
    "slug": "atena-hagaki",
    "name": "はがきの宛名印刷（縦書き）",
@@ -16,17 +52,17 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 781,
-   "demo_views_14d": 231,
+   "views_14d": 801,
+   "demo_views_14d": 236,
    "demo_use_14d": 0,
    "buy_clicks_14d": 35,
    "sales": {
-    "orders": 17,
-    "buyers": 15,
-    "revenue_jpy": 16660,
-    "fees_jpy": 663,
+    "orders": 18,
+    "buyers": 16,
+    "revenue_jpy": 17640,
+    "fees_jpy": 702,
     "refunds_jpy": 0,
-    "as_of": "2026-12-28"
+    "as_of": "2026-12-29 朝（Stripe 実測。決済手数料 39円×18、Radar 手数料は別）"
    },
    "grade": "成長候補",
    "seasons": [
@@ -956,6 +992,43 @@
    ],
    "inventory": "",
    "notes": "Ver.5.0 低コストの試作（44点）"
+  },
+  {
+   "slug": "haisha-hyou",
+   "name": "遠征・送迎の配車表（少年団・部活・子ども会）",
+   "price_jpy": 300,
+   "payment_link": "plink_1UrlzfKA1rNhuXonyVpO7sXO",
+   "status": "販売中",
+   "developed": "2026-12-29",
+   "published": "2026-12-29",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "通年",
+    "1月",
+    "4月",
+    "5月"
+   ],
+   "sets": [
+    "イベント運営"
+   ],
+   "inventory": "新商品（Ver.5.0）",
+   "notes": "Ver.5.0。少年団・部活の遠征の送迎（毎週の継続需要）。点数 50。きょうだい同じ車・運転する人の子はその車・行き帰りの車・帰りはなるべく同じ車・連絡用の文。han-wake（班分け）とは定員と家族・運転する人の条件で別機能"
   },
   {
    "slug": "han-wake",

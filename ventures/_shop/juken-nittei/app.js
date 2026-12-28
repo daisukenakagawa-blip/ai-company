@@ -51,6 +51,7 @@
     var t = today(), y0 = t.m >= 4 ? t.y + 1 : t.y;
     $("year").innerHTML = [y0 - 1, y0, y0 + 1].map(function (y) { return '<option value="' + y + '"' + (y === y0 ? " selected" : "") + ">" + y + "年（" + (y - 1) + "年度の受験）の1〜3月</option>"; }).join("");
     st.load();
+    if (+$("year").value < y0 || !$("year").value) $("year").value = String(y0);   // 前のシーズンに保存した年が残っていても、今の受験の年から（2026-12-29）
     C.readFile("file", "table", function () { if (done) run("auto"); });
     $("sampleBtn").onclick = function () { $("table").value = SAMPLE; $("title").value = ""; run(); $("result").scrollIntoView({ behavior: "smooth" }); };
     $("runBtn").onclick = function () { run(); }; $("printBtn").onclick = function () { C.print(); }; $("csvBtn").onclick = download;

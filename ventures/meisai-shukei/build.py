@@ -40,7 +40,7 @@ BODY = """<main>
 <div id="files"></div>
 <p class="note">見出しの行（「利用日」「金額」など）と、日付・店名・金額の列は自動で選びます。違っていたら選び直してください。文字コード（UTF-8・Shift_JIS）は自動で判定します。</p>
 <div class="row">
-<label class="mf"><span>年が書かれていない日付の年</span><input type="number" id="year" min="2000" max="2100" style="width:7em"></label>
+<label class="mf"><span>年が書かれていない日付の年（空欄＝今日から見て直近の日付）</span><input type="number" id="year" min="2000" max="2100" style="width:7em" placeholder="自動"></label>
 <label class="mf"><span>集計する期間（月、空欄＝すべて）</span><span><input type="month" id="from"> 〜 <input type="month" id="to"></span></label>
 <label class="mf"><span>入金の行（銀行の給与など）</span><select id="incomeMode"><option value="skip">集計に入れない</option><option value="subtract">支出から差し引く</option></select></label>
 <label class="mf"><span>&nbsp;</span><span><input type="checkbox" id="dropDup" style="vertical-align:middle"> 別ファイルの同じ明細は1件にする</span></label>
