@@ -392,9 +392,9 @@
       "action": "workspace/d3/msstore-shoujou.md のとおり、Partner Center で名前「賞状・修了証の名前入れ一括印刷」を予約し、PWABuilder で https://genhayl-shop.pages.dev/shoujou/ の Windows 用パッケージを作り（App name を予約名と同じに）、提出する。終わったら inbox に『#20 やった』。見送るなら『#20 却下』",
       "reason": "経路の分かる購入はすべて Microsoft Store 経由（はがき宛名 11人）。2〜3月の卒業・年度末の表彰に間に合わせるため",
       "est_cost_jpy": 0,
-      "status": "pending",
+      "status": "done",
       "review": "ok: 費用0円。既存の開発者登録のまま。説明は商品の機能と一致、誇張・実績の表記なし。ウェブアプリはドメインの管理者（当社）が出す条件を満たし、同じ形の1本目は審査に合格済み",
-      "owner_note": ""
+      "owner_note": "2026-12-29 オーナーが提出（認定中）"
     },
     {
       "id": 21,
@@ -404,9 +404,9 @@
       "action": "Partner Center で名前を予約→PWABuilder で Windows 用を作る→提出。手順と画像は workspace/d3/msstore-gazou-shukusho.md（賞状と同じ手順）",
       "reason": "Store が最大の入口（14日 ref:msstore 380、はがき宛名の購入ボタンの34/35回が Store 経由）。季節に左右されない単機能の画像ツール",
       "est_cost_jpy": 0,
-      "status": "pending",
+      "status": "done",
       "review": "ok: Microsoft Store の規約の範囲（PWA の無料掲載、デジタル商品の外部決済の表示）。費用0円。誇大表現なし",
-      "owner_note": ""
+      "owner_note": "2026-12-29 オーナーが提出（認定中）"
     }
   ],
   "decisions": [

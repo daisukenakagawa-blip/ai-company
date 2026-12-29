@@ -52,10 +52,10 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 801,
-   "demo_views_14d": 236,
+   "views_14d": 850,
+   "demo_views_14d": 253,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 35,
+   "buy_clicks_14d": 41,
    "sales": {
     "orders": 18,
     "buyers": 16,
@@ -620,7 +620,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 5,
+   "views_14d": 6,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -716,13 +716,14 @@
    "developed": "未取得",
    "published": "未取得",
    "channels": [
+    "Microsoft Store",
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 13,
-   "demo_views_14d": 4,
+   "views_14d": 17,
+   "demo_views_14d": 6,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
+   "buy_clicks_14d": 1,
    "sales": {
     "orders": 0,
     "buyers": 0,
@@ -740,7 +741,7 @@
    "sets": [
     "宛名・印刷"
    ],
-   "inventory": "他の販売経路へ展開可（Microsoft Store 審査中（12/23 オーナーが提出））",
+   "inventory": "他の販売経路へ展開可（Microsoft Store 公開中（2026-12-29 オーナー確認））",
    "notes": "12/16 1件ずつ入力を追加 12/23 Microsoft Store に提出（審査中）"
   },
   {
@@ -752,6 +753,7 @@
    "developed": "2026-12-28",
    "published": "2026-12-28",
    "channels": [
+    "Microsoft Store",
     "自社ストア"
    ],
    "demo": true,
@@ -775,7 +777,7 @@
     "暮らし",
     "仕事・勤務"
    ],
-   "inventory": "新商品（Ver.5.0）・Microsoft Store 向け",
+   "inventory": "新商品（Ver.5.0）・Microsoft Store 認定中（2026-12-29 オーナーが提出）",
    "notes": "Ver.5.0。2026-12-28 オーナーの依頼：Microsoft Store の売れ筋（日本の個人開発の単機能の画像・PDF ツールが 480〜1,000円で上位）の調査から。申し込みフォームの容量制限・メール添付・お便り。既存の店の商品に画像の縮小は無い（重複なし）。Store への提出はオーナー作業"
   },
   {
@@ -926,6 +928,7 @@
    "developed": "2026-12-17",
    "published": "2026-12-17",
    "channels": [
+    "Microsoft Store",
     "自社ストア"
    ],
    "demo": true,
@@ -955,7 +958,7 @@
    "sets": [
     "宛名・印刷"
    ],
-   "inventory": "他の販売経路へ展開可（Microsoft Store 審査中（12/23 オーナーが提出、結果は未確認））",
+   "inventory": "他の販売経路へ展開可（Microsoft Store 公開中（2026-12-29 オーナー確認））",
    "notes": "Ver.5.0 売れた はがき宛名の横展開（68点）。判断 2027-02-28 12/23 年賀状じまいの文例2種（最後の年賀状・寒中見舞い）を追加"
   },
   {
@@ -1445,7 +1448,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 0,
+   "views_14d": 2,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1480,7 +1483,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 4,
+   "views_14d": 5,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -1917,7 +1920,7 @@
     "自社ストア"
    ],
    "demo": false,
-   "views_14d": 2,
+   "views_14d": 3,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2693,6 +2696,7 @@
    "developed": "2026-12-15",
    "published": "2026-12-15",
    "channels": [
+    "Microsoft Store",
     "自社ストア"
    ],
    "demo": true,
@@ -2716,7 +2720,7 @@
    "sets": [
     "イベント・行事"
    ],
-   "inventory": "",
+   "inventory": "他の販売経路へ展開可（Microsoft Store 認定中（2026-12-29 オーナーが提出））",
    "notes": "Ver.5.0 低コストの試作（55点）"
   },
   {
@@ -3217,6 +3221,7 @@
    "developed": "未取得",
    "published": "未取得",
    "channels": [
+    "Microsoft Store",
     "自社ストア"
    ],
    "demo": true,
@@ -3242,7 +3247,7 @@
    "sets": [
     "イベント・行事"
    ],
-   "inventory": "他の販売経路へ展開可（Microsoft Store 審査中（12/23 オーナーが提出、結果は未確認））",
+   "inventory": "他の販売経路へ展開可（Microsoft Store 公開中（2026-12-29 オーナー確認））",
    "notes": ""
   }
  ]
