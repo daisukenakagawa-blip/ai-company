@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
  "updated": "2026-12-30",
- "count_selling": 95,
+ "count_selling": 96,
  "products": [
   {
    "slug": "album-keisai",
@@ -512,6 +512,45 @@
    ],
    "inventory": "軽微な改善で販売可（無料で試せる部分が無い→お試し版の追加候補）",
    "notes": ""
+  },
+  {
+   "slug": "dageki-seiseki",
+   "name": "少年野球・ソフトボールの個人打撃成績（打率・出塁率・タイトル）",
+   "price_jpy": 300,
+   "payment_link": "plink_1Us8cLKA1rNhuXondcioYVnr",
+   "status": "販売中",
+   "developed": "2026-12-30",
+   "published": "2026-12-30",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1月",
+    "2月",
+    "3月",
+    "11月",
+    "12月"
+   ],
+   "sets": [
+    "学校・教室",
+    "イベント運営"
+   ],
+   "inventory": "新商品（Ver.5.0）",
+   "notes": "Ver.5.0。卒団式・納会（2〜3月・11〜12月）の表彰の準備。既存の kiroku-best（陸上・水泳の自己ベスト）とは別の計算（打率・出塁率・規定打席・タイトル）。タイトルの CSV は shoujou（賞状）に読み込める"
   },
   {
    "slug": "dankai-hyouka",
