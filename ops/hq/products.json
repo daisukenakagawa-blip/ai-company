@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
- "updated": "2026-12-29",
- "count_selling": 94,
+ "updated": "2026-12-30",
+ "count_selling": 95,
  "products": [
   {
    "slug": "album-keisai",
@@ -52,10 +52,10 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 850,
-   "demo_views_14d": 253,
+   "views_14d": 884,
+   "demo_views_14d": 264,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 41,
+   "buy_clicks_14d": 43,
    "sales": {
     "orders": 18,
     "buyers": 16,
@@ -720,8 +720,8 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 17,
-   "demo_views_14d": 6,
+   "views_14d": 18,
+   "demo_views_14d": 7,
    "demo_use_14d": 0,
    "buy_clicks_14d": 1,
    "sales": {
@@ -2267,6 +2267,41 @@
    ],
    "inventory": "",
    "notes": "Ver.5.0 売れた はがき宛名の横展開（64点）。判断 2027-04-30"
+  },
+  {
+   "slug": "pdf-ketsugo",
+   "name": "PDF の結合・分割・ページの抜き出し",
+   "price_jpy": 500,
+   "payment_link": "plink_1Us8QRKA1rNhuXontWwf0Lhv",
+   "status": "販売中",
+   "developed": "2026-12-30",
+   "published": "2026-12-30",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "通年"
+   ],
+   "sets": [
+    "暮らし",
+    "仕事・勤務"
+   ],
+   "inventory": "新商品（Ver.5.0）・Microsoft Store の提出物を用意（提出はオーナー作業）",
+   "notes": "Ver.5.0。Microsoft Store の売れ筋調査（2026-12-28：日本の個人開発の単機能の画像・PDF ツールが上位）から。店の既存商品に PDF の加工は無い（重複なし）。pdf-lib（MIT）を同梱、外部送信なし"
   },
   {
    "slug": "pikkingu",

@@ -165,6 +165,18 @@
       "type": "cost",
       "amount_jpy": 39,
       "memo": "Stripe 決済手数料 12/29 15:24 はがき宛名"
+    },
+    {
+      "date": "2026-12-30 06:53",
+      "type": "revenue",
+      "amount_jpy": 980,
+      "memo": "はがき宛名 12/29 20:24 gs-site（Stripe、新しい購入者）"
+    },
+    {
+      "date": "2026-12-30 06:53",
+      "type": "cost",
+      "amount_jpy": 39,
+      "memo": "Stripe 決済手数料 12/29 20:24 はがき宛名"
     }
   ],
   "approvals": [
