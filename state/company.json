@@ -153,6 +153,18 @@
       "type": "cost",
       "amount_jpy": 78,
       "memo": "Stripe 決済手数料 12/29 はがき宛名 2件"
+    },
+    {
+      "date": "2026-12-29 19:08",
+      "type": "revenue",
+      "amount_jpy": 980,
+      "memo": "はがき宛名 12/29 15:24（Stripe、新しい購入者。直前の1回は残高不足で失敗）"
+    },
+    {
+      "date": "2026-12-29 19:08",
+      "type": "cost",
+      "amount_jpy": 39,
+      "memo": "Stripe 決済手数料 12/29 15:24 はがき宛名"
     }
   ],
   "approvals": [
