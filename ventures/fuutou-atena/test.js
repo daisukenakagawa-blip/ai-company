@@ -64,3 +64,20 @@ ok("ずれの補正", () => {
   assert.ok(Math.abs(b.items[0].x - a.items[0].x - 1.5) < 1e-9 && Math.abs(b.items[0].y - a.items[0].y + 1) < 1e-9);
 });
 console.log(n + " tests passed");
+
+ok("2026-12-31 追加：長形40号・角形3号で5件がはみ出さず重ならない、返信用の「行」", () => {
+  ["naga40", "kaku3"].forEach(env => recs.forEach(r => {
+    const L = F.layout(r, { env, stamp: "請求書在中" });
+    L.items.forEach(it => assert.ok(inside(L, it), env + " はみ出し " + it.s));
+    const nm = L.items.filter(i => i.cls === "name"), others = L.items.filter(i => i.cls !== "name");
+    nm.forEach(a => others.forEach(b => assert.ok(!overlap(a, b), env + " 重なり " + a.s + "/" + b.s)));
+  }));
+  assert.strictEqual(F.frameOf({ env: "kaku3", frame: "auto" }), "none"); assert.strictEqual(F.frameOf({ env: "naga40", frame: "auto" }), "jis");
+  const rc = F.buildRecord(["", "100-0001", "東京都千代田区千代田1-1", "", "", "株式会社見本", ""], map, { keisho: "行" });
+  const L = F.layout(rc, { env: "naga3", keisho: "行" });
+  assert.ok(L.items.some(i => i.s === "行") && !L.items.some(i => i.s === "御中"));
+  const rp = F.buildRecord(["見本 太郎", "100-0001", "東京都千代田区千代田1-1", "", "", "", ""], map, { keisho: "行" });
+  assert.ok(F.layout(rp, { env: "naga3", keisho: "行" }).items.some(i => i.s === "行"));
+  assert.ok(F.layout(F.buildRecord(["", "100-0001", "東京都千代田区千代田1-1", "", "", "株式会社見本", ""], map, {}), { env: "naga3" }).items.some(i => i.s === "御中"));
+});
+console.log("2026-12-31 追加分 OK");

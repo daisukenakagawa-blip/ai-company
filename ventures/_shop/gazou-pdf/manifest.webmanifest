@@ -1,0 +1,31 @@
+{
+ "name": "画像・写真を PDF にまとめる",
+ "short_name": "画像を PDF に",
+ "description": "スマホで撮った書類の写真や JPEG・PNG を、好きな順に A4 などの PDF 1つに。並べ替え・回転・余白・画質。画像は送信しません。",
+ "lang": "ja",
+ "dir": "ltr",
+ "start_url": "/gazou-pdf/?ref=msstore",
+ "scope": "/gazou-pdf/",
+ "id": "/gazou-pdf/",
+ "display": "standalone",
+ "background_color": "#f7f7f5",
+ "theme_color": "#7c3aed",
+ "categories": [
+  "productivity",
+  "utilities"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

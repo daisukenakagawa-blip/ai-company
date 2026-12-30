@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>卒業文集の原稿の字数チェック・ページ割り付け お試し版</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+textarea{font-size:14px}table.rs{width:100%;border-collapse:collapse;font-size:13px;background:#fff}table.rs th,table.rs td{border:1px solid #e5e7eb;padding:5px 7px;text-align:left;vertical-align:top}
+td.n{text-align:right;white-space:nowrap}td.ok{color:#047857;white-space:nowrap}td.ng{color:#b91c1c;font-weight:700;white-space:nowrap}td.nt{font-size:12px;color:#92400e;min-width:10em}
+table.rs button{padding:4px 8px;font-size:12px;white-space:nowrap}
+.gkw{overflow-x:auto}.gk{display:grid;gap:0;border-top:1px solid #f9a8a8;border-left:1px solid #f9a8a8;width:max-content;background:#fff}
+.gk div{height:1.6em;border-right:1px solid #f9a8a8;border-bottom:1px solid #f9a8a8;text-align:center;font-size:15px;line-height:1.6em;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif}
+.gk .ln{font-size:10px;color:#9ca3af;font-family:sans-serif}.gk .hang{background:#fafafa;border-right-color:#e5e7eb}.gk .over{background:#fee2e2}.gk .sh{border-top:3px solid #ef4444}
+.pt{padding:12mm 10mm}.ph{font-size:9.5pt}.ph p{margin:0 0 2mm}.ph ul{margin:0 0 3mm;padding-left:5mm}.pt h3{font-size:15px;margin:0 0 4mm}table.pl{width:100%;border-collapse:collapse;font-size:9.5pt}table.pl th,table.pl td{border:1px solid #999;padding:1.2mm 1.5mm;text-align:left;vertical-align:top}table.pl td.n{text-align:right}table.pl td:not(.nt),table.pl th{white-space:nowrap}table.pl td.nt{font-size:8pt}
+</style>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>卒業文集の原稿の字数チェック・ページ割り付け お試し版</h1>
+<p class="lead">卒業文集の原稿を<b>全員分まとめて</b>貼り付けると、<b>原稿用紙で何行・何枚か</b>を数え、<b>多すぎる人・足りない人</b>、<b>未提出の人</b>、<b>ページの割り付け</b>を一覧にします。入力はこのブラウザの中だけで処理し、送信しません。</p>
+<p class="notice"><b>お試し版</b>：すべての機能を使えて、結果は先頭の3人分までです。 全部を作るには <a href="./">製品版（300円・買い切り）</a> をご購入ください。</p>
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 原稿（1人ごとに「■名前」の行から）</h2>
+<p class="note" style="margin:0 0 4px">「■名前」の次の行に「題名：〜」と書くと題名になります。Word の原稿は本文をコピーして貼り付けてください。テキストファイル（.txt）は何個でも選べます（ファイル名が名前になります）：<input type="file" id="file" multiple accept=".txt,text/plain"> <span id="picked"></span></p>
+<textarea id="src" rows="12" placeholder="■見本 花子&#10;題名：六年間の思い出&#10;　わたしが一番心に残っているのは…&#10;&#10;■見本 太郎&#10;題名：サッカー&#10;　ぼくは…"></textarea>
+<h2>2. 名簿（なくても使えます）</h2>
+<p class="note" style="margin:0 0 4px">1行に1人。Excel からの貼り付け（組・番号・名前の列）なら、いちばん右の列を名前として読みます。未提出の人と名前の書き間違いの候補を出し、名簿の順に並べます。</p>
+<textarea id="ros" rows="4" placeholder="6年1組,1,見本 花子&#10;6年1組,2,見本 太郎"></textarea>
+<h2>3. 原稿用紙と決まり</h2>
+<div class="row"><label class="mf"><span>1行の字数</span><input id="cols" type="number" min="5" max="40" value="20" style="width:5em"></label>
+<label class="mf"><span>1枚の行数</span><input id="lines" type="number" min="5" max="40" value="20" style="width:5em"></label>
+<label class="mf"><span>上限の枚数（0＝なし）</span><input id="maxSheets" type="number" min="0" max="20" step="0.5" value="2" style="width:6em"></label>
+<label class="mf"><span>下限</span><select id="minRate"><option value="0">なし</option><option value="0.5">上限の半分以上</option><option value="0.7">7割以上</option><option value="0.8">8割以上</option><option value="0.9">9割以上</option></select></label>
+<label class="mf"><span>題名と名前の行</span><select id="headLines"><option value="0">数えない</option><option value="1">1行を足す</option><option value="2" selected>2行を足す（題名1行・名前1行）</option></select></label></div>
+<div class="row"><label><input type="checkbox" id="hang" checked> 行頭に来た「、」「。」「」」は前の行の外にぶら下げる</label><label><input type="checkbox" id="halfPair" checked> 半角の英数字は2字で1マス</label><label><input type="checkbox" id="needTitle"> 題名がない原稿を知らせる</label></div>
+<h2>4. ページの割り付け</h2>
+<div class="row"><label class="mf"><span>文集の1ページの行数（空欄＝原稿用紙1枚）</span><input id="pageLines" type="number" min="1" max="200" style="width:7em" placeholder="例）40"></label>
+<label class="mf"><span>最初のページ番号</span><input id="start" type="number" min="1" value="1" style="width:5em"></label>
+<label class="mf"><span>1人の最低ページ数</span><input id="minPages" type="number" min="1" max="10" value="1" style="width:5em"></label>
+<label class="mf"><span>並べる順</span><select id="by"><option value="roster">名簿の順（名簿がなければ原稿の順）</option><option value="input">原稿の順</option></select></label></div>
+<div class="row"><label><input type="checkbox" id="even"> 1人ずつ偶数ページから始める（見開きにそろえる。間に白いページが入ります）</label></div>
+<p><button id="runBtn" class="big">字数を調べる</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div id="summary" class="noprint"></div>
+<div class="row noprint"><button id="csvBtn" disabled>CSV で保存（Excel で開けます）</button><button id="printBtn" class="sub">一覧を印刷する</button></div>
+<div class="tblw noprint"><table class="rs"><thead><tr><th>順</th><th>名前・題名</th><th>字数</th><th>行数</th><th>枚数</th><th>判定</th><th>ページ</th><th>注意</th><th></th></tr></thead><tbody id="tbody"></tbody></table></div>
+<div id="gk" class="noprint"></div>
+<p class="note noprint">印刷するのは一覧（A4・1枚24人）です。字数は空白と改行を除いた数、行数は原稿用紙に書いたときの行の数（段落の始まりは新しい行、空いた行も1行）です。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=3;</script>
+<script src="common.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+<script src="/gs.js" defer></script>
+</body>
+</html>

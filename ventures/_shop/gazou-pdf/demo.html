@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>画像・写真を PDF にまとめる お試し版</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+#drop{border:2px dashed #c4b5fd;border-radius:10px;padding:18px;text-align:center;background:#faf7ff}#drop.on{background:#ede9fe;border-color:#7c3aed}
+table.rs{width:100%;border-collapse:collapse;font-size:14px;background:#fff}table.rs th,table.rs td{border:1px solid #e5e7eb;padding:6px 8px;text-align:left;vertical-align:middle;word-break:break-all}
+table.rs td.nb{white-space:nowrap}table.rs button{padding:5px 9px;font-size:13px;margin:0 2px 2px 0}table.rs select{font-size:14px}
+td.th{width:64px;text-align:center}td.th img{max-width:56px;max-height:56px;display:block;margin:auto}
+.warnc{color:#b45309;font-size:12px}
+@media (max-width:600px){table.fl,table.fl tbody,table.fl tr,table.fl td{display:block;width:auto}table.fl thead{display:none}table.fl tr{border:1px solid #e5e7eb;margin-bottom:8px}table.fl td{border:0}td.th img{margin:0}}
+</style>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#7c3aed"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){});</script>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>画像・写真を PDF にまとめる お試し版</h1>
+<p class="lead">スマートフォンで撮った書類の写真や JPEG・PNG を、<b>好きな順に1つの PDF</b>にまとめます。<b>A4 などの用紙の大きさ</b>・<b>余白</b>・<b>回転</b>・<b>画質</b>を選べます。入力はこのブラウザの中だけで処理し、送信しません。</p>
+<p class="notice"><b>お試し版</b>：すべての機能を使えて、PDF にするのは先頭の3枚までです。 全部を作るには <a href="./">製品版（500円・買い切り）</a> をご購入ください。</p>
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 画像を選ぶ（上から順に1枚1ページ）</h2>
+<div id="drop"><p style="margin:0 0 6px">ここに画像（何枚でも）をドラッグするか、</p><input type="file" id="file" multiple accept="image/*,.heic,.heif"><p class="note" id="picked" style="margin:6px 0 0">画像が選ばれていません</p></div>
+<div class="tblw" id="ftbl" style="display:none"><table class="rs fl"><thead><tr><th>順</th><th>画像</th><th>ファイル</th><th>回転</th><th>並べ替え</th></tr></thead><tbody id="flist"></tbody></table>
+<p class="note"><button type="button" id="sortBtn" class="sub" style="padding:4px 8px;font-size:12px">ファイル名の順に並べる</button> <button type="button" id="clearBtn" class="sub" style="padding:4px 8px;font-size:12px">全部外す</button>　IMG_2 は IMG_10 より前になります。</p></div>
+<h2>2. 作り方</h2>
+<div class="row"><label class="mf"><span>用紙の大きさ</span><select id="size"><option value="a4">A4（210×297mm）</option><option value="b5">B5（182×257mm）</option><option value="a5">A5（148×210mm）</option><option value="a3">A3（297×420mm）</option><option value="hagaki">はがき（100×148mm）</option><option value="letter">レター（8.5×11インチ）</option><option value="fit">画像の縦横比のまま（長い辺 297mm）</option></select></label>
+<label class="mf"><span>向き</span><select id="orient"><option value="auto">画像に合わせる（横長の画像は横置き）</option><option value="portrait">すべて縦置き</option><option value="landscape">すべて横置き</option></select></label>
+<label class="mf"><span>余白</span><select id="margin"><option value="0">なし</option><option value="5">5mm</option><option value="10" selected>10mm</option><option value="15">15mm</option><option value="20">20mm</option></select></label>
+<label class="mf"><span>置き方</span><select id="fill"><option value="contain">画像の全体を収める</option><option value="cover">用紙いっぱいに（はみ出しは切る）</option></select></label></div>
+<div class="row"><label class="mf"><span>画質（ファイルの重さ）</span><select id="quality"><option value="high">高い（長い辺 3200 画素まで）</option><option value="std" selected>ふつう（2200 画素まで・おすすめ）</option><option value="small">軽く（1500 画素まで・メールに添付）</option></select></label>
+<label class="mf"><span>できあがり</span><select id="mode"><option value="one">1つの PDF にまとめる</option><option value="each">1枚ずつ別の PDF に</option></select></label>
+<label class="mf"><span>保存する名前（空欄なら自動）</span><input id="oname" style="width:14em" placeholder="例）領収書_12月"></label></div>
+<p class="note" id="fitNote" style="display:none">「画像の縦横比のまま」は、画像ごとにページの大きさが変わります（余白は外側に足します）。</p>
+<p class="note">写真の向き（スマートフォンで横にして撮ったなど）は自動で直します。それでも横を向いているときは、画像ごとに「回転」で直してください。画像は保存も送信もしません（作り方の設定だけこのブラウザに保存します）。</p>
+<p><button id="runBtn" class="big">PDF を作る</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="zipBtn" disabled>まとめて ZIP で保存</button><span class="note" id="count"></span></div>
+<div class="tblw"><table class="rs"><thead><tr><th>できた PDF</th><th></th></tr></thead><tbody id="list"></tbody></table></div>
+<p class="note noprint">できた PDF は画像を貼り付けたものです。文字の検索・コピー（OCR）はできません。透明な部分は白になります。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=3;</script>
+<script src="common.js"></script>
+<script src="pdf-lib.min.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+<script src="/gs.js" defer></script>
+</body>
+</html>

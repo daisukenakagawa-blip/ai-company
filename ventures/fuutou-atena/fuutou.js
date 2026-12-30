@@ -158,7 +158,9 @@
   var ENV = {
     naga3: { w: 120, h: 235, name: "長形3号（120×235mm）", frame: "jis" },
     naga4: { w: 90, h: 205, name: "長形4号（90×205mm）", frame: "jis" },
-    kaku2: { w: 240, h: 332, name: "角形2号（240×332mm）", frame: "none" }
+    naga40: { w: 90, h: 225, name: "長形40号（90×225mm）", frame: "jis" },
+    kaku2: { w: 240, h: 332, name: "角形2号（240×332mm）", frame: "none" },
+    kaku3: { w: 216, h: 277, name: "角形3号（216×277mm）", frame: "none" }
   };
   // 郵便番号枠：定形郵便物は上端から12mm・右端から8mm（日本郵便「郵便番号・バーコードマニュアル」、JIS）。
   // 枠の大きさと間隔は、はがき（atena-hagaki）と同じ 5.7×8.0mm・全幅47.7mm。右端からの距離で持つ
@@ -245,7 +247,7 @@
     var ntop = top + baseA * 1.4, nbottom = H - 22 + oy, nroom = nbottom - ntop;
     var baseN = Math.min(W * 0.14, 24), minN = Math.min(5, baseN * 0.5);
     if (rec.companyOnly) {
-      var cv = verticalText(rec.company, st), kv = "御中";
+      var cv = verticalText(rec.company, st), kv = /^(行|宛)$/.test(opt.keisho || "") ? opt.keisho : "御中";   // 返信用封筒（自分宛て）は「行」「宛」
       var fsC = fit(cv.length + 1 + kv.length, nroom, baseN, minN);
       var wc = fsC * 1.3, cxC = Math.min(W / 2 + ox, nameRight - wc / 2);
       items.push({ t: "col", x: cxC - wc / 2, y: ntop, w: wc, h: cv.length * fsC, fs: fsC, s: cv, cls: "name" });

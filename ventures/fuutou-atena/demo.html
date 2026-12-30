@@ -79,13 +79,13 @@ tr{cursor:pointer}tr.cur td{background:#ecfeff}tr.off td{color:#9ca3af}td.w,.wtx
 <section class="box" id="step3" hidden>
 <h2>3. 封筒と印刷の設定</h2>
 <div class="grid">
-<label class="mf"><span>封筒の大きさ</span><select id="env"><option value="naga3">長形3号（120×235mm・A4三つ折り）</option><option value="naga4">長形4号（90×205mm・B5三つ折り）</option><option value="kaku2">角形2号（240×332mm・A4そのまま）</option></select></label>
+<label class="mf"><span>封筒の大きさ</span><select id="env"><option value="naga3">長形3号（120×235mm・A4三つ折り）</option><option value="naga4">長形4号（90×205mm・B5三つ折り）</option><option value="naga40">長形40号（90×225mm・A4四つ折り）</option><option value="kaku2">角形2号（240×332mm・A4そのまま）</option><option value="kaku3">角形3号（216×277mm・B5そのまま）</option></select></label>
 <label class="mf"><span>郵便番号</span><select id="frame"><option value="auto">封筒に合わせる（長形は枠、角形は文字）</option><option value="jis">枠に合わせる：上端12mm・右端8mm（JIS）</option><option value="r18">枠に合わせる：上端18mm・右端18mm</option><option value="none">枠のない封筒：「〒123-4567」と文字で</option></select></label>
 <label class="mf"><span>表の左下の表示（朱色の枠）</span><select id="stamp"><option value="">なし</option><option>請求書在中</option><option>見積書在中</option><option>納品書在中</option><option>領収書在中</option><option>重要書類在中</option><option>履歴書在中</option><option>親展</option><option value="other">そのほか（入力）</option></select>
 <input type="text" id="stampText" maxlength="10" placeholder="例：案内状在中" hidden></label>
 <label class="mf"><span>番地などの数字</span><select id="numStyle"><option value="kanji">漢数字（一ー二ー三）</option><option value="zen">そのまま（１ー２ー３）</option></select></label>
 <label class="mf"><span>書体</span><select id="font"><option value="mincho">明朝体</option><option value="gothic">ゴシック体</option></select></label>
-<label class="mf"><span>敬称（敬称の列が空のとき）</span><select id="keisho"><option>様</option><option>殿</option><option>先生</option><option>さん</option></select></label>
+<label class="mf"><span>敬称（敬称の列が空のとき）</span><select id="keisho"><option>様</option><option>殿</option><option>先生</option><option>さん</option><option value="行">行（返信用封筒・自分宛て）</option><option value="宛">宛（返信用封筒・自分宛て）</option></select></label>
 <label class="mf"><span>ずれの補正：右へ（mm、左はマイナス）</span><input type="number" id="offX" value="0" step="0.5" min="-10" max="10"></label>
 <label class="mf"><span>ずれの補正：下へ（mm、上はマイナス）</span><input type="number" id="offY" value="0" step="0.5" min="-10" max="10"></label>
 </div>

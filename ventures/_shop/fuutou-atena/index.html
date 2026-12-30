@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>封筒の宛名印刷（長形3号・角形2号）ブラウザだけで・Mac でも｜GENHAYL</title>
-<meta name="description" content="請求書・案内を送る封筒（長形3号・長形4号・角形2号）に、Excel・CSV の住所録から宛名を1通1枚で縦書き印刷。会社名・部署・御中、「請求書在中」の朱色の表示、裏面の差出人に対応。インストール不要、住所録は送信しません。500円・買い切り、お試し版あり。">
+<meta name="description" content="請求書・案内を送る封筒（長形3号・長形4号・長形40号・角形2号・角形3号）に、Excel・CSV の住所録から宛名を1通1枚で縦書き印刷。会社名・部署・御中、「請求書在中」の朱色の表示、裏面の差出人に対応。インストール不要、住所録は送信しません。500円・買い切り、お試し版あり。">
 <style>
 body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f7f7f5;color:#1f2937;line-height:1.75}
 main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
@@ -20,12 +20,12 @@ table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{b
 
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#1d4ed8"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){});</script>
 
-<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "封筒の宛名印刷（縦書き）", "description": "請求書・案内を送る封筒（長形3号・長形4号・角形2号）に、Excel・CSV の住所録から宛名を1通1枚で縦書き印刷。会社名・部署・御中、「請求書在中」の朱色の表示、裏面の差出人に対応。インストール不要、住所録は送信しません。500円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/fuutou-atena/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "500", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/fuutou-atena/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
+<script type="application/ld+json" id="ld-product">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "封筒の宛名印刷（縦書き）", "description": "請求書・案内を送る封筒（長形3号・長形4号・長形40号・角形2号・角形3号）に、Excel・CSV の住所録から宛名を1通1枚で縦書き印刷。会社名・部署・御中、「請求書在中」の朱色の表示、裏面の差出人に対応。インストール不要、住所録は送信しません。500円・買い切り、お試し版あり。", "url": "https://genhayl-shop.pages.dev/fuutou-atena/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web ブラウザ（Chrome・Safari・Edge・Firefox）", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "500", "priceCurrency": "JPY", "url": "https://genhayl-shop.pages.dev/fuutou-atena/", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "GENHAYL", "url": "https://genhayl-shop.pages.dev/"}}</script>
 </head>
 <body>
 <main>
 <h1>封筒の宛名印刷（縦書き）</h1>
-<p>請求書・見積書・案内状を送る<b>封筒（長形3号・長形4号・角形2号）</b>に、Excel や CSV の住所録から宛名を直接印刷するツールです。1通1枚、縦書きで、会社名・部署・「御中」「様」、左下の「請求書在中」、裏面の差出人まで印刷できます。ソフトのインストールは不要で、<b>Mac でも Windows でも</b>、いつものブラウザで動きます。</p>
+<p>請求書・見積書・案内状を送る<b>封筒（長形3号・長形4号・長形40号・角形2号・角形3号）</b>に、Excel や CSV の住所録から宛名を直接印刷するツールです。1通1枚、縦書きで、会社名・部署・「御中」「様」、左下の「請求書在中」、裏面の差出人まで印刷できます。ソフトのインストールは不要で、<b>Mac でも Windows でも</b>、いつものブラウザで動きます。</p>
 
 <div class="price">500円（税込・買い切り）</div>
 <p><a class="buy" id="buy" href="/api/buy?p=fuutou-atena&amp;ref=direct&amp;to=https%3A%2F%2Fbuy.stripe.com%2F8x2bJ27SMdib3jCcAC1gs0l" rel="nofollow">購入する（Stripe）</a><a class="try" href="/restore.html?p=fuutou-atena">購入済みの方（製品版を開く）</a><a class="try" href="demo.html">無料のお試し版</a></p>
@@ -45,9 +45,10 @@ table{border-collapse:collapse;font-size:14px;background:#fff;width:100%}th,td{b
 <h2>できること</h2>
 <ul>
 <li><a href="../atena-hagaki/">はがきの宛名印刷</a>の「住所録を CSV で保存」で保存したファイルを、そのまま読み込めます（氏名・郵便番号・住所・建物名・連名・会社名の列を自動で合わせます）。年賀状と同じ住所録で、封筒やラベルも作れます</li>
-<li><b>封筒の大きさ</b>：長形3号（120×235mm、A4三つ折り）・長形4号（90×205mm、B5三つ折り）・角形2号（240×332mm、A4そのまま）。印刷の用紙の大きさも自動で合わせます</li>
+<li><b>封筒の大きさ</b>：長形3号（120×235mm、A4三つ折り）・長形4号（90×205mm、B5三つ折り）・長形40号（90×225mm、A4四つ折り）・角形2号（240×332mm、A4そのまま）・角形3号（216×277mm、B5そのまま）。印刷の用紙の大きさも自動で合わせます</li>
+<li><b>返信用封筒</b>：敬称を「行」「宛」にすると、自分宛ての返信用封筒（申込書・出欠の返送用）を作れます。会社名だけの宛名も「御中」ではなく「行」「宛」になります</li>
 <li><b>1件ずつ入力</b>：住所録のファイルが無いときは、画面で宛先を入力して印刷できます。入力した宛先は CSV で保存して、次回はそのファイルを読み込めます</li>
-<li><b>郵便番号</b>：長形は、日本郵便の示す定形郵便物の郵便番号枠の位置（上端から12mm・右端から8mm）に合わせて印刷。上端・右端から18mm の枠の封筒、枠のない封筒（「〒123-4567」と文字で）も選べます。角形2号は文字で印刷します</li>
+<li><b>郵便番号</b>：長形は、日本郵便の示す定形郵便物の郵便番号枠の位置（上端から12mm・右端から8mm）に合わせて印刷。上端・右端から18mm の枠の封筒、枠のない封筒（「〒123-4567」と文字で）も選べます。角形2号・角形3号は文字で印刷します</li>
 <li><b>会社あての宛名</b>：住所の左に会社名・部署・役職を並べ、氏名に「様」。会社名だけなら「御中」。敬称の列があればそれを使い、なければ「様」「殿」「先生」から選べます</li>
 <li><b>「請求書在中」などの表示</b>：表の左下に朱色の枠つきで。請求書・見積書・納品書・領収書・重要書類・履歴書の在中、親展、自由な文言（10文字まで）</li>
 <li><b>裏面の差出人</b>：住所・建物名・会社名・部署・氏名を、中央より左に縦書きで。郵便番号は「〒」つきの文字で。表と同じ通数をまとめて印刷します</li>
