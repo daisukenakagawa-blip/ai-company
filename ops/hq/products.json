@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
  "updated": "2026-12-31",
- "count_selling": 96,
+ "count_selling": 98,
  "products": [
   {
    "slug": "album-keisai",
@@ -57,12 +57,12 @@
    "demo_use_14d": 0,
    "buy_clicks_14d": 47,
    "sales": {
-    "orders": 18,
-    "buyers": 16,
-    "revenue_jpy": 17640,
-    "fees_jpy": 702,
+    "orders": 23,
+    "buyers": 21,
+    "revenue_jpy": 22540,
+    "fees_jpy": 897,
     "refunds_jpy": 0,
-    "as_of": "2026-12-29 朝（Stripe 実測。決済手数料 39円×18、Radar 手数料は別）"
+    "as_of": "2026-12-31 朝（Stripe 実測。決済手数料 39円×23、Radar 手数料は別）"
    },
    "grade": "成長候補",
    "seasons": [
@@ -246,6 +246,40 @@
    ],
    "inventory": "そのまま販売可",
    "notes": ""
+  },
+  {
+   "slug": "bunshu-jisu",
+   "name": "卒業文集の原稿の字数チェック・ページ割り付け",
+   "price_jpy": 300,
+   "payment_link": "plink_1UsUytKA1rNhuXontcexl717",
+   "status": "販売中",
+   "developed": "2026-12-31",
+   "published": "2026-12-31",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1〜3月"
+   ],
+   "sets": [
+    "学校・園・PTA"
+   ],
+   "inventory": "新商品（Ver.5.0）",
+   "notes": "Ver.5.0。1〜2月の卒業文集の原稿集めの先回り。既存に文章の字数・原稿用紙の行数を数える道具は無い（komei-daihon・album-keisai は名簿の道具）"
   },
   {
    "slug": "chumon-shukei",
@@ -764,14 +798,14 @@
    "demo_use_14d": 0,
    "buy_clicks_14d": 2,
    "sales": {
-    "orders": 0,
-    "buyers": 0,
-    "revenue_jpy": 0,
-    "fees_jpy": 0,
+    "orders": 1,
+    "buyers": 1,
+    "revenue_jpy": 500,
+    "fees_jpy": 20,
     "refunds_jpy": 0,
-    "as_of": "未取得"
+    "as_of": "2026-12-31 朝（Stripe 実測。12/30 17:21 Store のアプリから〔gs-app-platform〕）"
    },
-   "grade": "未検証",
+   "grade": "需要兆候",
    "seasons": [
     "12月",
     "3月",
@@ -782,6 +816,41 @@
    ],
    "inventory": "他の販売経路へ展開可（Microsoft Store 公開中（2026-12-29 オーナー確認））",
    "notes": "12/16 1件ずつ入力を追加 12/23 Microsoft Store に提出（審査中）"
+  },
+  {
+   "slug": "gazou-pdf",
+   "name": "画像・写真を PDF にまとめる",
+   "price_jpy": 500,
+   "payment_link": "plink_1UsUu5KA1rNhuXonirCkk5Wj",
+   "status": "販売中",
+   "developed": "2026-12-31",
+   "published": "2026-12-31",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "通年"
+   ],
+   "sets": [
+    "暮らし",
+    "仕事・勤務"
+   ],
+   "inventory": "新商品（Ver.5.0）・PWA の一式つき（Microsoft Store の提出物を用意、提出はオーナー作業）",
+   "notes": "Ver.5.0。Microsoft Store の売れ筋（単機能のファイル道具）。pdf-ketsugo は画像から PDF を作れない（できないことに明記していた）・gazou-shukusho は PDF を作らない（重複なし）。pdf-lib（MIT）同梱、外部送信なし"
   },
   {
    "slug": "gazou-shukusho",
@@ -3323,75 +3392,6 @@
    ],
    "inventory": "他の販売経路へ展開可（Microsoft Store 公開中（2026-12-29 オーナー確認））",
    "notes": ""
-  },
-  {
-   "channels": [
-    "自社ストア"
-   ],
-   "demo": true,
-   "views_14d": 0,
-   "demo_views_14d": 0,
-   "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
-   "sales": {
-    "orders": 0,
-    "buyers": 0,
-    "revenue_jpy": 0,
-    "fees_jpy": 0,
-    "refunds_jpy": 0,
-    "as_of": "未取得"
-   },
-   "grade": "未検証",
-   "status": "販売中",
-   "developed": "2026-12-31",
-   "slug": "gazou-pdf",
-   "name": "画像・写真を PDF にまとめる",
-   "price_jpy": 500,
-   "payment_link": "plink_1UsUu5KA1rNhuXonirCkk5Wj",
-   "seasons": [
-    "通年"
-   ],
-   "sets": [
-    "暮らし",
-    "仕事・勤務"
-   ],
-   "inventory": "新商品（Ver.5.0）・PWA の一式つき（Microsoft Store の提出物を用意、提出はオーナー作業）",
-   "notes": "Ver.5.0。Microsoft Store の売れ筋（単機能のファイル道具）。pdf-ketsugo は画像から PDF を作れない（できないことに明記していた）・gazou-shukusho は PDF を作らない（重複なし）。pdf-lib（MIT）同梱、外部送信なし",
-   "published": "2026-12-31"
-  },
-  {
-   "channels": [
-    "自社ストア"
-   ],
-   "demo": true,
-   "views_14d": 0,
-   "demo_views_14d": 0,
-   "demo_use_14d": 0,
-   "buy_clicks_14d": 0,
-   "sales": {
-    "orders": 0,
-    "buyers": 0,
-    "revenue_jpy": 0,
-    "fees_jpy": 0,
-    "refunds_jpy": 0,
-    "as_of": "未取得"
-   },
-   "grade": "未検証",
-   "status": "販売中",
-   "developed": "2026-12-31",
-   "slug": "bunshu-jisu",
-   "name": "卒業文集の原稿の字数チェック・ページ割り付け",
-   "price_jpy": 300,
-   "payment_link": "plink_1UsUytKA1rNhuXontcexl717",
-   "seasons": [
-    "1〜3月"
-   ],
-   "sets": [
-    "学校・園・PTA"
-   ],
-   "inventory": "新商品（Ver.5.0）",
-   "notes": "Ver.5.0。1〜2月の卒業文集の原稿集めの先回り。既存に文章の字数・原稿用紙の行数を数える道具は無い（komei-daihon・album-keisai は名簿の道具）",
-   "published": "2026-12-31"
   }
  ]
 }
