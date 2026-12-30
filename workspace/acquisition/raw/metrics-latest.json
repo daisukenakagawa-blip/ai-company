@@ -1,15 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-01",
-   "pv": 0,
-   "entries": 0,
-   "buy": 0,
-   "demo_use": 0,
-   "owner": 0,
-   "capped": false
-  },
-  {
    "date": "2026-11-02",
    "pv": 0,
    "entries": 0,
@@ -533,29 +524,38 @@
   },
   {
    "date": "2026-12-30",
-   "pv": 63,
-   "entries": 47,
+   "pv": 77,
+   "entries": 57,
    "buy": 3,
+   "demo_use": 0,
+   "owner": 0,
+   "capped": false
+  },
+  {
+   "date": "2026-12-31",
+   "pv": 4,
+   "entries": 3,
+   "buy": 0,
    "demo_use": 0,
    "owner": 0,
    "capped": false
   }
  ],
  "total": {
-  "pv": 1649,
-  "entries": 1145,
+  "pv": 1667,
+  "entries": 1158,
   "buy": 55,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 949,
-  "/atena-hagaki/demo.html": 282,
+  "/atena-hagaki/": 958,
+  "/atena-hagaki/demo.html": 283,
   "/": 145,
-  "/atena-hagaki/tool.html": 67,
-  "/fuutou-atena/": 20,
+  "/atena-hagaki/tool.html": 71,
+  "/fuutou-atena/": 23,
   "/hagaki-bunmen/": 8,
-  "/fuutou-atena/demo.html": 7,
+  "/fuutou-atena/demo.html": 8,
   "/fukusu-sentaku/": 6,
   "/warikan-keisha/": 6,
   "/kibou-kyuu/": 5,
@@ -611,11 +611,11 @@
   "/v2/keys/": 1
  },
  "sources": {
-  "（直接・不明）": 635,
-  "ref:msstore": 448,
+  "（直接・不明）": 640,
+  "ref:msstore": 455,
   "buy.stripe.com": 22,
   "ref:x": 15,
-  "platform": 12,
+  "platform": 13,
   "www.google.com": 8,
   "www.google.co.jp": 2,
   "www.baidu.com": 1,
@@ -623,7 +623,7 @@
   "bing.com": 1
  },
  "countries": {
-  "JP": 947,
+  "JP": 960,
   "US": 100,
   "GB": 20,
   "PL": 17,
@@ -647,10 +647,10 @@
   "AE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 925,
+  "/atena-hagaki/": 934,
   "/": 136,
-  "/atena-hagaki/tool.html": 23,
-  "/fuutou-atena/": 11,
+  "/atena-hagaki/tool.html": 24,
+  "/fuutou-atena/": 14,
   "/warikan-keisha/": 4,
   "/atena-hagaki/demo.html": 3,
   "/kaikei-houkoku/": 3,
@@ -691,11 +691,11 @@
   "/fuutou-atena/tool.html": 1
  },
  "source_country": {
-  "（直接・不明） JP": 438,
-  "ref:msstore JP": 406,
+  "（直接・不明） JP": 443,
+  "ref:msstore JP": 413,
   "（直接・不明） US": 39,
   "buy.stripe.com JP": 21,
-  "platform JP": 12,
+  "platform JP": 13,
   "ref:msstore GB": 8,
   "ref:x US": 7,
   "（直接・不明） GB": 4,
@@ -741,6 +741,6 @@
   "app-platform /fuutou-atena/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-30T09:55:07+00:00",
- "trigger": "schedule"
+ "saved_at": "2026-12-30T22:10:00+00:00",
+ "trigger": "push"
 }
