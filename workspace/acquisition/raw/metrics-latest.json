@@ -533,27 +533,27 @@
   },
   {
    "date": "2026-12-30",
-   "pv": 38,
-   "entries": 27,
-   "buy": 0,
+   "pv": 63,
+   "entries": 47,
+   "buy": 3,
    "demo_use": 0,
    "owner": 0,
    "capped": false
   }
  ],
  "total": {
-  "pv": 1624,
-  "entries": 1125,
-  "buy": 52,
+  "pv": 1649,
+  "entries": 1145,
+  "buy": 55,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 933,
-  "/atena-hagaki/demo.html": 280,
+  "/atena-hagaki/": 949,
+  "/atena-hagaki/demo.html": 282,
   "/": 145,
-  "/atena-hagaki/tool.html": 64,
-  "/fuutou-atena/": 18,
+  "/atena-hagaki/tool.html": 67,
+  "/fuutou-atena/": 20,
   "/hagaki-bunmen/": 8,
   "/fuutou-atena/demo.html": 7,
   "/fukusu-sentaku/": 6,
@@ -604,18 +604,18 @@
   "/kigen-ichiran/": 2,
   "/shiki-shidai/": 2,
   "/uketsuke-meibo/": 2,
+  "/fuutou-atena/tool.html": 2,
   "/.git/": 1,
   "/admin/backup/": 1,
   "/v1/kv/": 1,
-  "/v2/keys/": 1,
-  "/_profiler/": 1
+  "/v2/keys/": 1
  },
  "sources": {
-  "（直接・不明）": 627,
-  "ref:msstore": 439,
-  "buy.stripe.com": 20,
+  "（直接・不明）": 635,
+  "ref:msstore": 448,
+  "buy.stripe.com": 22,
   "ref:x": 15,
-  "platform": 11,
+  "platform": 12,
   "www.google.com": 8,
   "www.google.co.jp": 2,
   "www.baidu.com": 1,
@@ -623,7 +623,7 @@
   "bing.com": 1
  },
  "countries": {
-  "JP": 927,
+  "JP": 947,
   "US": 100,
   "GB": 20,
   "PL": 17,
@@ -647,10 +647,10 @@
   "AE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 909,
+  "/atena-hagaki/": 925,
   "/": 136,
-  "/atena-hagaki/tool.html": 22,
-  "/fuutou-atena/": 9,
+  "/atena-hagaki/tool.html": 23,
+  "/fuutou-atena/": 11,
   "/warikan-keisha/": 4,
   "/atena-hagaki/demo.html": 3,
   "/kaikei-houkoku/": 3,
@@ -687,14 +687,15 @@
   "/gomi-calendar/tool.html": 1,
   "/fukusu-sentaku/": 1,
   "/kibou-kyuu/": 1,
-  "/kakaku-kaitei/": 1
+  "/kakaku-kaitei/": 1,
+  "/fuutou-atena/tool.html": 1
  },
  "source_country": {
-  "（直接・不明） JP": 430,
-  "ref:msstore JP": 397,
+  "（直接・不明） JP": 438,
+  "ref:msstore JP": 406,
   "（直接・不明） US": 39,
-  "buy.stripe.com JP": 19,
-  "platform JP": 11,
+  "buy.stripe.com JP": 21,
+  "platform JP": 12,
   "ref:msstore GB": 8,
   "ref:x US": 7,
   "（直接・不明） GB": 4,
@@ -715,18 +716,18 @@
   "（直接・不明） HK": 1
  },
  "events": {
-  "buy /atena-hagaki/": 45,
+  "buy /atena-hagaki/": 47,
+  "buy /fuutou-atena/": 2,
   "buy /gomi-calendar/": 1,
   "buy /bingo-card/": 1,
   "buy /furusato-onestop/": 1,
   "buy /yakuin-point/": 1,
   "buy /golf-compe/": 1,
-  "buy /tournament/": 1,
-  "buy /fuutou-atena/": 1
+  "buy /tournament/": 1
  },
  "buy_sources": {
   "msstore /atena-hagaki/": 24,
-  "app-direct /atena-hagaki/": 14,
+  "app-direct /atena-hagaki/": 16,
   "app-site /atena-hagaki/": 5,
   "direct /atena-hagaki/": 1,
   "direct /gomi-calendar/": 1,
@@ -736,9 +737,10 @@
   "owner-check /golf-compe/": 1,
   "owner-check /tournament/": 1,
   "app-site /fuutou-atena/": 1,
-  "site /atena-hagaki/": 1
+  "site /atena-hagaki/": 1,
+  "app-platform /fuutou-atena/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2026-12-30T03:31:29+00:00",
+ "saved_at": "2026-12-30T09:55:07+00:00",
  "trigger": "schedule"
 }
