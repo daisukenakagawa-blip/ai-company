@@ -2377,6 +2377,44 @@
    "notes": "Ver.5.0 売れた はがき宛名の横展開（64点）。判断 2027-04-30"
   },
   {
+   "slug": "pdf-bangou",
+   "name": "PDF にページ番号・文字・スタンプを入れる",
+   "price_jpy": 500,
+   "payment_link": "plink_1UsrN2KA1rNhuXonq4m0ksTE",
+   "status": "販売中",
+   "developed": "2027-01-01",
+   "published": "2027-01-01",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "通年",
+    "1月",
+    "2月",
+    "3月"
+   ],
+   "sets": [
+    "暮らし",
+    "仕事・勤務"
+   ],
+   "inventory": "新商品（Ver.5.0）・PWA の一式つき（Microsoft Store の提出物を用意、提出はオーナー作業）",
+   "notes": "Ver.5.0。Store の売れ筋（単機能のファイル道具）。pdf-ketsugo（結合・分割）と機能が重ならない（番号・文字の書き込みは既存に無い）。pdf-lib（MIT）同梱、外部送信なし"
+  },
+  {
    "slug": "pdf-ketsugo",
    "name": "PDF の結合・分割・ページの抜き出し",
    "price_jpy": 500,

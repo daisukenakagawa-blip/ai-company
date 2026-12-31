@@ -1,0 +1,31 @@
+{
+ "name": "PDF にページ番号・文字・スタンプを入れる",
+ "short_name": "PDF にページ番号・スタンプ",
+ "description": "PDF にページ番号（表紙を飛ばす・通し番号）と「社外秘」「控え」などの文字・透かしを入れます。PDF は送信しません。",
+ "lang": "ja",
+ "dir": "ltr",
+ "start_url": "/pdf-bangou/?ref=msstore",
+ "scope": "/pdf-bangou/",
+ "id": "/pdf-bangou/",
+ "display": "standalone",
+ "background_color": "#f7f7f5",
+ "theme_color": "#1d4ed8",
+ "categories": [
+  "productivity",
+  "utilities"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
