@@ -81,3 +81,14 @@ ok("2026-12-31 追加：長形40号・角形3号で5件がはみ出さず重な�
   assert.ok(F.layout(F.buildRecord(["", "100-0001", "東京都千代田区千代田1-1", "", "", "株式会社見本", ""], map, {}), { env: "naga3" }).items.some(i => i.s === "御中"));
 });
 console.log("2026-12-31 追加分 OK");
+
+ok("2027-01-01 追加：洋形2号・角形20号で5件がはみ出さず重ならない", () => {
+  ["you2", "kaku20"].forEach(env => recs.forEach(r => {
+    const L = F.layout(r, { env, stamp: "在中" });
+    L.items.forEach(it => assert.ok(inside(L, it), env + " はみ出し " + it.s));
+    const nm = L.items.filter(i => i.cls === "name"), others = L.items.filter(i => i.cls !== "name");
+    nm.forEach(a => others.forEach(b => assert.ok(!overlap(a, b), env + " 重なり " + a.s + "/" + b.s)));
+  }));
+  assert.strictEqual(F.frameOf({ env: "you2", frame: "auto" }), "jis"); assert.strictEqual(F.frameOf({ env: "kaku20", frame: "auto" }), "none");
+});
+console.log(n + " tests passed");

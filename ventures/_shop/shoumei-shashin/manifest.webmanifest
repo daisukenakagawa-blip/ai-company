@@ -1,0 +1,31 @@
+{
+ "name": "証明写真のサイズに切り抜き・L判に並べて印刷",
+ "short_name": "証明写真のサイズに切り抜き",
+ "description": "スマホの写真を 30×40・35×45mm などに切り抜き、L判・A4 に並べた画像に。写真は送信しません。",
+ "lang": "ja",
+ "dir": "ltr",
+ "start_url": "/shoumei-shashin/?ref=msstore",
+ "scope": "/shoumei-shashin/",
+ "id": "/shoumei-shashin/",
+ "display": "standalone",
+ "background_color": "#f7f7f5",
+ "theme_color": "#0369a1",
+ "categories": [
+  "productivity",
+  "utilities"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

@@ -2905,6 +2905,45 @@
    "notes": "Ver.5.0 低コストの試作（55点）"
   },
   {
+   "slug": "shoumei-shashin",
+   "name": "証明写真のサイズに切り抜き・L判に並べて印刷",
+   "price_jpy": 300,
+   "payment_link": "plink_1UsrU8KA1rNhuXonTxD1ytcj",
+   "status": "販売中",
+   "developed": "2027-01-01",
+   "published": "2027-01-01",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "1月",
+    "2月",
+    "3月",
+    "4月"
+   ],
+   "sets": [
+    "暮らし",
+    "学校・教室",
+    "仕事・勤務"
+   ],
+   "inventory": "新商品（Ver.5.0）・PWA の一式つき（Microsoft Store の提出物を用意、提出はオーナー作業）",
+   "notes": "Ver.5.0。受験の願書・就活（3月）・新生活の申請の先回り。既存に写真の切り抜き・面付けは無い（gazou-shukusho は縮小、gazou-pdf は PDF 化）。外部送信なし"
+  },
+  {
    "slug": "shusseki-ritsu",
    "name": "出欠表の出席率の集計",
    "price_jpy": 500,
