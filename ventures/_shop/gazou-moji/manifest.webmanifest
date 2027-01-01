@@ -1,0 +1,31 @@
+{
+ "name": "画像に文字・日付・ロゴを一括で入れる",
+ "short_name": "画像に文字・日付を入れる",
+ "description": "写真にまとめて撮影日・「© 店名」・「見本」の透かし・ロゴを入れて ZIP で保存。画像は送信しません。",
+ "lang": "ja",
+ "dir": "ltr",
+ "start_url": "/gazou-moji/?ref=msstore",
+ "scope": "/gazou-moji/",
+ "id": "/gazou-moji/",
+ "display": "standalone",
+ "background_color": "#f7f7f5",
+ "theme_color": "#0369a1",
+ "categories": [
+  "productivity",
+  "utilities"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

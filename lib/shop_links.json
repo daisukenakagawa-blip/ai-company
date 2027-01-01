@@ -1,4 +1,14 @@
 {
+ "plink_1UtDu4KA1rNhuXonFcWqZ20E": {
+  "slug": "gazou-moji",
+  "amount": 500,
+  "currency": "jpy"
+ },
+ "plink_1UtDu5KA1rNhuXonGZ5e5HFh": {
+  "slug": "pdf-gazou",
+  "amount": 500,
+  "currency": "jpy"
+ },
  "plink_1UsrU8KA1rNhuXonTxD1ytcj": {
   "slug": "shoumei-shashin",
   "amount": 300,

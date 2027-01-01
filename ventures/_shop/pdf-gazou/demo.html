@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDF を画像（PNG・JPEG）に変換 お試し版</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+#drop{border:2px dashed #93c5fd;border-radius:10px;padding:18px;text-align:center;background:#f8fbff}#drop.on{background:#e0f2fe;border-color:#0369a1}
+.pre{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.pre button{font-size:13px;padding:6px 10px}
+table.rs{width:100%;border-collapse:collapse;font-size:14px;background:#fff}table.rs th,table.rs td{border:1px solid #e5e7eb;padding:6px 8px;text-align:left;vertical-align:top;word-break:break-all}table.rs td:last-child{width:5em;white-space:nowrap}table.rs td:first-child{width:110px}
+img.th{max-width:100px;max-height:120px;display:block;border:1px solid #e5e7eb}
+.warnc{color:#b45309;font-size:12px}
+</style>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0369a1"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){});</script>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>PDF を画像（PNG・JPEG）に変換 お試し版</h1>
+<p class="lead">PDF を<b>ページごとに画像（PNG・JPEG）</b>にして、<b>ZIP でまとめて保存</b>します。解像度（dpi）とページを選べます。入力はこのブラウザの中だけで処理し、送信しません。</p>
+<p class="notice"><b>お試し版</b>：すべての機能を使えて、変換できるのは最初の3ページまでです。 全部を作るには <a href="./">製品版（500円・買い切り）</a> をご購入ください。</p>
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. PDF を選ぶ</h2>
+<div id="drop"><p style="margin:0 0 6px">ここに PDF（いくつでも）をドラッグするか、</p><input type="file" id="file" multiple accept="application/pdf,.pdf"><p class="note" id="picked" style="margin:6px 0 0">PDF が選ばれていません</p></div>
+<h2>2. 画像の細かさと形式</h2>
+<div class="pre"><span class="note" style="align-self:center">よく使う設定：</span>
+<button type="button" class="sub" data-preset="dpi|150|image/png">資料・スライドに貼る（150dpi・PNG）</button>
+<button type="button" class="sub" data-preset="dpi|300|image/png">印刷・細かい文字（300dpi・PNG）</button>
+<button type="button" class="sub" data-preset="long|1600|image/jpeg">LINE・メール・SNS に送る（長い辺 1600px・JPEG）</button>
+<button type="button" class="sub" data-preset="width|1200|image/jpeg">ホームページ・ブログ（幅 1200px・JPEG）</button></div>
+<div class="row"><label class="mf"><span>大きさの決め方</span><select id="mode"><option value="dpi">解像度（dpi）</option><option value="long">長い辺のピクセル</option><option value="width">幅のピクセル</option></select></label>
+<label class="mf"><span>値（dpi なら 72〜600）</span><input id="value" type="number" min="16" step="1" value="150" style="width:7em"></label>
+<label class="mf"><span>形式</span><select id="fmt"><option value="image/png">PNG（文字・図がくっきり）</option><option value="image/jpeg">JPEG（写真・小さいファイル）</option><option value="image/webp">WebP</option></select></label>
+<label class="mf"><span>画質（JPEG・WebP、30〜100）</span><input id="quality" type="number" min="30" max="100" value="90" style="width:5em"></label></div>
+<h2>3. 変換するページ</h2>
+<div class="row"><label class="mf" style="flex:1;min-width:14em"><span>空欄なら全部。例）1-3, 5, 8-　最後　奇数　偶数</span><input id="pages" placeholder="全部"></label></div>
+<p class="note">A4 の1ページは、150dpi で 1240×1754、300dpi で 2480×3508 ピクセルになります。設定だけこのブラウザに保存されます。PDF は保存も送信もしません。</p>
+<p><button id="runBtn" class="big">画像に変換する</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="zipBtn" disabled>まとめて ZIP で保存</button><span class="note" id="count"></span></div>
+<div class="tblw"><table class="rs"><thead><tr><th>画像</th><th>ファイル</th><th></th></tr></thead><tbody id="list"></tbody></table></div>
+<p class="note noprint">画像のファイル名は「元の PDF の名前_p01.png」のように、ページの番号が付きます。元の PDF は変わりません。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=3;</script>
+<script src="common.js"></script>
+<script src="range.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+<script src="/gs.js" defer></script>
+</body>
+</html>

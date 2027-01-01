@@ -1,7 +1,7 @@
 {
  "_note": "商品台帳（Ver.5.0 GENHAYL BUSINESS INTELLIGENCE DATABASE の商品の部）。",
- "updated": "2027-01-01",
- "count_selling": 100,
+ "updated": "2027-01-02",
+ "count_selling": 102,
  "products": [
   {
    "slug": "album-keisai",
@@ -52,17 +52,17 @@
     "Microsoft Store"
    ],
    "demo": true,
-   "views_14d": 1000,
-   "demo_views_14d": 294,
+   "views_14d": 1068,
+   "demo_views_14d": 312,
    "demo_use_14d": 0,
-   "buy_clicks_14d": 50,
+   "buy_clicks_14d": 51,
    "sales": {
-    "orders": 24,
-    "buyers": 22,
-    "revenue_jpy": 23520,
-    "fees_jpy": 936,
+    "orders": 25,
+    "buyers": 23,
+    "revenue_jpy": 24500,
+    "fees_jpy": 975,
     "refunds_jpy": 0,
-    "as_of": "2027-01-01 朝（Stripe 実測。決済手数料 39円×24、Radar 手数料は別）"
+    "as_of": "2027-01-02 朝（Stripe 実測。決済手数料 39円×25、Radar 手数料は別。1/1 17:34 gs-msstore 新しい購入者）"
    },
    "grade": "成長候補",
    "seasons": [
@@ -818,6 +818,41 @@
    "notes": "12/16 1件ずつ入力を追加 12/23 Microsoft Store に提出（審査中）"
   },
   {
+   "slug": "gazou-moji",
+   "name": "画像に文字・日付・ロゴを一括で入れる（透かし・撮影日）",
+   "price_jpy": 500,
+   "payment_link": "plink_1UtDu4KA1rNhuXonFcWqZ20E",
+   "status": "販売中",
+   "developed": "2027-01-02",
+   "published": "2027-01-02",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "通年"
+   ],
+   "sets": [
+    "暮らし",
+    "仕事・勤務"
+   ],
+   "inventory": "新商品（Ver.5.0）・PWA の一式つき（Microsoft Store の提出物を用意、提出はオーナー作業）",
+   "notes": "Ver.5.0（50点）。Store の売れ筋（単機能の画像道具）。gazou-shukusho（縮小）・shoumei-shashin（切り抜き）と機能が重ならない（文字・日付・ロゴの書き込みは既存に無い）。Exif の撮影日を自前で読む、外部送信なし"
+  },
+  {
    "slug": "gazou-pdf",
    "name": "画像・写真を PDF にまとめる",
    "price_jpy": 500,
@@ -1040,8 +1075,8 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 9,
-   "demo_views_14d": 0,
+   "views_14d": 11,
+   "demo_views_14d": 3,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
    "sales": {
@@ -2097,7 +2132,7 @@
     "自社ストア"
    ],
    "demo": true,
-   "views_14d": 3,
+   "views_14d": 4,
    "demo_views_14d": 0,
    "demo_use_14d": 0,
    "buy_clicks_14d": 0,
@@ -2413,6 +2448,41 @@
    ],
    "inventory": "新商品（Ver.5.0）・PWA の一式つき（Microsoft Store の提出物を用意、提出はオーナー作業）",
    "notes": "Ver.5.0。Store の売れ筋（単機能のファイル道具）。pdf-ketsugo（結合・分割）と機能が重ならない（番号・文字の書き込みは既存に無い）。pdf-lib（MIT）同梱、外部送信なし"
+  },
+  {
+   "slug": "pdf-gazou",
+   "name": "PDF を画像（PNG・JPEG）に変換",
+   "price_jpy": 500,
+   "payment_link": "plink_1UtDu5KA1rNhuXonGZ5e5HFh",
+   "status": "販売中",
+   "developed": "2027-01-02",
+   "published": "2027-01-02",
+   "channels": [
+    "自社ストア"
+   ],
+   "demo": true,
+   "views_14d": 0,
+   "demo_views_14d": 0,
+   "demo_use_14d": 0,
+   "buy_clicks_14d": 0,
+   "sales": {
+    "orders": 0,
+    "buyers": 0,
+    "revenue_jpy": 0,
+    "fees_jpy": 0,
+    "refunds_jpy": 0,
+    "as_of": "未取得"
+   },
+   "grade": "未検証",
+   "seasons": [
+    "通年"
+   ],
+   "sets": [
+    "暮らし",
+    "仕事・勤務"
+   ],
+   "inventory": "新商品（Ver.5.0）・PWA の一式つき（Microsoft Store の提出物を用意、提出はオーナー作業）",
+   "notes": "Ver.5.0（52点）。Store の売れ筋（単機能のファイル道具）。gazou-pdf（画像→PDF）の逆で重ならない。pdf.js 5.4.530（Apache-2.0）同梱、パスワード・印刷/コピー制限の PDF は変換しない、外部送信なし"
   },
   {
    "slug": "pdf-ketsugo",

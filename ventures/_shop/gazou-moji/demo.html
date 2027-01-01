@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>画像に文字・日付・ロゴを一括で入れる（透かし・撮影日） お試し版</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;margin:16px 0 8px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:14px;cursor:pointer}
+button.sub{background:#fff;color:var(--accent);border:1px solid var(--accent)}button.big{font-size:16px;padding:11px 20px}
+textarea,input,select{font-size:15px;font-family:inherit;max-width:100%}textarea{width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;font-size:14px;margin:8px 0}
+.mf{display:flex;flex-direction:column;font-size:13px;max-width:100%}.mf span{color:var(--sub)}
+.note{font-size:12px;color:var(--sub)}
+.notice{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:14px}ul.notice{padding-left:28px}
+.tblw{overflow-x:auto}
+#sheets{width:100%}
+.pv{margin:0 auto 14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.15);background:#fff}
+.sheet{position:relative;width:210mm;height:296.4mm;background:#fff;color:#111;transform-origin:0 0;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+ body{background:#fff}main{padding:0;max-width:none}.noprint{display:none!important}
+ #sheets .pv{margin:0;box-shadow:none;width:auto!important;height:auto!important}
+ #sheets .pv+.pv{break-before:page;page-break-before:always}
+ #sheets .sheet{transform:none!important}
+ body.first-only #sheets .pv:not(:first-child){display:none}
+}
+@page{size:210mm 297mm;margin:0}
+#drop{border:2px dashed #93c5fd;border-radius:10px;padding:18px;text-align:center;background:#f8fbff}#drop.on{background:#e0f2fe;border-color:#0369a1}
+.pre{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.pre button{font-size:13px;padding:6px 10px}
+table.rs{width:100%;border-collapse:collapse;font-size:14px;background:#fff}table.rs th,table.rs td{border:1px solid #e5e7eb;padding:6px 8px;text-align:left;vertical-align:top;word-break:break-all}table.rs td:last-child{width:5em;white-space:nowrap}table.rs td:first-child{width:130px}
+img.th{max-width:120px;max-height:120px;display:block;border:1px solid #e5e7eb}
+.warnc{color:#b45309;font-size:12px}
+</style>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0369a1"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){});</script>
+</head>
+<body>
+<main>
+<div class="noprint">
+<h1>画像に文字・日付・ロゴを一括で入れる（透かし・撮影日） お試し版</h1>
+<p class="lead">写真をまとめて、<b>撮影日</b>・<b>「© 店名」「見本」などの文字</b>・<b>斜めの透かし</b>・<b>ロゴ</b>を同じ位置に入れ、<b>ZIP でまとめて保存</b>します。入力はこのブラウザの中だけで処理し、送信しません。</p>
+<p class="notice"><b>お試し版</b>：すべての機能を使えて、一度に作れるのは3枚までです。 全部を作るには <a href="./">製品版（500円・買い切り）</a> をご購入ください。</p>
+<div class="card">
+<p style="margin:0 0 4px"><button id="sampleBtn" class="big">まず見本で試す</button></p>
+<h2>1. 画像を選ぶ</h2>
+<div id="drop"><p style="margin:0 0 6px">ここに画像（何枚でも）をドラッグするか、</p><input type="file" id="file" multiple accept="image/*,.heic,.heif"><p class="note" id="picked" style="margin:6px 0 0">画像が選ばれていません</p></div>
+<p class="note">JPEG・PNG・WebP・GIF・BMP。スマートフォンの写真の向き（縦・横）はそのまま保ちます。</p>
+<h2>2. 入れる文字</h2>
+<div class="pre"><span class="note" style="align-self:center">よく使う設定：</span>
+<button type="button" class="sub" data-preset='{"text": "{撮影日}", "dateFmt": "film", "pos": "br", "color": "#ff8c1a", "style": "shadow", "size": "5", "opacity": "100", "font": "sans", "bold": true}'>撮影日（フィルム風・右下）</button>
+<button type="button" class="sub" data-preset='{"text": "© 店名", "pos": "br", "color": "#ffffff", "style": "shadow", "size": "3", "opacity": "85", "font": "sans", "bold": false}'>「© 店名」を右下に小さく</button>
+<button type="button" class="sub" data-preset='{"text": "見本", "pos": "tile", "color": "#ffffff", "style": "outline", "size": "8", "opacity": "35", "font": "sans", "bold": true}'>「見本」の斜めの透かし</button>
+<button type="button" class="sub" data-preset='{"text": "{撮影日}\nNo.{番号3}", "dateFmt": "slash", "pos": "tl", "color": "#ffffff", "style": "band", "size": "4", "opacity": "100", "font": "sans", "bold": true}'>工事・点検の写真（日付と番号・左上に帯）</button>
+<button type="button" class="sub" data-preset='{"text": "社外秘", "pos": "diag", "color": "#dc2626", "style": "outline", "size": "8", "opacity": "30", "font": "sans", "bold": true}'>「社外秘」を対角線に大きく</button></div>
+<div class="row"><label class="mf" style="flex:1;min-width:16em"><span>文字（改行で2行以上も）。{撮影日}・{ファイル名}・{番号}・{番号3}（3桁）を差し込めます</span><textarea id="text" rows="2">{撮影日}</textarea></label></div>
+<div class="row"><label class="mf"><span>日付の元</span><select id="dateSrc"><option value="exif">撮影日（無ければファイルの日付）</option><option value="exif-only">撮影日だけ（無ければ入れない）</option><option value="fixed">指定の日付</option></select></label>
+<label class="mf" id="fixedWrap"><span>指定の日付</span><input id="fixedDate" type="date"></label>
+<label class="mf"><span>日付の書き方</span><select id="dateFmt"><option value="film">'27 01 02（フィルム風）</option><option value="slash">2027/01/02</option><option value="dot">2027.01.02</option><option value="kanji">2027年1月2日</option><option value="wareki">令和9年1月2日</option><option value="time">2027/01/02 14:05（時刻つき）</option></select></label></div>
+<h2>3. 位置と見た目</h2>
+<div class="row"><label class="mf"><span>位置</span><select id="pos"><option value="tl">左上</option><option value="tc">上の中央</option><option value="tr">右上</option><option value="ml">左の中央</option><option value="mc">真ん中</option><option value="mr">右の中央</option><option value="bl">左下</option><option value="bc">下の中央</option><option value="br" selected>右下</option><option value="tile">斜めに繰り返す（透かし）</option><option value="diag">対角線に大きく1つ</option></select></label>
+<label class="mf"><span>大きさ（短い辺の %）</span><input id="size" type="number" min="0.5" max="30" step="0.5" value="5" style="width:5em"></label>
+<label class="mf"><span>色</span><input id="color" type="color" value="#ff8c1a"></label>
+<label class="mf"><span>濃さ（%）</span><input id="opacity" type="number" min="5" max="100" step="5" value="100" style="width:5em"></label>
+<label class="mf"><span>飾り</span><select id="style"><option value="shadow">影</option><option value="outline">縁取り</option><option value="band">黒い帯の上に</option><option value="plain">なし</option></select></label>
+<label class="mf"><span>書体</span><select id="font"><option value="sans">ゴシック</option><option value="serif">明朝</option></select></label>
+<label class="mf" style="flex-direction:row;gap:4px;align-items:center"><input id="bold" type="checkbox" checked><span>太字</span></label>
+<label class="mf"><span>端からの余白（%）</span><input id="margin" type="number" min="0" max="20" step="0.5" value="3" style="width:5em"></label></div>
+<h2>4. ロゴの画像（任意）</h2>
+<div class="row"><label class="mf"><span>ロゴ（透明な PNG がおすすめ）</span><input type="file" id="logo" accept="image/*"></label><button type="button" class="sub" id="logoClear">ロゴを外す</button><span class="note" id="logoPicked">ロゴは使わない</span></div>
+<div class="row"><label class="mf"><span>ロゴの位置</span><select id="logoPos"><option value="tl">左上</option><option value="tc">上の中央</option><option value="tr">右上</option><option value="ml">左の中央</option><option value="mc">真ん中</option><option value="mr">右の中央</option><option value="bl" selected>左下</option><option value="bc">下の中央</option><option value="br">右下</option></select></label>
+<label class="mf"><span>ロゴの幅（画像の幅の %）</span><input id="logoSize" type="number" min="2" max="80" value="15" style="width:5em"></label></div>
+<h2>5. 保存のしかた</h2>
+<div class="row"><label class="mf"><span>大きさ</span><select id="longMax"><option value="0">元のまま</option><option value="3000">長い辺 3000px 以下</option><option value="1920">長い辺 1920px 以下</option><option value="1280">長い辺 1280px 以下</option><option value="800">長い辺 800px 以下</option></select></label>
+<label class="mf"><span>形式</span><select id="fmt"><option value="image/jpeg">JPEG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option><option value="same">元と同じ</option></select></label>
+<label class="mf"><span>画質（30〜100）</span><input id="quality" type="number" min="30" max="100" value="92" style="width:5em"></label>
+<label class="mf"><span>ファイル名の後ろ</span><input id="suffix" value="_文字入り" style="width:7em"></label>
+<label class="mf"><span>{番号}の始まり</span><input id="startNo" type="number" min="0" value="1" style="width:5em"></label></div>
+<p class="note">元の画像は変わりません（別のファイルとして保存します）。設定だけこのブラウザに保存されます。画像は保存も送信もしません。</p>
+<p><button id="runBtn" class="big">文字を入れる</button></p>
+</div>
+</div>
+<div id="result" style="display:none">
+<ul class="notice noprint" id="warn" style="display:none"></ul>
+<div class="row noprint"><button id="zipBtn" disabled>まとめて ZIP で保存</button><span class="note" id="count"></span></div>
+<div class="tblw"><table class="rs"><thead><tr><th>できあがり</th><th>ファイル</th><th></th></tr></thead><tbody id="list"></tbody></table></div>
+<p class="note noprint">文字を入れた画像は、元の画像とは別のファイルとして保存されます。写真の位置情報・撮影した機種などの情報（Exif）は、作った画像には入りません（日付は文字として画像に入ります）。</p>
+<div id="sheets"></div>
+</div>
+<p class="note noprint"><a href="./">商品ページ</a>　<a href="../tokushoho.html">特定商取引法に基づく表記</a></p>
+</main>
+<script>window.GC_LIMIT=3;</script>
+<script src="common.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+<script src="/gs.js" defer></script>
+</body>
+</html>
