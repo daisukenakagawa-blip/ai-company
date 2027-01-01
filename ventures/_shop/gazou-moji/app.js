@@ -97,7 +97,7 @@
       return blobOf(c, type, type === "image/png" ? undefined : o.quality).then(function (b) { return { file: file, blob: b, type: type, w: d.w, h: d.h, date: date, note: note, thumb: thumb(c) }; });
     });
   }
-  function thumb(c) { var t = document.createElement("canvas"), s = Math.min(1, 240 / Math.max(c.width, c.height)); t.width = Math.round(c.width * s); t.height = Math.round(c.height * s); t.getContext("2d").drawImage(c, 0, 0, t.width, t.height); return t.toDataURL("image/jpeg", 0.8); }
+  function thumb(c) { var t = document.createElement("canvas"), s = Math.min(1, 480 / Math.max(c.width, c.height)); t.width = Math.round(c.width * s); t.height = Math.round(c.height * s); t.getContext("2d").drawImage(c, 0, 0, t.width, t.height); return t.toDataURL("image/jpeg", 0.8); }
   function rowHtml(r, i) {
     return '<tr><td><img class="th" src="' + r.thumb + '" alt=""></td><td>' + esc(r.name) + '<br><span class="note">' + r.w + "×" + r.h + "・" + fmtSize(r.blob.size) + (r.date ? "・日付 " + esc(r.date) : "") + "</span>" + (r.note.length ? '<br><span class="warnc">' + esc(r.note.join("。")) + "</span>" : "") + '</td><td><button class="sub dl" data-i="' + i + '" type="button">保存</button></td></tr>';
   }

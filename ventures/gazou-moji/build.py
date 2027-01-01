@@ -14,8 +14,9 @@ lead="写真をまとめて、<b>撮影日</b>・<b>「© 店名」「見本」�
 demo_note="お試し版はすべての機能を使えて、一度に作れるのは3枚までです。",
 css="""#drop{border:2px dashed #93c5fd;border-radius:10px;padding:18px;text-align:center;background:#f8fbff}#drop.on{background:#e0f2fe;border-color:#0369a1}
 .pre{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.pre button{font-size:13px;padding:6px 10px}
-table.rs{width:100%;border-collapse:collapse;font-size:14px;background:#fff}table.rs th,table.rs td{border:1px solid #e5e7eb;padding:6px 8px;text-align:left;vertical-align:top;word-break:break-all}table.rs td:last-child{width:5em;white-space:nowrap}table.rs td:first-child{width:130px}
-img.th{max-width:120px;max-height:120px;display:block;border:1px solid #e5e7eb}
+table.rs{width:100%;border-collapse:collapse;font-size:14px;background:#fff}table.rs th,table.rs td{border:1px solid #e5e7eb;padding:6px 8px;text-align:left;vertical-align:top;word-break:break-all}table.rs td:last-child{width:5em;white-space:nowrap}table.rs td:first-child{width:250px}
+img.th{max-width:240px;max-height:240px;display:block;border:1px solid #e5e7eb}
+@media (max-width:600px){table.rs td:first-child{width:130px}img.th{max-width:120px;max-height:160px}}
 .warnc{color:#b45309;font-size:12px}
 """,
 form=f"""<h2>1. 画像を選ぶ</h2>

@@ -1,7 +1,7 @@
 {
  "_note": "毎朝の経営の実行（CFO）が、Stripe（GPT自動・本番）の Charges と Apify の書き出し・公開統計から記録する。null＝未確認。自己テストは含めない",
- "updated_at": "2026-12-31T22:09:42+00:00",
- "month": "2026-12",
+ "updated_at": "2027-01-01T22:11:56+00:00",
+ "month": "2027-01",
  "divisions": {
   "d1": {
    "revenue_jpy": null,
@@ -11,11 +11,11 @@
    "sources": "Apify 公開統計（外部利用者=30日の利用者−自分）。売上・有料利用者は Console の Analytics の書き出しが無いため未確認"
   },
   "d2": {
-   "revenue_jpy": 24020,
-   "other_cost_jpy": 1247,
+   "revenue_jpy": 980,
+   "other_cost_jpy": 48,
    "external_users": "未確認（店の閲覧・入口は /api/metrics、お試し操作0。KeyRelay 0）",
-   "paying_customers": 23,
-   "sources": "Stripe：12月の確定（2027-01-01 朝）。はがき宛名 980円×24・封筒の宛名 500円×1＝25件 24,020円、独立した購入者23人（同じ人の2回目が2件）、手数料 1,247円（Radar 12/30 分まで）、返金0・異議0。2027-01 の売上は 01-01 朝の時点で0"
+   "paying_customers": 1,
+   "sources": "Stripe：2027-01 分（01-02 朝）。はがき宛名 980円×1（1/1 17:34 msstore、新しい購入者）、手数料 48円（決済39・Radar 12/31 分9）、返金0・異議0。12月の確定は 24,020円（25件）・独立23人。累計 25,000円（26件）・独立24人"
   },
   "d3": {
    "revenue_jpy": 0,
