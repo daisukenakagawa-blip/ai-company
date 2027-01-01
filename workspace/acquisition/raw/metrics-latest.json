@@ -533,8 +533,8 @@
   },
   {
    "date": "2027-01-01",
-   "pv": 16,
-   "entries": 11,
+   "pv": 31,
+   "entries": 22,
    "buy": 2,
    "demo_use": 0,
    "owner": 0,
@@ -542,17 +542,17 @@
   }
  ],
  "total": {
-  "pv": 1734,
-  "entries": 1203,
+  "pv": 1749,
+  "entries": 1214,
   "buy": 58,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 1003,
-  "/atena-hagaki/demo.html": 295,
+  "/atena-hagaki/": 1014,
+  "/atena-hagaki/demo.html": 298,
   "/": 147,
-  "/atena-hagaki/tool.html": 76,
+  "/atena-hagaki/tool.html": 77,
   "/fuutou-atena/": 24,
   "/hagaki-bunmen/": 9,
   "/fuutou-atena/demo.html": 9,
@@ -611,8 +611,8 @@
   "/v2/keys/": 1
  },
  "sources": {
-  "（直接・不明）": 667,
-  "ref:msstore": 471,
+  "（直接・不明）": 674,
+  "ref:msstore": 475,
   "buy.stripe.com": 23,
   "ref:x": 15,
   "platform": 14,
@@ -623,7 +623,7 @@
   "bing.com": 1
  },
  "countries": {
-  "JP": 1004,
+  "JP": 1015,
   "US": 100,
   "GB": 20,
   "PL": 17,
@@ -647,7 +647,7 @@
   "AE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 976,
+  "/atena-hagaki/": 987,
   "/": 136,
   "/atena-hagaki/tool.html": 25,
   "/fuutou-atena/": 15,
@@ -691,8 +691,8 @@
   "/fuutou-atena/tool.html": 1
  },
  "source_country": {
-  "（直接・不明） JP": 469,
-  "ref:msstore JP": 429,
+  "（直接・不明） JP": 476,
+  "ref:msstore JP": 433,
   "（直接・不明） US": 39,
   "buy.stripe.com JP": 22,
   "platform JP": 14,
@@ -742,6 +742,6 @@
   "app-platform /fuutou-atena/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2027-01-01T02:05:51+00:00",
+ "saved_at": "2027-01-01T03:48:50+00:00",
  "trigger": "schedule"
 }
