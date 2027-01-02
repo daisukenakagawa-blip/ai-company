@@ -533,8 +533,8 @@
   },
   {
    "date": "2027-01-02",
-   "pv": 43,
-   "entries": 29,
+   "pv": 50,
+   "entries": 34,
    "buy": 3,
    "demo_use": 0,
    "owner": 0,
@@ -542,20 +542,20 @@
   }
  ],
  "total": {
-  "pv": 1904,
-  "entries": 1326,
+  "pv": 1911,
+  "entries": 1331,
   "buy": 63,
   "demo_use": 0,
   "owner": 2
  },
  "pages": {
-  "/atena-hagaki/": 1123,
-  "/atena-hagaki/demo.html": 332,
-  "/": 149,
+  "/atena-hagaki/": 1126,
+  "/atena-hagaki/demo.html": 333,
+  "/": 150,
   "/atena-hagaki/tool.html": 81,
-  "/fuutou-atena/": 24,
+  "/fuutou-atena/": 25,
   "/hagaki-bunmen/": 11,
-  "/fuutou-atena/demo.html": 9,
+  "/fuutou-atena/demo.html": 10,
   "/fukusu-sentaku/": 6,
   "/warikan-keisha/": 6,
   "/kibou-kyuu/": 5,
@@ -611,10 +611,10 @@
   "/v1/kv/": 1
  },
  "sources": {
-  "（直接・不明）": 725,
-  "ref:msstore": 533,
+  "（直接・不明）": 727,
+  "ref:msstore": 535,
   "buy.stripe.com": 24,
-  "platform": 16,
+  "platform": 17,
   "ref:x": 15,
   "www.google.com": 8,
   "www.google.co.jp": 2,
@@ -623,8 +623,8 @@
   "bing.com": 1
  },
  "countries": {
-  "JP": 1125,
-  "US": 102,
+  "JP": 1129,
+  "US": 103,
   "GB": 20,
   "PL": 17,
   "FI": 16,
@@ -647,10 +647,10 @@
   "AE": 1
  },
  "entry_pages": {
-  "/atena-hagaki/": 1094,
-  "/": 138,
+  "/atena-hagaki/": 1097,
+  "/": 139,
   "/atena-hagaki/tool.html": 26,
-  "/fuutou-atena/": 15,
+  "/fuutou-atena/": 16,
   "/hagaki-bunmen/": 6,
   "/warikan-keisha/": 4,
   "/atena-hagaki/demo.html": 3,
@@ -691,11 +691,11 @@
   "/fuutou-atena/tool.html": 1
  },
  "source_country": {
-  "（直接・不明） JP": 525,
-  "ref:msstore JP": 491,
-  "（直接・不明） US": 41,
+  "（直接・不明） JP": 526,
+  "ref:msstore JP": 493,
+  "（直接・不明） US": 42,
   "buy.stripe.com JP": 23,
-  "platform JP": 16,
+  "platform JP": 17,
   "ref:msstore GB": 8,
   "ref:x US": 7,
   "（直接・不明） GB": 4,
@@ -744,6 +744,6 @@
   "selftest /gazou-moji/": 1
  },
  "note": "ボットらしいアクセスとオーナーの閲覧は除外（オーナーは owner に件数だけ）。entries＝外部・直接から来た最初のページ。KV の性質上、同時のアクセスで少なめに数えることがある（最低値として扱う）。1日 800 件で記録を止める（capped）。buy は 2026-12-12 から /api/buy でサーバー側で数える（buy_sources＝経路 商品）",
- "saved_at": "2027-01-02T02:11:00+00:00",
+ "saved_at": "2027-01-02T03:30:04+00:00",
  "trigger": "schedule"
 }
